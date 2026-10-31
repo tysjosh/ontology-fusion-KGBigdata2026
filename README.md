@@ -76,7 +76,7 @@ Values of every table are in the shipped result files listed in `docs/PROTOCOL_M
 .venv/bin/python scripts/cdclres_fusion/summarize.py && .venv/bin/python scripts/cdclres_fusion/report.py    # ontology-guided-negative encoders summary
 ```
 
-The summary scripts rebuild `results/*/summary.*` from the shipped per-run `analysis.json` files; they rewrite `created_utc`.
+The summary scripts rebuild `results/*/summary.*` from the shipped per-run `analysis.json` files. Every number regenerates unchanged; the only differences from the shipped files are `created_utc` and a hand-written "Answer" paragraph at the top of `results/m3_baselines/summary.md`, which the script does not produce. Restore the shipped files afterwards with `git checkout -- results/`.
 
 ### With the per-pair score archive
 
