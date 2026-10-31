@@ -119,3 +119,15 @@ P713,fig4,e,6,MedCPT cross-encoder,fused,0.763,,,results/m3_baselines/medcpt_ce_
 P713,fig4,e,6,MedCPT cross-encoder,change_above,0.031,0.019,0.042,results/m3_baselines/medcpt_ce_trec2021cv/analysis.json
 P705,fig4,e,0,MeSH hierarchy-credited,ontology_primary,0.712,,,results/ontology_only (provenance P705)
 P718,fig4,e,0,MeSH exact overlap,ontology_secondary,0.682,,,results/ontology_only (provenance P718)
+P687,fig5,a,1,"Proteins, published split",random_text,0.851,,,results/cdclres_fusion/summary.json
+P687,fig5,a,2,"Proteins, published split",random_fused,0.876,,,results/cdclres_fusion/summary.json
+P688,fig5,a,3,"Proteins, published split",ontology_text,0.847,,,results/cdclres_fusion/summary.json
+P688,fig5,a,4,"Proteins, published split",ontology_fused,0.876,,,results/cdclres_fusion/summary.json
+P689,fig5,b,5,"Proteins, HuRI",random_text,0.570,,,results/cdclres_fusion/summary.json
+P689,fig5,b,6,"Proteins, HuRI",random_fused,0.571,,,results/cdclres_fusion/summary.json
+P690,fig5,b,7,"Proteins, HuRI",ontology_text,0.564,,,results/cdclres_fusion/summary.json
+P690,fig5,b,8,"Proteins, HuRI",ontology_fused,0.564,,,results/cdclres_fusion/summary.json
+P685,fig5,c,9,TREC-CT 2022,random_text,0.782,,,results/cdclres_fusion/summary.json
+P685,fig5,c,10,TREC-CT 2022,random_fused,0.795,,,results/cdclres_fusion/summary.json
+P686,fig5,c,11,TREC-CT 2022,ontology_text,0.778,,,results/cdclres_fusion/summary.json
+P686,fig5,c,12,TREC-CT 2022,ontology_fused,0.793,,,results/cdclres_fusion/summary.json
