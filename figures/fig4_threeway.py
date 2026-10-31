@@ -2,7 +2,7 @@
 cohort and scorer.
 
 Values (fig_data.csv, figure == "fig4"); IDs refer to
-/Users/olukotunjosh/Downloads/CDCL/.agents/tasks/paper-ontology-fusion/provenance.md
+the provenance log (docs/PROTOCOL_MAPPING.md)
 and equal the pooled AUC cells of Tables II and III.
 Panels: a published split, b protein-disjoint replication, c HuRI,
 d TREC-CT 2022, e TREC-CT 2021.
