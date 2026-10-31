@@ -176,7 +176,7 @@ Random-window negatives: randwin, 5 seeds; ontology-guided negatives: go_P_ances
 - Proteins, protein-disjoint replication cohort: not leak-free: 4,541 of its 4,942 anchors are training-partition proteins of the published split
 - Proteins, GO-ordinal heads scored on masked protein text: the heads were trained on unmasked text; masked input would change their input distribution and confound the cells
 - checkpoint_epoch_14.pt of every run: not the validation-selected checkpoint; best_checkpoint.pt is used everywhere
-- Career folders orca/, ordinal/, oscar/: out of scope
+- Folders of an unrelated study (orca/, ordinal/, oscar/): out of scope
 - A-pub reference on HuRI: no stored unmasked HuRI arrays for the 15 published heads; the A-pub reference is published split only (summary only, not a paper row)
 
 Negative-rule coverage: GO arms give anchors without an annotation in their branch full-pool random negatives (MF 486/4547, CC 25/4547, BP and all-branch 0); 2 of the 60 trials training patients have no MeSH disease descriptor and take the control rule.

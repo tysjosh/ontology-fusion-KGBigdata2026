@@ -96,7 +96,7 @@ class ESMEncoder:
                      "token_budget": budget}
 
     def __call__(self, seqs, bs=None):
-        from go_function import features as F
+        import esm_embed as F
         out = np.zeros((len(seqs), self.m.config.hidden_size), dtype=np.float32)
         for b in F.length_batches([len(s) for s in seqs], self.budget):
             out[b] = F.embed_batch(self.m, self.tok, [seqs[i] for i in b], self.device)

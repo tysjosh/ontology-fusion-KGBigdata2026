@@ -24,7 +24,7 @@ Documentation:
 |---|---|
 | `go_ppi_domain/`, `trials_domain/` | domain code: data splitting, ontology indices (GO, MeSH), negative selection, and the confirmatory fusion/metric/bootstrap module `fusion_confirm.py` of each domain |
 | `go_ppi_fusion/` | the 208-variant search library (φ variants, fusion forms, test-file guard) |
-| `contrastive_learning/`, `go_function/`, `run_phase1_embedding_evaluation.py` | text-model training and evaluation library imported by the pipelines (only the modules they import) |
+| `contrastive_learning/`, `run_phase1_embedding_evaluation.py` | projection-head training and text scoring library (only the modules the pipelines import) |
 | `scripts/go_ppi_fusion_confirm/`, `scripts/trials_fusion_confirm/` | confirmatory pipelines: build inputs, pins, gate-2 reproduction, training, scoring, analysis |
 | `scripts/go_ppi_fusion_best/` | the validation-only search, test-plan freeze and single test scoring |
 | `scripts/trials_rank_extra/` | post hoc trial MRR and Recall@10 |

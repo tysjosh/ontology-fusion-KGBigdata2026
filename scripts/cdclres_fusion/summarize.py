@@ -25,7 +25,7 @@ SKIPPED = [
      "text; masked input would change their input distribution and confound the cells"},
     {"item": "checkpoint_epoch_14.pt of every run", "reason": "not the validation-selected checkpoint; best_checkpoint.pt "
      "is used everywhere"},
-    {"item": "Career folders orca/, ordinal/, oscar/", "reason": "out of scope"},
+    {"item": "Folders of an unrelated study (orca/, ordinal/, oscar/)", "reason": "out of scope"},
     {"item": "A-pub reference on HuRI", "reason": "no stored unmasked HuRI arrays for the 15 published heads; the A-pub "
      "reference is published split only (summary only, not a paper row)"},
 ]
