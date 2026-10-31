@@ -2,7 +2,7 @@
 cohort and scorer.
 
 Values (fig_data.csv, figure == "fig4"); IDs refer to
-<internal-notes>/provenance.md
+/Users/olukotunjosh/Downloads/CDCL/.agents/tasks/paper-ontology-fusion/provenance.md
 and equal the pooled AUC cells of Tables II and III.
 Panels: a published split, b protein-disjoint replication, c HuRI,
 d TREC-CT 2022, e TREC-CT 2021.
@@ -31,7 +31,7 @@ XTICKS = {"protein": [0.5, 0.6, 0.7, 0.8, 0.9],
 LINE = {
     "change_above": dict(color=DARK, lw=1.4, ls="-"),
     "change_below": dict(color=LIGHT, lw=1.4, ls="-"),
-    "change_ns": dict(color=GREY, lw=0.8, ls=(0, (1.2, 1.2))),
+    "change_ns": dict(color="#505050", lw=1.2, ls=(0, (2.0, 1.2))),
 }
 
 
@@ -65,9 +65,9 @@ def panel(ax, data, p, show_labels):
         labels[r] = t["label"]
         ax.plot([t["estimate"], f["estimate"]], [r, r], zorder=2,
                 solid_capstyle="butt", **LINE[c["encoder"]])
-        ax.plot(t["estimate"], r, "o", ms=4.6, mfc="white", mec=DARK,
+        ax.plot(t["estimate"], r, "o", ms=6.2, mfc="white", mec=DARK,
                 mew=0.8, zorder=3)
-        ax.plot(f["estimate"], r, "o", ms=3.4, mfc=DARK, mec="white",
+        ax.plot(f["estimate"], r, "o", ms=4.4, mfc=DARK, mec="white",
                 mew=0.7, zorder=4)
     ax.set_xlim(*XLIM[dom])
     ax.set_xticks(XTICKS[dom])
@@ -96,9 +96,9 @@ def main():
     leg = axes[1, 2]
     leg.axis("off")
     handles = [
-        Line2D([], [], ls="none", marker="o", ms=4.6, mfc="white", mec=DARK,
+        Line2D([], [], ls="none", marker="o", ms=6.2, mfc="white", mec=DARK,
                mew=0.8, label="Text only"),
-        Line2D([], [], ls="none", marker="o", ms=3.4, mfc=DARK, mec="white",
+        Line2D([], [], ls="none", marker="o", ms=4.4, mfc=DARK, mec="white",
                mew=0.7, label="Text + ontology, fused"),
         Line2D([], [], label="Change: 95% CI above zero",
                **LINE["change_above"]),
