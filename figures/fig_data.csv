@@ -19,14 +19,103 @@ P061,fig3,b,2,"Proteins, replication",zero-shot,0.035,0.027,0.044,Fusion results
 P072,fig3,b,3,"Proteins, HuRI",zero-shot,-0.001,-0.008,0.006,Fusion results.pdf p.5 (rounded from analysis.json full precision)
 P312,fig3,b,4,TREC-CT 2022,zero-shot,0.011,0.002,0.020,Fusion results.pdf p.9
 P114,fig3,b,5,TREC-CT 2021,zero-shot,0.002,-0.001,0.005,results_trials_fusion.md L27
-P028,fig4,a,1,Replication: hard,trained,0.025,0.019,0.031,Fusion results.pdf p.3
-P029,fig4,a,2,Replication: easy,trained,0.018,0.015,0.021,Fusion results.pdf p.3
-P030,fig4,a,3,Replication: weak vs none,trained,0.010,0.008,0.011,Fusion results.pdf p.3
-P042,fig4,a,4,HuRI: hard,trained,-0.001,-0.010,0.009,Fusion results.pdf p.3
-P043,fig4,a,5,HuRI: easy,trained,0.002,-0.002,0.005,Fusion results.pdf p.3
-P044,fig4,a,6,HuRI: weak vs none,trained,0.007,0.002,0.012,Fusion results.pdf p.3
-P310,fig4,a,7,TREC-CT 2022: relevance,trained,0.009,0.004,0.015,Fusion results.pdf p.8 (rounded from analysis.json full precision)
-P310,fig4,a,8,TREC-CT 2021: relevance,trained,0.012,0.006,0.018,Fusion results.pdf p.8
-P308,fig4,a,9,TREC-CT 2022: eligibility,trained,0.001,-0.005,0.007,Fusion results.pdf p.8
-P309,fig4,a,10,TREC-CT 2021: eligibility,trained,0.007,0.002,0.013,Fusion results.pdf p.8
-P336,fig4,a,0,equivalence margin,none,0.01,,,results_synthesis.md B2
+P014,fig4,a,1,MPNet trained,text,0.841,,,Fusion results.pdf p.2
+P014,fig4,a,1,MPNet trained,fused,0.872,,,Fusion results.pdf p.2
+P010,fig4,a,1,MPNet trained,change_above,0.031,0.024,0.039,results_go_ppi_fusion_confirm.md L37
+P405,fig4,a,2,MPNet zero-shot,text,0.830,,,Fusion results.pdf p.4
+P405,fig4,a,2,MPNet zero-shot,fused,0.859,,,Fusion results.pdf p.4
+P063,fig4,a,2,MPNet zero-shot,change_above,0.030,0.021,0.038,Fusion results.pdf p.4
+P500,fig4,a,3,BM25,text,0.825,,,results/m3_baselines/bm25_goppi_published/analysis.json
+P500,fig4,a,3,BM25,fused,0.864,,,results/m3_baselines/bm25_goppi_published/analysis.json
+P500,fig4,a,3,BM25,change_above,0.039,0.028,0.050,results/m3_baselines/bm25_goppi_published/analysis.json
+P530,fig4,a,4,MedCPT,text,0.842,,,results/m3_baselines/medcpt_goppi_published/analysis.json
+P530,fig4,a,4,MedCPT,fused,0.872,,,results/m3_baselines/medcpt_goppi_published/analysis.json
+P530,fig4,a,4,MedCPT,change_above,0.030,0.021,0.039,results/m3_baselines/medcpt_goppi_published/analysis.json
+P560,fig4,a,5,S-PubMedBERT,text,0.827,,,results/m3_baselines/spubmedbert_goppi_published/analysis.json
+P560,fig4,a,5,S-PubMedBERT,fused,0.861,,,results/m3_baselines/spubmedbert_goppi_published/analysis.json
+P560,fig4,a,5,S-PubMedBERT,change_above,0.035,0.026,0.044,results/m3_baselines/spubmedbert_goppi_published/analysis.json
+P590,fig4,a,6,ESM-2,text,0.632,,,results/m3_baselines/esm2_150m_goppi_published/analysis.json
+P590,fig4,a,6,ESM-2,fused,0.798,,,results/m3_baselines/esm2_150m_goppi_published/analysis.json
+P590,fig4,a,6,ESM-2,change_above,0.166,0.147,0.186,results/m3_baselines/esm2_150m_goppi_published/analysis.json
+P701,fig4,a,0,GO exact overlap,ontology_primary,0.751,,,results/ontology_only (provenance P701)
+P714,fig4,a,0,GO simGIC,ontology_secondary,0.811,,,results/ontology_only (provenance P714)
+P034,fig4,b,1,MPNet trained,text,0.862,,,Fusion results.pdf p.3
+P034,fig4,b,1,MPNet trained,fused,0.884,,,Fusion results.pdf p.3
+P026,fig4,b,1,MPNet trained,change_above,0.022,0.018,0.026,results_go_ppi_fusion_confirm.md L37
+P066,fig4,b,2,MPNet zero-shot,text,0.849,,,Fusion results.pdf p.5
+P481,fig4,b,2,MPNet zero-shot,fused,0.871,,,Fusion results.pdf p.5
+P060,fig4,b,2,MPNet zero-shot,change_above,0.022,0.018,0.026,Fusion results.pdf p.5
+P510,fig4,b,3,BM25,text,0.832,,,results/m3_baselines/bm25_goppi_disjoint/analysis.json
+P510,fig4,b,3,BM25,fused,0.857,,,results/m3_baselines/bm25_goppi_disjoint/analysis.json
+P510,fig4,b,3,BM25,change_above,0.026,0.021,0.030,results/m3_baselines/bm25_goppi_disjoint/analysis.json
+P540,fig4,b,4,MedCPT,text,0.855,,,results/m3_baselines/medcpt_goppi_disjoint/analysis.json
+P540,fig4,b,4,MedCPT,fused,0.874,,,results/m3_baselines/medcpt_goppi_disjoint/analysis.json
+P540,fig4,b,4,MedCPT,change_above,0.019,0.016,0.023,results/m3_baselines/medcpt_goppi_disjoint/analysis.json
+P570,fig4,b,5,S-PubMedBERT,text,0.839,,,results/m3_baselines/spubmedbert_goppi_disjoint/analysis.json
+P570,fig4,b,5,S-PubMedBERT,fused,0.863,,,results/m3_baselines/spubmedbert_goppi_disjoint/analysis.json
+P570,fig4,b,5,S-PubMedBERT,change_above,0.024,0.020,0.028,results/m3_baselines/spubmedbert_goppi_disjoint/analysis.json
+P600,fig4,b,6,ESM-2,text,0.628,,,results/m3_baselines/esm2_150m_goppi_disjoint/analysis.json
+P600,fig4,b,6,ESM-2,fused,0.776,,,results/m3_baselines/esm2_150m_goppi_disjoint/analysis.json
+P600,fig4,b,6,ESM-2,change_above,0.148,0.138,0.158,results/m3_baselines/esm2_150m_goppi_disjoint/analysis.json
+P702,fig4,b,0,GO exact overlap,ontology_primary,0.760,,,results/ontology_only (provenance P702)
+P715,fig4,b,0,GO simGIC,ontology_secondary,0.819,,,results/ontology_only (provenance P715)
+P302,fig4,c,1,MPNet trained,text,0.575,,,Fusion results.pdf p.3
+P302,fig4,c,1,MPNet trained,fused,0.576,,,Fusion results.pdf p.3
+P040,fig4,c,1,MPNet trained,change_ns,0.001,-0.002,0.005,results_go_ppi_fusion_confirm.md L37
+P441,fig4,c,2,MPNet zero-shot,text,0.580,,,Fusion results.pdf p.5
+P441,fig4,c,2,MPNet zero-shot,fused,0.580,,,Fusion results.pdf p.5
+P070,fig4,c,2,MPNet zero-shot,change_ns,-0.001,-0.004,0.003,Fusion results.pdf p.5
+P520,fig4,c,3,BM25,text,0.564,,,results/m3_baselines/bm25_goppi_huri/analysis.json
+P520,fig4,c,3,BM25,fused,0.562,,,results/m3_baselines/bm25_goppi_huri/analysis.json
+P520,fig4,c,3,BM25,change_ns,-0.001,-0.005,0.002,results/m3_baselines/bm25_goppi_huri/analysis.json
+P550,fig4,c,4,MedCPT,text,0.589,,,results/m3_baselines/medcpt_goppi_huri/analysis.json
+P550,fig4,c,4,MedCPT,fused,0.587,,,results/m3_baselines/medcpt_goppi_huri/analysis.json
+P550,fig4,c,4,MedCPT,change_ns,-0.003,-0.006,0.001,results/m3_baselines/medcpt_goppi_huri/analysis.json
+P580,fig4,c,5,S-PubMedBERT,text,0.584,,,results/m3_baselines/spubmedbert_goppi_huri/analysis.json
+P580,fig4,c,5,S-PubMedBERT,fused,0.584,,,results/m3_baselines/spubmedbert_goppi_huri/analysis.json
+P580,fig4,c,5,S-PubMedBERT,change_ns,-0.000,-0.003,0.003,results/m3_baselines/spubmedbert_goppi_huri/analysis.json
+P610,fig4,c,6,ESM-2,text,0.561,,,results/m3_baselines/esm2_150m_goppi_huri/analysis.json
+P610,fig4,c,6,ESM-2,fused,0.566,,,results/m3_baselines/esm2_150m_goppi_huri/analysis.json
+P610,fig4,c,6,ESM-2,change_ns,0.006,-0.001,0.013,results/m3_baselines/esm2_150m_goppi_huri/analysis.json
+P703,fig4,c,0,GO exact overlap,ontology_primary,0.518,,,results/ontology_only (provenance P703)
+P716,fig4,c,0,GO simGIC,ontology_secondary,0.554,,,results/ontology_only (provenance P716)
+P300,fig4,d,1,MPNet trained,text,0.781,,,Fusion results.pdf p.8
+P300,fig4,d,1,MPNet trained,fused,0.790,,,Fusion results.pdf p.8
+P104,fig4,d,1,MPNet trained,change_above,0.008,0.004,0.014,results_trials_fusion.md L22
+P457,fig4,d,2,MPNet zero-shot,text,0.795,,,Fusion results.pdf p.9
+P457,fig4,d,2,MPNet zero-shot,fused,0.807,,,Fusion results.pdf p.9
+P311,fig4,d,2,MPNet zero-shot,change_above,0.012,0.006,0.019,Fusion results.pdf p.9
+P620,fig4,d,3,BM25,text,0.625,,,results/m3_baselines/bm25_trec2022/analysis.json
+P620,fig4,d,3,BM25,fused,0.707,,,results/m3_baselines/bm25_trec2022/analysis.json
+P620,fig4,d,3,BM25,change_above,0.082,0.059,0.108,results/m3_baselines/bm25_trec2022/analysis.json
+P641,fig4,d,4,MedCPT,text,0.737,,,results/m3_baselines/medcpt_trec2022/analysis.json
+P641,fig4,d,4,MedCPT,fused,0.778,,,results/m3_baselines/medcpt_trec2022/analysis.json
+P641,fig4,d,4,MedCPT,change_above,0.041,0.027,0.056,results/m3_baselines/medcpt_trec2022/analysis.json
+P662,fig4,d,5,S-PubMedBERT,text,0.734,,,results/m3_baselines/spubmedbert_trec2022/analysis.json
+P662,fig4,d,5,S-PubMedBERT,fused,0.767,,,results/m3_baselines/spubmedbert_trec2022/analysis.json
+P662,fig4,d,5,S-PubMedBERT,change_above,0.032,0.019,0.047,results/m3_baselines/spubmedbert_trec2022/analysis.json
+P712,fig4,d,6,MedCPT cross-encoder,text,0.768,,,results/m3_baselines/medcpt_ce_trec2022/analysis.json
+P712,fig4,d,6,MedCPT cross-encoder,fused,0.768,,,results/m3_baselines/medcpt_ce_trec2022/analysis.json
+P712,fig4,d,6,MedCPT cross-encoder,change_ns,0.000,0.000,0.000,results/m3_baselines/medcpt_ce_trec2022/analysis.json
+P704,fig4,d,0,MeSH hierarchy-credited,ontology_primary,0.696,,,results/ontology_only (provenance P704)
+P717,fig4,d,0,MeSH exact overlap,ontology_secondary,0.638,,,results/ontology_only (provenance P717)
+P301,fig4,e,1,MPNet trained,text,0.770,,,Fusion results.pdf p.8
+P301,fig4,e,1,MPNet trained,fused,0.782,,,Fusion results.pdf p.8
+P106,fig4,e,1,MPNet trained,change_above,0.012,0.007,0.018,results_trials_fusion.md L22
+P471,fig4,e,2,MPNet zero-shot,text,0.772,,,Fusion results.pdf p.10
+P471,fig4,e,2,MPNet zero-shot,fused,0.776,,,Fusion results.pdf p.10
+P113,fig4,e,2,MPNet zero-shot,change_above,0.004,0.002,0.006,results_trials_fusion.md L27
+P630,fig4,e,3,BM25,text,0.616,,,results/m3_baselines/bm25_trec2021cv/analysis.json
+P630,fig4,e,3,BM25,fused,0.693,,,results/m3_baselines/bm25_trec2021cv/analysis.json
+P630,fig4,e,3,BM25,change_above,0.076,0.060,0.092,results/m3_baselines/bm25_trec2021cv/analysis.json
+P651,fig4,e,4,MedCPT,text,0.711,,,results/m3_baselines/medcpt_trec2021cv/analysis.json
+P651,fig4,e,4,MedCPT,fused,0.745,,,results/m3_baselines/medcpt_trec2021cv/analysis.json
+P651,fig4,e,4,MedCPT,change_above,0.034,0.023,0.046,results/m3_baselines/medcpt_trec2021cv/analysis.json
+P672,fig4,e,5,S-PubMedBERT,text,0.718,,,results/m3_baselines/spubmedbert_trec2021cv/analysis.json
+P672,fig4,e,5,S-PubMedBERT,fused,0.749,,,results/m3_baselines/spubmedbert_trec2021cv/analysis.json
+P672,fig4,e,5,S-PubMedBERT,change_above,0.031,0.022,0.040,results/m3_baselines/spubmedbert_trec2021cv/analysis.json
+P713,fig4,e,6,MedCPT cross-encoder,text,0.732,,,results/m3_baselines/medcpt_ce_trec2021cv/analysis.json
+P713,fig4,e,6,MedCPT cross-encoder,fused,0.763,,,results/m3_baselines/medcpt_ce_trec2021cv/analysis.json
+P713,fig4,e,6,MedCPT cross-encoder,change_above,0.031,0.019,0.042,results/m3_baselines/medcpt_ce_trec2021cv/analysis.json
+P705,fig4,e,0,MeSH hierarchy-credited,ontology_primary,0.712,,,results/ontology_only (provenance P705)
+P718,fig4,e,0,MeSH exact overlap,ontology_secondary,0.682,,,results/ontology_only (provenance P718)

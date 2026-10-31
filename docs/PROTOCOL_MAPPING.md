@@ -25,11 +25,11 @@ Paper labels are the LaTeX labels of the submitted source. Result keys are JSON 
 | `tab:controls` "Real minus shuffled" | X − S | GO protocol §1.5 C2 | confirmatory control | `analysis.json` → `cohorts.<c>.trained.estimates.X-S.<m>` |
 | `tab:controls` "GO on top of text plus publication-count prior" | X − C5 | GO protocol §1.5 C5 | confirmatory control (label gate) | `analysis.json` → `cohorts.<c>.trained.estimates.X-C5.<m>`; state: `cohorts.<c>.trained.AZ-X.c5` |
 | `tab:controls` "Unpruned minus pruned" | UX − X | GO protocol §1.5 C3 | pre-declared secondary | `analysis.json` → `cohorts.<c>.<enc>.estimates.C3:UX-X.<m>` |
-| `tab:controls` "Hierarchy-aware minus exact", `sec:hier`, `fig:contrasts` | simGIC − exact (P − X) | GO protocol §1.5 C1 | pre-declared secondary (report-only) | `analysis.json` → `cohorts.<c>.<enc>.estimates.C1:P-X.<m>` |
+| `tab:controls` "Hierarchy-aware minus exact", `sec:hier` | simGIC − exact (P − X) | GO protocol §1.5 C1 | pre-declared secondary (report-only) | `analysis.json` → `cohorts.<c>.<enc>.estimates.C1:P-X.<m>` |
 | `tab:controls` "Masked-text models vs. earlier unmasked models" | retrained masked-text models vs the 15 published checkpoints | GO protocol §4.5 A-pub arm | descriptive | `analysis.json` → `sensitivities.A-pub (15 published checkpoints, descriptive)` |
 | `tab:controls` "Positives mentioned in the text dropped" | AZ-X after dropping mention-flagged grade-2 records | GO protocol §4.5 | pre-declared sensitivity | `analysis.json` → `sensitivities.mention: drop flagged grade-2 records (A)` |
 | `sec:where` degree tertiles | top − bottom STRING-degree tertile, pooled AUC, cohort A: −0.036 [−0.069, −0.009] | GO protocol §4.5 study-bias tertiles | descriptive, uncorrected | `analysis.json` → `sensitivities.study-bias tertiles A: STRING degree(anchor).top_minus_bottom.H1` |
-| `fig:contrasts` (proteins panel) | change per grade contrast, ±0.01 equivalence band on 90% intervals | GO protocol §1.1 H3, §1.2 S2, S3 | as the metric | `figures/fig_data.csv` (rows `figure = fig4`), values from `analysis.json` as above |
+| `tab:proteins`, `sec:where` | change per grade contrast, ±0.01 equivalence band on 90% intervals | GO protocol §1.1 H3, §1.2 S2, S3 | as the metric | `analysis.json` as above |
 | `tab:proteins` §-rows BM25, MedCPT, S-PubMedBERT, ESM-2 | other zero-shot scorers with and without GO fusion | none | post hoc | `results/m3_baselines/<scorer>_goppi_<published|disjoint|huri>/analysis.json` → `metrics.<m>` (every file has `"post_hoc": true`) |
 | `tab:proteins` "Ontology only" | φ alone (w = 1) | none | post hoc | `results/ontology_only/goppi_<published|disjoint|huri>/analysis.json` → `levels` |
 | `tab:proteins` random-window and GO-negative rows, last row of `tab:controls`, `sec:ontoneg` | fusion over encoders trained with ontology-guided negatives | none | post hoc | `results/cdclres_fusion/summary.json` → `domains.proteins`; `results/cdclres_fusion/_analysis/proteins.json` → `cohorts.<published|huri>`, `coprimary` |
@@ -41,8 +41,8 @@ Paper labels are the LaTeX labels of the submitted source. Result keys are JSON 
 |---|---|---|---|---|
 | Abstract, Introduction, `tab:trials`, `fig:forest` | MPNet trained: change in pooled AUC and AP, 2022 and 2021 | trials protocol §1 H1, H2, Holm(2) per cohort | confirmatory (2022: frozen-pipeline confirmation; 2021: replication) | `results/trials_fusion_confirm/analysis.json` → `cohorts.<2022|2021>.trained.primary.<pooled|ap>`; Holm: `cohorts.<c>.trained_decisions.holm` |
 | `tab:trials`, `fig:forest` | MPNet zero-shot: pooled AUC, AP | trials protocol §1 H1z, H2z | confirmatory (key secondary) | same file → `cohorts.<c>.zeroshot.primary.<pooled|ap>`; `cohorts.<c>.zeroshot_decisions.holm` |
-| `tab:trials`, `fig:contrasts` (trials panel) | eligibility AUC (eligible vs excluded) | trials protocol §1 S4, predicted null, ±0.01 equivalence on the 90% interval | pre-declared secondary | `analysis.json` → `cohorts.<c>.<trained|zeroshot>.primary.hard`; state: `cohorts.<c>.trained_decisions.s4_state` |
-| `tab:trials`, `fig:contrasts`, `sec:where` | relevance AUC (excluded vs not relevant) | trials protocol §1 S3 | pre-declared secondary | `analysis.json` → `cohorts.<c>.<enc>.primary.g1g0` |
+| `tab:trials` | eligibility AUC (eligible vs excluded) | trials protocol §1 S4, predicted null, ±0.01 equivalence on the 90% interval | pre-declared secondary | `analysis.json` → `cohorts.<c>.<trained|zeroshot>.primary.hard`; state: `cohorts.<c>.trained_decisions.s4_state` |
+| `tab:trials`, `sec:where` | relevance AUC (excluded vs not relevant) | trials protocol §1 S3 | pre-declared secondary | `analysis.json` → `cohorts.<c>.<enc>.primary.g1g0` |
 | `tab:trials` | nDCG@10, P@10 | trials protocol §1 S1, S2 | pre-declared secondary | `analysis.json` → `cohorts.<c>.<enc>.primary.<ndcg10|p10>` |
 | `tab:trials` MRR, Recall@10 (marked †) | reciprocal rank of the first eligible trial, share of eligible trials in the top 10 | none | **post hoc** (same scores, weights and bootstrap draws as the confirmatory analysis) | `results/trials_rank_extra/trials_rank_extra.json` → `<2022|2021>.<trained|zeroshot>.<rr|r10>` |
 | `tab:controls` "Shuffled annotations vs. text" (trials rows) | C2 shuffled-topic φ | trials protocol §1 C2 | confirmatory control (label gate) | `analysis.json` → `cohorts.<c>.trained.C2_shuffled`; state: `cohorts.<c>.trained_decisions.c2_state` |
@@ -63,7 +63,7 @@ Paper labels are the LaTeX labels of the submitted source. Result keys are JSON 
 | Paper element | Content | Source |
 |---|---|---|
 | `fig:forest` | H1/H2 (and H1z/H2z) per cohort, 95% intervals | `figures/fig_data.csv` rows `figure = fig3` (column `pid` = value identifier, `source` = originating report line), drawn by `figures/fig3_forest.py` |
-| `fig:contrasts` | GO H3, S2, S3 and trials S4, S3, with ±0.01 bounds | `figures/fig_data.csv` rows `figure = fig4`, drawn by `figures/fig4_contrasts.py` |
+| `fig:threeway` | within-query pooled AUC per cohort and scorer: text only, fused, ontology only, with the paired 95% CI flag of each change | `figures/fig_data.csv` rows `figure = fig4`, drawn by `figures/fig4_threeway.py` |
 | `fig:ontologies` | two illustrative records (GO and MeSH) | `figures/fig_ontologies.py`; needs the raw ontology files (README, Data sources) |
 | `fig:method` | method diagram, no numbers | `figures/fig2_method.py` |
 | Methods "208 variants" sentence, exploratory numbers quoted in the protocols' §0 | the validation-only search and earlier exploration | GO protocol §0.1, §0.1b; trials protocol §0 | exploratory, pre-protocol | `docs/SPLITS_AND_SELECTION.md` C; `results/go_ppi_fusion_best/` |

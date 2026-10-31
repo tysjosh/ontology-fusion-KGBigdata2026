@@ -70,7 +70,7 @@ Values of every table are in the shipped result files listed in `docs/PROTOCOL_M
 ```bash
 .venv/bin/python figures/fig2_method.py      # fig:method
 .venv/bin/python figures/fig3_forest.py      # fig:forest, from figures/fig_data.csv
-.venv/bin/python figures/fig4_contrasts.py   # fig:contrasts, from figures/fig_data.csv
+.venv/bin/python figures/fig4_threeway.py    # fig:threeway, from figures/fig_data.csv
 .venv/bin/python scripts/m3_baselines/summarize.py && .venv/bin/python scripts/m3_baselines/report.py        # other-scorer summary tables
 .venv/bin/python scripts/ontology_only/summarize.py && .venv/bin/python scripts/ontology_only/report.py      # ontology-only summary
 .venv/bin/python scripts/cdclres_fusion/summarize.py && .venv/bin/python scripts/cdclres_fusion/report.py    # ontology-guided-negative encoders summary
