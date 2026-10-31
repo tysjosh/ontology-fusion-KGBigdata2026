@@ -1,0 +1,220 @@
+{
+  "post_hoc": true,
+  "label": "POST HOC: reviewer-requested baseline comparison, not preregistered; descriptive, uncorrected",
+  "baseline": "bm25",
+  "description": "Okapi BM25 (k1 0.9, b 0.4)",
+  "score_function": "BM25",
+  "models": {},
+  "command": "PYTHONHASHSEED=0 TOKENIZERS_PARALLELISM=false HF_HUB_OFFLINE=1 .venv/bin/python scripts/m3_baselines/trials_run.py --baseline bm25",
+  "seeds": {
+    "bootstrap_rng": {
+      "2022": [
+        31415,
+        2022
+      ],
+      "2021": [
+        31415,
+        2021
+      ]
+    },
+    "B": 2000,
+    "draws": "fc.draw_indices(default_rng(seed), n_trained, n_patients, B); zero-shot reuses P with C = 0 (n_trained 19 for 2022, 3 for 2021)"
+  },
+  "libs": {
+    "python": "3.13.5",
+    "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+    "numpy": "2.3.2",
+    "torch": "2.8.0",
+    "transformers": "4.55.4",
+    "sentence_transformers": "5.1.0",
+    "scipy": "1.16.1",
+    "nltk": "3.9.1"
+  },
+  "started_utc": "2026-10-29T03:56:14Z",
+  "reruns": [],
+  "inputs": {
+    "pins_r2_sha256": "b66823783d3967ddf23451c9de673db44d24e3f8618ddea661aad9a8acb8f335",
+    "stored_zeroshot_npz_sha256": {
+      "2022/all": "48f6536a3ded52865466a0d3c219e4d9485e12366f7db24e0beae4068dc472cb",
+      "2021/fold_0": "57d2fe64f242c7ac5a7fb5704e5e5ee4033e7577b057f3cc36e3115dc12cabf0",
+      "2021/fold_1": "347062d2bda12a237a19113acb98307ede8214866ee56b38b67178f7f6d7f34f",
+      "2021/fold_2": "c8eafa83f1a611d2e7d1d4da2abb608b92b4f8a8cca1ca6534bc2e7680132334",
+      "2021/fold_3": "e85b5040d85a7ea3ff58818689971cd8531b7c13932b006e1d73b00292e41e0c",
+      "2021/fold_4": "004f1fb933d55294641128a6b7aafa3fe0fa22ede5db161da50d578bd6496bdb"
+    },
+    "trials_jsonl_sha256": "c393a4608cc65c756475d3b856d7fbdb249d04abefb4c327bfaac23fd4ebde72",
+    "topics_jsonl_sha256": "ab79d0ef3767fb7a1639a431ba90fa5dd2a04a02c918e5f7b42881f0adf70588"
+  },
+  "alignment": {
+    "2022/all/validation": {
+      "n": 3108,
+      "pairs_equal_stored": true,
+      "views_equal_corpus": true
+    },
+    "2022/all/test": {
+      "n": 35394,
+      "pairs_equal_stored": true,
+      "views_equal_corpus": true
+    },
+    "2021/fold_0/validation": {
+      "n": 3575,
+      "pairs_equal_stored": true,
+      "views_equal_corpus": true
+    },
+    "2021/fold_0/test": {
+      "n": 7806,
+      "pairs_equal_stored": true,
+      "views_equal_corpus": true
+    },
+    "2021/fold_1/validation": {
+      "n": 3130,
+      "pairs_equal_stored": true,
+      "views_equal_corpus": true
+    },
+    "2021/fold_1/test": {
+      "n": 6920,
+      "pairs_equal_stored": true,
+      "views_equal_corpus": true
+    },
+    "2021/fold_2/validation": {
+      "n": 3633,
+      "pairs_equal_stored": true,
+      "views_equal_corpus": true
+    },
+    "2021/fold_2/test": {
+      "n": 6936,
+      "pairs_equal_stored": true,
+      "views_equal_corpus": true
+    },
+    "2021/fold_3/validation": {
+      "n": 2633,
+      "pairs_equal_stored": true,
+      "views_equal_corpus": true
+    },
+    "2021/fold_3/test": {
+      "n": 7646,
+      "pairs_equal_stored": true,
+      "views_equal_corpus": true
+    },
+    "2021/fold_4/validation": {
+      "n": 3118,
+      "pairs_equal_stored": true,
+      "views_equal_corpus": true
+    },
+    "2021/fold_4/test": {
+      "n": 6524,
+      "pairs_equal_stored": true,
+      "views_equal_corpus": true
+    }
+  },
+  "bm25_index": {
+    "N": 48714,
+    "vocab": 71179,
+    "avgdl": 178.88245678860287,
+    "seconds": 8.6,
+    "spec": {
+      "k1": 0.9,
+      "b": 0.4,
+      "variant": "Okapi BM25 (not BM25+)",
+      "lowercase": true,
+      "split": "[^a-z0-9]+",
+      "stopwords": [
+        "a",
+        "an",
+        "and",
+        "are",
+        "as",
+        "at",
+        "be",
+        "but",
+        "by",
+        "for",
+        "if",
+        "in",
+        "into",
+        "is",
+        "it",
+        "no",
+        "not",
+        "of",
+        "on",
+        "or",
+        "such",
+        "that",
+        "the",
+        "their",
+        "then",
+        "there",
+        "these",
+        "they",
+        "this",
+        "to",
+        "was",
+        "will",
+        "with"
+      ],
+      "stemmer": "nltk PorterStemmer() default mode",
+      "idf": "ln(1 + (N - df + 0.5)/(df + 0.5))",
+      "query_tf": "multiplicity"
+    }
+  },
+  "bm25_known_item": {
+    "n": 200,
+    "rng": "np.random.default_rng(0).choice(48714, 200, replace=False)",
+    "rank1_rate": 0.92,
+    "pass_threshold": 0.9,
+    "pass": true,
+    "rank1_tied_share": 0.0,
+    "mean_zero_score_fraction": 0.0,
+    "mean_tied_share": 0.5481421152030217,
+    "median_rank": 1.0,
+    "frozen_after_check": true,
+    "tokeniser_fix": null
+  },
+  "smoke": {
+    "finite": true,
+    "length_equals_stored": true,
+    "not_constant_within_query": true,
+    "selected_w_in_grid": true,
+    "pass": true
+  },
+  "determinism": {
+    "pass": true,
+    "check": "BM25 2022 scored twice; validation_text and test_text byte-identical (np.array_equal and sha256 of tobytes)"
+  },
+  "tree": {
+    "2022/all": {
+      "selected_w": {
+        "hierarchy": {
+          "global_z": 0.4,
+          "within_patient_z": 0.3
+        },
+        "exact": {
+          "global_z": 0.5,
+          "within_patient_z": 0.0
+        },
+        "shuffled": {
+          "global_z": 0.1,
+          "within_patient_z": 0.0
+        }
+      },
+      "text_sha256": {
+        "validation": "b4eb72afd6ac6b9a31ab4643e637e78b9586ec115157714679ab48594a002f01",
+        "test": "e27339b48e34fdada4c570132ab4869921caea60b7cef70a34bbadbe3181e346"
+      },
+      "ties": {
+        "validation": 1,
+        "test": 79
+      }
+    }
+  },
+  "scoring_done_utc": "2026-10-29T03:56:45Z",
+  "fused_ties_primary": {
+    "2022/all": {
+      "validation": 1,
+      "test": 59
+    }
+  },
+  "finished_utc": "2026-10-29T03:56:47Z",
+  "seconds": 45.6
+}

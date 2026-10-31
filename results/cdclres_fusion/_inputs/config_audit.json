@@ -1,0 +1,2162 @@
+{
+  "trials": {
+    "runs": {
+      "trials_randwin_f100_s13": {
+        "behavioural_keys_vs_randwin": [],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_randwin_f100_s21": {
+        "behavioural_keys_vs_randwin": [],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_randwin_f100_s42": {
+        "behavioural_keys_vs_randwin": [],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_randwin_f100_s87": {
+        "behavioural_keys_vs_randwin": [],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_randwin_f100_s123": {
+        "behavioural_keys_vs_randwin": [],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_exact_both_f100_s13": {
+        "behavioural_keys_vs_randwin": [
+          "mesh_similarity_mode",
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_exact_both_f100_s21": {
+        "behavioural_keys_vs_randwin": [
+          "mesh_similarity_mode",
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_exact_both_f100_s42": {
+        "behavioural_keys_vs_randwin": [
+          "mesh_similarity_mode",
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_exact_both_f100_s87": {
+        "behavioural_keys_vs_randwin": [
+          "mesh_similarity_mode",
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_exact_both_f100_s123": {
+        "behavioural_keys_vs_randwin": [
+          "mesh_similarity_mode",
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_exact_ineligible_f100_s13": {
+        "behavioural_keys_vs_randwin": [
+          "mesh_similarity_mode",
+          "trials_mesh_tier_scope",
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_exact_ineligible_f100_s21": {
+        "behavioural_keys_vs_randwin": [
+          "mesh_similarity_mode",
+          "trials_mesh_tier_scope",
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_exact_ineligible_f100_s42": {
+        "behavioural_keys_vs_randwin": [
+          "mesh_similarity_mode",
+          "trials_mesh_tier_scope",
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_exact_ineligible_f100_s87": {
+        "behavioural_keys_vs_randwin": [
+          "mesh_similarity_mode",
+          "trials_mesh_tier_scope",
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_exact_ineligible_f100_s123": {
+        "behavioural_keys_vs_randwin": [
+          "mesh_similarity_mode",
+          "trials_mesh_tier_scope",
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_exact_not_relevant_f100_s13": {
+        "behavioural_keys_vs_randwin": [
+          "mesh_similarity_mode",
+          "trials_mesh_tier_scope",
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_exact_not_relevant_f100_s21": {
+        "behavioural_keys_vs_randwin": [
+          "mesh_similarity_mode",
+          "trials_mesh_tier_scope",
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_exact_not_relevant_f100_s42": {
+        "behavioural_keys_vs_randwin": [
+          "mesh_similarity_mode",
+          "trials_mesh_tier_scope",
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_exact_not_relevant_f100_s87": {
+        "behavioural_keys_vs_randwin": [
+          "mesh_similarity_mode",
+          "trials_mesh_tier_scope",
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_exact_not_relevant_f100_s123": {
+        "behavioural_keys_vs_randwin": [
+          "mesh_similarity_mode",
+          "trials_mesh_tier_scope",
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_hierarchy_both_f100_s13": {
+        "behavioural_keys_vs_randwin": [
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_hierarchy_both_f100_s21": {
+        "behavioural_keys_vs_randwin": [
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_hierarchy_both_f100_s42": {
+        "behavioural_keys_vs_randwin": [
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_hierarchy_both_f100_s87": {
+        "behavioural_keys_vs_randwin": [
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_hierarchy_both_f100_s123": {
+        "behavioural_keys_vs_randwin": [
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_hierarchy_ineligible_f100_s13": {
+        "behavioural_keys_vs_randwin": [
+          "trials_mesh_tier_scope",
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_hierarchy_ineligible_f100_s21": {
+        "behavioural_keys_vs_randwin": [
+          "trials_mesh_tier_scope",
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_hierarchy_ineligible_f100_s42": {
+        "behavioural_keys_vs_randwin": [
+          "trials_mesh_tier_scope",
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_hierarchy_ineligible_f100_s87": {
+        "behavioural_keys_vs_randwin": [
+          "trials_mesh_tier_scope",
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_hierarchy_ineligible_f100_s123": {
+        "behavioural_keys_vs_randwin": [
+          "trials_mesh_tier_scope",
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_hierarchy_not_relevant_f100_s13": {
+        "behavioural_keys_vs_randwin": [
+          "trials_mesh_tier_scope",
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_hierarchy_not_relevant_f100_s21": {
+        "behavioural_keys_vs_randwin": [
+          "trials_mesh_tier_scope",
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_hierarchy_not_relevant_f100_s42": {
+        "behavioural_keys_vs_randwin": [
+          "trials_mesh_tier_scope",
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_hierarchy_not_relevant_f100_s87": {
+        "behavioural_keys_vs_randwin": [
+          "trials_mesh_tier_scope",
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "trials_disease_hierarchy_not_relevant_f100_s123": {
+        "behavioural_keys_vs_randwin": [
+          "trials_mesh_tier_scope",
+          "trials_mesh_tiered_negatives",
+          "trials_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      }
+    },
+    "differing_key_sets": {
+      "[]": [
+        "trials_randwin_f100_s13",
+        "trials_randwin_f100_s21",
+        "trials_randwin_f100_s42",
+        "trials_randwin_f100_s87",
+        "trials_randwin_f100_s123"
+      ],
+      "[\"mesh_similarity_mode\", \"trials_mesh_tiered_negatives\", \"trials_tier_sampling\"]": [
+        "trials_disease_exact_both_f100_s13",
+        "trials_disease_exact_both_f100_s21",
+        "trials_disease_exact_both_f100_s42",
+        "trials_disease_exact_both_f100_s87",
+        "trials_disease_exact_both_f100_s123"
+      ],
+      "[\"mesh_similarity_mode\", \"trials_mesh_tier_scope\", \"trials_mesh_tiered_negatives\", \"trials_tier_sampling\"]": [
+        "trials_disease_exact_ineligible_f100_s13",
+        "trials_disease_exact_ineligible_f100_s21",
+        "trials_disease_exact_ineligible_f100_s42",
+        "trials_disease_exact_ineligible_f100_s87",
+        "trials_disease_exact_ineligible_f100_s123",
+        "trials_disease_exact_not_relevant_f100_s13",
+        "trials_disease_exact_not_relevant_f100_s21",
+        "trials_disease_exact_not_relevant_f100_s42",
+        "trials_disease_exact_not_relevant_f100_s87",
+        "trials_disease_exact_not_relevant_f100_s123"
+      ],
+      "[\"trials_mesh_tiered_negatives\", \"trials_tier_sampling\"]": [
+        "trials_disease_hierarchy_both_f100_s13",
+        "trials_disease_hierarchy_both_f100_s21",
+        "trials_disease_hierarchy_both_f100_s42",
+        "trials_disease_hierarchy_both_f100_s87",
+        "trials_disease_hierarchy_both_f100_s123"
+      ],
+      "[\"trials_mesh_tier_scope\", \"trials_mesh_tiered_negatives\", \"trials_tier_sampling\"]": [
+        "trials_disease_hierarchy_ineligible_f100_s13",
+        "trials_disease_hierarchy_ineligible_f100_s21",
+        "trials_disease_hierarchy_ineligible_f100_s42",
+        "trials_disease_hierarchy_ineligible_f100_s87",
+        "trials_disease_hierarchy_ineligible_f100_s123",
+        "trials_disease_hierarchy_not_relevant_f100_s13",
+        "trials_disease_hierarchy_not_relevant_f100_s21",
+        "trials_disease_hierarchy_not_relevant_f100_s42",
+        "trials_disease_hierarchy_not_relevant_f100_s87",
+        "trials_disease_hierarchy_not_relevant_f100_s123"
+      ]
+    },
+    "fixed_hyperparameters": {
+      "batch_size": 64,
+      "freeze_text_encoder": true,
+      "learning_rate": 8.5e-05,
+      "max_negatives_per_anchor": 7,
+      "num_epochs": 15,
+      "projection_dim": 128,
+      "projection_dropout": 0.3,
+      "temperature": 0.07,
+      "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+    },
+    "drift_keys_present_in": []
+  },
+  "proteins": {
+    "runs": {
+      "go_ppi_randwin_f100_s13": {
+        "behavioural_keys_vs_randwin": [],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_randwin_f100_s21": {
+        "behavioural_keys_vs_randwin": [],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_randwin_f100_s42": {
+        "behavioural_keys_vs_randwin": [],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_randwin_f100_s87": {
+        "behavioural_keys_vs_randwin": [],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_randwin_f100_s123": {
+        "behavioural_keys_vs_randwin": [],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_P_exact_f100_s13": {
+        "behavioural_keys_vs_randwin": [
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_P_exact_f100_s21": {
+        "behavioural_keys_vs_randwin": [
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_P_exact_f100_s42": {
+        "behavioural_keys_vs_randwin": [
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_P_exact_f100_s87": {
+        "behavioural_keys_vs_randwin": [
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_P_exact_f100_s123": {
+        "behavioural_keys_vs_randwin": [
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_P_ancestor_f100_s13": {
+        "behavioural_keys_vs_randwin": [
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_P_ancestor_f100_s21": {
+        "behavioural_keys_vs_randwin": [
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_P_ancestor_f100_s42": {
+        "behavioural_keys_vs_randwin": [
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_P_ancestor_f100_s87": {
+        "behavioural_keys_vs_randwin": [
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [
+          "ontology_rank_tie_break",
+          "ordinal_judged_floor",
+          "ordinal_phi_source",
+          "trials_common_validation",
+          "trials_soft_guidance",
+          "trials_soft_mix",
+          "trials_soft_temperature"
+        ],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_P_ancestor_f100_s123": {
+        "behavioural_keys_vs_randwin": [
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_P_simgic_f100_s13": {
+        "behavioural_keys_vs_randwin": [
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_P_simgic_f100_s21": {
+        "behavioural_keys_vs_randwin": [
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_P_simgic_f100_s42": {
+        "behavioural_keys_vs_randwin": [
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_P_simgic_f100_s87": {
+        "behavioural_keys_vs_randwin": [
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [
+          "ontology_rank_tie_break",
+          "ordinal_judged_floor",
+          "ordinal_phi_source",
+          "trials_common_validation",
+          "trials_soft_guidance",
+          "trials_soft_mix",
+          "trials_soft_temperature"
+        ],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_P_simgic_f100_s123": {
+        "behavioural_keys_vs_randwin": [
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_F_exact_f100_s13": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_F_exact_f100_s21": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_F_exact_f100_s42": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_F_exact_f100_s87": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [
+          "ontology_rank_tie_break",
+          "ordinal_judged_floor",
+          "ordinal_phi_source",
+          "trials_common_validation",
+          "trials_soft_guidance",
+          "trials_soft_mix",
+          "trials_soft_temperature"
+        ],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_F_exact_f100_s123": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_F_ancestor_f100_s13": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_F_ancestor_f100_s21": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_F_ancestor_f100_s42": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_F_ancestor_f100_s87": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [
+          "ontology_rank_tie_break",
+          "ordinal_judged_floor",
+          "ordinal_phi_source",
+          "trials_common_validation",
+          "trials_soft_guidance",
+          "trials_soft_mix",
+          "trials_soft_temperature"
+        ],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_F_ancestor_f100_s123": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_F_simgic_f100_s13": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_F_simgic_f100_s21": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_F_simgic_f100_s42": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_F_simgic_f100_s87": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [
+          "ontology_rank_tie_break",
+          "ordinal_judged_floor",
+          "ordinal_phi_source",
+          "trials_common_validation",
+          "trials_soft_guidance",
+          "trials_soft_mix",
+          "trials_soft_temperature"
+        ],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_F_simgic_f100_s123": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_C_exact_f100_s13": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_C_exact_f100_s21": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_C_exact_f100_s42": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_C_exact_f100_s87": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [
+          "ontology_rank_tie_break",
+          "ordinal_judged_floor",
+          "ordinal_phi_source",
+          "trials_common_validation",
+          "trials_soft_guidance",
+          "trials_soft_mix",
+          "trials_soft_temperature"
+        ],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_C_exact_f100_s123": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_C_ancestor_f100_s13": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_C_ancestor_f100_s21": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_C_ancestor_f100_s42": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_C_ancestor_f100_s87": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [
+          "ontology_rank_tie_break",
+          "ordinal_judged_floor",
+          "ordinal_phi_source",
+          "trials_common_validation",
+          "trials_soft_guidance",
+          "trials_soft_mix",
+          "trials_soft_temperature"
+        ],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_C_ancestor_f100_s123": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_C_simgic_f100_s13": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_C_simgic_f100_s21": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_C_simgic_f100_s42": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_C_simgic_f100_s87": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [
+          "ontology_rank_tie_break",
+          "ordinal_judged_floor",
+          "ordinal_phi_source",
+          "trials_common_validation",
+          "trials_soft_guidance",
+          "trials_soft_mix",
+          "trials_soft_temperature"
+        ],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_C_simgic_f100_s123": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_A_exact_f100_s13": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_A_exact_f100_s21": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_A_exact_f100_s42": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_A_exact_f100_s87": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [
+          "ontology_rank_tie_break",
+          "ordinal_judged_floor",
+          "ordinal_phi_source",
+          "trials_common_validation",
+          "trials_soft_guidance",
+          "trials_soft_mix",
+          "trials_soft_temperature"
+        ],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_A_exact_f100_s123": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_A_ancestor_f100_s13": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_A_ancestor_f100_s21": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_A_ancestor_f100_s42": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_A_ancestor_f100_s87": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [
+          "ontology_rank_tie_break",
+          "ordinal_judged_floor",
+          "ordinal_phi_source",
+          "trials_common_validation",
+          "trials_soft_guidance",
+          "trials_soft_mix",
+          "trials_soft_temperature"
+        ],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_A_ancestor_f100_s123": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling",
+          "go_similarity_mode"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_A_simgic_f100_s13": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_A_simgic_f100_s21": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_A_simgic_f100_s42": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_A_simgic_f100_s87": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [
+          "ontology_rank_tie_break",
+          "ordinal_judged_floor",
+          "ordinal_phi_source",
+          "trials_common_validation",
+          "trials_soft_guidance",
+          "trials_soft_mix",
+          "trials_soft_temperature"
+        ],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      },
+      "go_ppi_go_A_simgic_f100_s123": {
+        "behavioural_keys_vs_randwin": [
+          "go_aspect",
+          "go_ppi_go_tiered_negatives",
+          "go_ppi_tier_sampling"
+        ],
+        "inert_drift_keys_vs_randwin": [],
+        "fixed": {
+          "temperature": 0.07,
+          "learning_rate": 8.5e-05,
+          "batch_size": 64,
+          "num_epochs": 15,
+          "max_negatives_per_anchor": 7,
+          "projection_dim": 128,
+          "projection_dropout": 0.3,
+          "freeze_text_encoder": true,
+          "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+        }
+      }
+    },
+    "differing_key_sets": {
+      "[]": [
+        "go_ppi_randwin_f100_s13",
+        "go_ppi_randwin_f100_s21",
+        "go_ppi_randwin_f100_s42",
+        "go_ppi_randwin_f100_s87",
+        "go_ppi_randwin_f100_s123"
+      ],
+      "[\"go_ppi_go_tiered_negatives\", \"go_ppi_tier_sampling\", \"go_similarity_mode\"]": [
+        "go_ppi_go_P_exact_f100_s13",
+        "go_ppi_go_P_exact_f100_s21",
+        "go_ppi_go_P_exact_f100_s42",
+        "go_ppi_go_P_exact_f100_s87",
+        "go_ppi_go_P_exact_f100_s123",
+        "go_ppi_go_P_ancestor_f100_s13",
+        "go_ppi_go_P_ancestor_f100_s21",
+        "go_ppi_go_P_ancestor_f100_s42",
+        "go_ppi_go_P_ancestor_f100_s87",
+        "go_ppi_go_P_ancestor_f100_s123"
+      ],
+      "[\"go_ppi_go_tiered_negatives\", \"go_ppi_tier_sampling\"]": [
+        "go_ppi_go_P_simgic_f100_s13",
+        "go_ppi_go_P_simgic_f100_s21",
+        "go_ppi_go_P_simgic_f100_s42",
+        "go_ppi_go_P_simgic_f100_s87",
+        "go_ppi_go_P_simgic_f100_s123"
+      ],
+      "[\"go_aspect\", \"go_ppi_go_tiered_negatives\", \"go_ppi_tier_sampling\", \"go_similarity_mode\"]": [
+        "go_ppi_go_F_exact_f100_s13",
+        "go_ppi_go_F_exact_f100_s21",
+        "go_ppi_go_F_exact_f100_s42",
+        "go_ppi_go_F_exact_f100_s87",
+        "go_ppi_go_F_exact_f100_s123",
+        "go_ppi_go_F_ancestor_f100_s13",
+        "go_ppi_go_F_ancestor_f100_s21",
+        "go_ppi_go_F_ancestor_f100_s42",
+        "go_ppi_go_F_ancestor_f100_s87",
+        "go_ppi_go_F_ancestor_f100_s123",
+        "go_ppi_go_C_exact_f100_s13",
+        "go_ppi_go_C_exact_f100_s21",
+        "go_ppi_go_C_exact_f100_s42",
+        "go_ppi_go_C_exact_f100_s87",
+        "go_ppi_go_C_exact_f100_s123",
+        "go_ppi_go_C_ancestor_f100_s13",
+        "go_ppi_go_C_ancestor_f100_s21",
+        "go_ppi_go_C_ancestor_f100_s42",
+        "go_ppi_go_C_ancestor_f100_s87",
+        "go_ppi_go_C_ancestor_f100_s123",
+        "go_ppi_go_A_exact_f100_s13",
+        "go_ppi_go_A_exact_f100_s21",
+        "go_ppi_go_A_exact_f100_s42",
+        "go_ppi_go_A_exact_f100_s87",
+        "go_ppi_go_A_exact_f100_s123",
+        "go_ppi_go_A_ancestor_f100_s13",
+        "go_ppi_go_A_ancestor_f100_s21",
+        "go_ppi_go_A_ancestor_f100_s42",
+        "go_ppi_go_A_ancestor_f100_s87",
+        "go_ppi_go_A_ancestor_f100_s123"
+      ],
+      "[\"go_aspect\", \"go_ppi_go_tiered_negatives\", \"go_ppi_tier_sampling\"]": [
+        "go_ppi_go_F_simgic_f100_s13",
+        "go_ppi_go_F_simgic_f100_s21",
+        "go_ppi_go_F_simgic_f100_s42",
+        "go_ppi_go_F_simgic_f100_s87",
+        "go_ppi_go_F_simgic_f100_s123",
+        "go_ppi_go_C_simgic_f100_s13",
+        "go_ppi_go_C_simgic_f100_s21",
+        "go_ppi_go_C_simgic_f100_s42",
+        "go_ppi_go_C_simgic_f100_s87",
+        "go_ppi_go_C_simgic_f100_s123",
+        "go_ppi_go_A_simgic_f100_s13",
+        "go_ppi_go_A_simgic_f100_s21",
+        "go_ppi_go_A_simgic_f100_s42",
+        "go_ppi_go_A_simgic_f100_s87",
+        "go_ppi_go_A_simgic_f100_s123"
+      ]
+    },
+    "fixed_hyperparameters": {
+      "batch_size": 64,
+      "freeze_text_encoder": true,
+      "learning_rate": 8.5e-05,
+      "max_negatives_per_anchor": 7,
+      "num_epochs": 15,
+      "projection_dim": 128,
+      "projection_dropout": 0.3,
+      "temperature": 0.07,
+      "text_encoder_model": "sentence-transformers/all-mpnet-base-v2"
+    },
+    "drift_keys_present_in": [
+      "go_ppi_go_A_ancestor_f100_s123",
+      "go_ppi_go_A_ancestor_f100_s87",
+      "go_ppi_go_A_exact_f100_s123",
+      "go_ppi_go_A_exact_f100_s87",
+      "go_ppi_go_A_simgic_f100_s123",
+      "go_ppi_go_A_simgic_f100_s87",
+      "go_ppi_go_C_ancestor_f100_s123",
+      "go_ppi_go_C_ancestor_f100_s87",
+      "go_ppi_go_C_exact_f100_s123",
+      "go_ppi_go_C_exact_f100_s87",
+      "go_ppi_go_C_simgic_f100_s123",
+      "go_ppi_go_C_simgic_f100_s87",
+      "go_ppi_go_F_ancestor_f100_s123",
+      "go_ppi_go_F_ancestor_f100_s87",
+      "go_ppi_go_F_exact_f100_s123",
+      "go_ppi_go_F_exact_f100_s87",
+      "go_ppi_go_F_simgic_f100_s123",
+      "go_ppi_go_F_simgic_f100_s87",
+      "go_ppi_go_P_ancestor_f100_s123",
+      "go_ppi_go_P_ancestor_f100_s87",
+      "go_ppi_go_P_exact_f100_s123",
+      "go_ppi_go_P_simgic_f100_s123",
+      "go_ppi_go_P_simgic_f100_s87",
+      "go_ppi_randwin_f100_s123"
+    ],
+    "drift_note": "7 inert TrainingConfig keys at default values; present in all s123 configs and the s87 configs of the 11 GO arms other than go_P_exact; not read by the GO/PPI path"
+  }
+}

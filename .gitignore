@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environments and secrets
+.venv/
+venv/
+.env
+.env.*
+.cache/
+
+# Model checkpoints and arrays
+checkpoints/
+*.pt
+*.ckpt
+*.bin
+*.safetensors
+*.pkl
+*.npz
+*.npy
+
+# Data downloads (see README "Data sources and licences")
+data/
+downloads/
+preprocess/
+dataset/
+embedding_cache/
+*.obo
+*.gaf.gz
+*.fa.gz
+*.txt.gz
+*.tar
+*.tar.gz
+
+# Generated figures and run logs
+figures/*.pdf
+figures/*.png
+results/**/cache/
+results/**/logs/
+results/**/_logs/
+trec-clinical-trials/

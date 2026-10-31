@@ -1,0 +1,31 @@
+{
+  "schema": "go_ppi_fusion_confirm/scores/v1",
+  "created_utc": "2026-10-13T13:24:31Z",
+  "confirmatory": true,
+  "pins": {
+    "path": "results/go_ppi_fusion_confirm/pins_r3.json",
+    "sha256": "965e56f4bb062eba0346c6b9b2809248023ea34adc7a855d732235aeee7c2630"
+  },
+  "ledger": {
+    "path": "results/go_ppi_fusion_confirm/run_ledger.json",
+    "sha256": "c565c5ad357161fe9b650ad2bddcb3d183bb6b95b78c087238bee0b68128ab47"
+  },
+  "excluded_runs": [],
+  "groups": {
+    "A/all": 20,
+    "huri/all": 20,
+    "B/fold_0": 4,
+    "B/fold_1": 4,
+    "B/fold_2": 4,
+    "B/fold_3": 4,
+    "B/fold_4": 4,
+    "apub/all": 15
+  },
+  "device": "cpu",
+  "run_env": {
+    "PYTHONHASHSEED": "0",
+    "HF_HUB_OFFLINE": "1",
+    "CUDA_VISIBLE_DEVICES": ""
+  },
+  "seconds": 862.6
+}

@@ -1,0 +1,39 @@
+{
+  "created_utc": "2026-10-29T03:45:30Z",
+  "goppi": {
+    "string_fasta_sha256": "afe5ebc2d26777a930f947f350c01dc4261d6fa29dd3f217b22fc0225e066ee1",
+    "string_fasta_records": 19699,
+    "mpnet_chunks": 25
+  },
+  "literature": {
+    "trec22.pdf": "9a0936432393181ee0cca7e8d7ae5dfe9a537d8a5dbe276038394c21d368d5e4",
+    "kusa.pdf": "777b0e0763299911919ab3faaab6038c4495dc544a614839d6dce931b81fb42c"
+  },
+  "models": {
+    "spubmedbert": {
+      "repo": "pritamdeka/S-PubMedBert-MS-MARCO",
+      "revision": "96786c7024f95c5aac7f2b9a18086c7b97b23036",
+      "path": "~/.cache/huggingface/hub/models--pritamdeka--S-PubMedBert-MS-MARCO/snapshots/96786c7024f95c5aac7f2b9a18086c7b97b23036"
+    },
+    "medcpt_query": {
+      "repo": "ncbi/MedCPT-Query-Encoder",
+      "revision": "d83a36cc6b8e3a5c5e9d9d6ba156808c1643dcbc",
+      "path": "~/.cache/huggingface/hub/models--ncbi--MedCPT-Query-Encoder/snapshots/d83a36cc6b8e3a5c5e9d9d6ba156808c1643dcbc"
+    },
+    "medcpt_article": {
+      "repo": "ncbi/MedCPT-Article-Encoder",
+      "revision": "d05a736da4bb84ee4057b7f7999485be6ed85465",
+      "path": "~/.cache/huggingface/hub/models--ncbi--MedCPT-Article-Encoder/snapshots/d05a736da4bb84ee4057b7f7999485be6ed85465"
+    },
+    "esm2_150m": {
+      "repo": "facebook/esm2_t30_150M_UR50D",
+      "revision": "a695f6045e2e32885fa60af20c13cb35398ce30c",
+      "path": "~/.cache/huggingface/hub/models--facebook--esm2_t30_150M_UR50D/snapshots/a695f6045e2e32885fa60af20c13cb35398ce30c"
+    },
+    "esm2_35m": {
+      "repo": "facebook/esm2_t12_35M_UR50D",
+      "revision": "6fbf070e65b0b7291e7bbcd451118c216cff79d8",
+      "path": "~/.cache/huggingface/hub/models--facebook--esm2_t12_35M_UR50D/snapshots/6fbf070e65b0b7291e7bbcd451118c216cff79d8"
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "post_hoc": true,
+  "label": "POST HOC: reviewer-requested baseline comparison, not preregistered; descriptive, uncorrected",
+  "baseline": "esm2_150m",
+  "description": "ESM-2 150M sequence embedding, zero-shot",
+  "score_function": "cosine",
+  "input": "STRING v12 sequence, 1,022-residue truncation",
+  "models": {
+    "esm2_150m": {
+      "repo": "facebook/esm2_t30_150M_UR50D",
+      "revision": "a695f6045e2e32885fa60af20c13cb35398ce30c"
+    }
+  },
+  "command": "PYTHONHASHSEED=0 TOKENIZERS_PARALLELISM=false HF_HUB_OFFLINE=1 .venv/bin/python scripts/m3_baselines/goppi_run.py --baseline esm2_150m",
+  "seeds": {
+    "bootstrap_rng": {
+      "A": [
+        31415,
+        1
+      ],
+      "Bclean": [
+        31415,
+        2
+      ],
+      "huri": [
+        31415,
+        3
+      ]
+    },
+    "B": 2000,
+    "draws": "fc.Draws(seed, n_trained, n_anchors, B[, strata, extra_models]).zero_shot(), as an.main (A: 19 trained + 15 published; Bclean: 3; HuRI: 19)"
+  },
+  "libs": {
+    "python": "3.13.5",
+    "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+    "numpy": "2.3.2",
+    "torch": "2.8.0",
+    "transformers": "4.55.4",
+    "sentence_transformers": "5.1.0",
+    "scipy": "1.16.1",
+    "nltk": "3.9.1"
+  },
+  "started_utc": "2026-10-29T06:36:04Z",
+  "reruns": [],
+  "embeddings": {
+    "proteins": {
+      "created_utc": "2026-10-29T06:28:34Z",
+      "model": "facebook/esm2_t30_150M_UR50D",
+      "revision": "a695f6045e2e32885fa60af20c13cb35398ce30c",
+      "side": "seq",
+      "n": 15155,
+      "dim": 640,
+      "device_check": {
+        "device": "mps",
+        "n": 64,
+        "min_cosine": 0.9999998807907104,
+        "pass": true
+      },
+      "encoder": {
+        "max_residues": 1022,
+        "pooling": "mean of last hidden layer over residues (BOS/EOS/pad excluded)",
+        "token_budget": 8192
+      },
+      "seconds": 1675.9,
+      "libs": {
+        "python": "3.13.5",
+        "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+        "numpy": "2.3.2",
+        "torch": "2.8.0",
+        "transformers": "4.55.4",
+        "sentence_transformers": "5.1.0",
+        "scipy": "1.16.1",
+        "nltk": "3.9.1"
+      },
+      "embeddings_sha256": "3b83d278d489d65be1ef400c9b08f0909796b9ca50f31e1a0713c5b133fc8c9b",
+      "truncation": "sequences cut to 1,022 residues; count in ../timing.json"
+    }
+  },
+  "inputs": {
+    "pins_r3_sha256": "965e56f4bb062eba0346c6b9b2809248023ea34adc7a855d732235aeee7c2630",
+    "proteins_jsonl_sha256": "4c542c739c06754a4f24508f9c58af007f2f8f629f9b160ff7bd3fda09b711ff",
+    "stored_zeroshot_npz_sha256": {
+      "A/all": "3a888d792c695da9635edd9516c6dd5d6f7cccd8e75c21150887724daf5ee62b",
+      "B/fold_0": "28135a548f8bd17c662b10ac42251d73e4e1d79260e698d7b9d06e7877e035bb",
+      "B/fold_1": "f91d3c6fe9d80393be1cc650d1534c8b0662ce1a4575c1d138a4a402365e07d4",
+      "B/fold_2": "7b45e5b9b984af2075da3bc882af1815473c0d5bb034c61f18ce825a89badf37",
+      "B/fold_3": "2c13f6a10159c7e773d89426c04fe83e3ee8797ccc9bed1b1354aa7781a15a12",
+      "B/fold_4": "2bdcba8fe177cc212be0be9f13cdd05dc613a978151b004ae4a4564774991db6",
+      "huri/all": "bbb25abaaec6383db7671d24993dae9c6a66d1ab19bbe2a96f0af52ea16203aa"
+    }
+  },
+  "esm_timing": {
+    "model": "facebook/esm2_t30_150M_UR50D",
+    "revision": "a695f6045e2e32885fa60af20c13cb35398ce30c",
+    "proteins": 15155,
+    "sequences_found": 15155,
+    "n_truncated_1022": 1945,
+    "sample_seconds": 59.3,
+    "projected_hours": 1.25,
+    "limit_hours": 2.0,
+    "pass": true,
+    "device": "mps"
+  },
+  "string_fasta_sha256": "afe5ebc2d26777a930f947f350c01dc4261d6fa29dd3f217b22fc0225e066ee1",
+  "smoke": {
+    "finite": true,
+    "length_equals_stored": true,
+    "not_constant_within_query": true,
+    "selected_w_in_grid": true,
+    "pass": true
+  },
+  "tree": {
+    "A/all": {
+      "text_sha256": {
+        "validation_text": "455a46b91c6164919606a2df572e3123f67ddcba99a77f962b76210c8fdc3db6",
+        "test_text": "bdfd7be232ceaa7d9cd3e06716c7b0ac4652ff843ee82c44121e7b51e4975e1a"
+      },
+      "ties": {
+        "validation_text": 0,
+        "test_text": 0
+      }
+    },
+    "B/fold_0": {
+      "text_sha256": {
+        "validation_text": "d9c6d0e7e829fed40403ea79162161e2b3231d2edd03e02c5d3048596ddec9a9",
+        "test_text": "6501db5d48e909e6c3c80f8a63e4660bcfe25a3081179fb1033e057f6367b8fa"
+      },
+      "ties": {
+        "validation_text": 0,
+        "test_text": 0
+      }
+    },
+    "B/fold_1": {
+      "text_sha256": {
+        "validation_text": "95110773c2416b97205dcb4d718605d28c1bbfd0ba86b9432106b3ba4fc1cd60",
+        "test_text": "9e5f0fa703fe1f6b1cb3ae1077ca04bc970067d73d9658b44d3f8aca5da3a050"
+      },
+      "ties": {
+        "validation_text": 0,
+        "test_text": 0
+      }
+    },
+    "B/fold_2": {
+      "text_sha256": {
+        "validation_text": "d6eba905b2df9c5f0713ec11d45170d17acd5b68936567edd02512ffd020c58e",
+        "test_text": "63db10af28ceb1c537103be0f8a89998fe582ac3e876002f26c83451cbae8300"
+      },
+      "ties": {
+        "validation_text": 0,
+        "test_text": 0
+      }
+    },
+    "B/fold_3": {
+      "text_sha256": {
+        "validation_text": "9369cab658d9dd2119bd09291fa1969174626fcc0c2250e37d6382805dec87e8",
+        "test_text": "91afe4a463efb1d3910e431358f9675f64885985a4800474a4132b4494efb43f"
+      },
+      "ties": {
+        "validation_text": 0,
+        "test_text": 0
+      }
+    },
+    "B/fold_4": {
+      "text_sha256": {
+        "validation_text": "6eb15432962cc3b6d3af8ef50c84f7a3a3a7738bb9993c34c19d65797f51f4f5",
+        "test_text": "90531ce255840477614005e2adbb9a692af44670d83186b9fa9b7826f774fc2f"
+      },
+      "ties": {
+        "validation_text": 0,
+        "test_text": 0
+      }
+    },
+    "huri/all": {
+      "text_sha256": {
+        "test_text": "915bda00edf00d7812ea1aaf1752959df559658689d7b3198117a20b7ceb4c18",
+        "test_g1u_text": "c4d9f2af207d1695ea1d3731c85df8496597db94ffdcefec17e593510eca6b53"
+      },
+      "ties": {
+        "test_text": 0,
+        "test_g1u_text": 0
+      }
+    }
+  },
+  "tree_dir": "results/m3_baselines/esm2_150m_goppi_scores",
+  "scoring_done_utc": "2026-10-29T06:36:07Z",
+  "finished_utc": "2026-10-29T06:36:34Z",
+  "seconds": 61.3
+}

@@ -1,0 +1,474 @@
+{
+  "passed": true,
+  "target": 0.6134137194792973,
+  "source": "<internal-notes>/hf_cdcl_results/clinical-trial/mesh_disease_decomposition/trials_randwin_f100_s13/eval_validation2021/phase1_evaluation_results.json metrics.auc_roc",
+  "reproduced": 0.6134141617121842,
+  "abs_diff": 4.422328868658454e-07,
+  "primary_gate": "G1",
+  "tolerance": 0.0001,
+  "all_gates_passed": {
+    "G1": true,
+    "G2": true,
+    "G2b": true,
+    "G3a": true,
+    "G3b": true,
+    "G3c": true
+  },
+  "post_hoc": true,
+  "label": "POST HOC: complementarity of inference-time fusion with ontology-guided training negatives; not preregistered; descriptive, uncorrected",
+  "created_utc": "2026-10-29T11:15:42Z",
+  "seconds": {
+    "trials": 24.6,
+    "proteins": 22.4
+  },
+  "eval_code_sha256": {
+    "trials_domain/fusion_confirm.py": "c8c7b71fe42a88a69d8d5b9a9bd72281d2bce69f82b0965fcb0623091be22dce",
+    "go_ppi_domain/fusion_confirm.py": "a8d27b89a35e2404fe5d301a634eef9e1e0cbb465e3b33aa74ba5732379debbd",
+    "scripts/trials_fusion_confirm/analyze.py": "dac08614c06c8ffee66645e7553963add8333bded561712d9a212da322f9843e",
+    "scripts/trials_fusion_confirm/score.py": "c472eb4733170ec1b40acdd45304c326fbfc9c0e2716aa7f1943461e003167e5",
+    "scripts/go_ppi_fusion_confirm/analyze.py": "cdb77681c807309f3f64ecf7b3288f072612875b51667d995fdba3b93b6d92ec",
+    "scripts/go_ppi_fusion_confirm/score.py": "1621660130089f4f603a9b2cfdc48af73b971827a3560934abae452cdcac45f2",
+    "scripts/evaluate_publication_fusion.py": "606793ef413229dc9fcec9e6facb0f89b363476e402c98b8719b1bd760616947",
+    "run_phase1_embedding_evaluation.py": "7755c78c16e39e6c8ed3bac6a8be5b72e95552ccef0c8decf866b39488555108",
+    "scripts/trials_rank_extra/trials_rank_extra.py": "62491de30122403ba6b5c4c37e6f5cc2b3eb83f16886121b73895117c91e4a33",
+    "go_ppi_fusion/fusion.py": "26c957dbd402db277cb6a9f444dfc41bf53a5b1947a647a784f6339c0b625a9b",
+    "go_ppi_fusion/metrics.py": "e862cf53d2cf439ea62d7b3ddfa17c24b075b0ece4c28c9fac1746cfd8705473",
+    "scripts/m3_baselines/common.py": "00757fc7400357417a24c320414bc4ae4d57e71289218d84144c3439cda71d33"
+  },
+  "gates": {
+    "G1": {
+      "what": "validation global AUC (grade 2 vs rest, 3,108 pairs) of best_checkpoint.pt via epf.text_scores and sklearn roc_auc_score, on a fresh CPU MPNet encode of the validation texts at SentenceTransformer's default max_seq_length 384, i.e. the embedding source of the stored number (run_phase1_embedding_evaluation.py encodes afresh)",
+      "target": 0.6134137194792973,
+      "reproduced": 0.6134141617121842,
+      "abs_diff": 4.422328868658454e-07,
+      "source": "<internal-notes>/hf_cdcl_results/clinical-trial/mesh_disease_decomposition/trials_randwin_f100_s13/eval_validation2021/phase1_evaluation_results.json metrics.auc_roc",
+      "tolerance": 0.0001,
+      "max_abs_diff_all_35": 1.5478151043080146e-06,
+      "validation_counts": {
+        "0": 900,
+        "1": 1046,
+        "2": 1162
+      },
+      "fresh_encode": {
+        "file": "preprocess/trec_ct_splits/validation.jsonl",
+        "file_sha256": "5defb59b858bdeeed2c04ad737e20def86bc53196dd27ac3828a41d4375cdfe1",
+        "n_texts": 3055,
+        "device": "cpu",
+        "max_seq_length": 384,
+        "snapshot": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+        "seconds": 364.8,
+        "utc": "2026-10-29T11:10:54Z"
+      },
+      "paper_path_diagnostic": {
+        "note": "the paper's scoring path (frozen text cache) differs from the stored number because the cache was encoded at max_seq_length 512: for 1,331 of the 3,055 validation texts (all longer than 384 tokens) the cached vector has cosine < 0.999 with the 384-token encode (minimum 0.888); re-encoding 20 of them at 512 gives cosine 1.000 with the cache. The decomposition heads were trained on this cache (27,631 entries, as the training log's cache check), so test scoring keeps the paper's path",
+        "embedding_sources": {
+          "frozen_cache": 3055,
+          "chunks": 0,
+          "fresh_encoded": 0
+        },
+        "max_abs_diff_all_35": 0.0039951319003808106
+      },
+      "runs": [
+        {
+          "run": "trials_randwin_f100_s13",
+          "stored": 0.6134137194792973,
+          "reproduced": 0.6134141617121842,
+          "abs_diff": 4.422328868658454e-07,
+          "paper_path_auc_diagnostic": 0.6097865253408289,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_randwin_f100_s21",
+          "stored": 0.6152507548915379,
+          "reproduced": 0.6152507548915378,
+          "abs_diff": 1.1102230246251565e-16,
+          "paper_path_auc_diagnostic": 0.6137935975291565,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_randwin_f100_s42",
+          "stored": 0.6397385165386255,
+          "reproduced": 0.6397385165386255,
+          "abs_diff": 0.0,
+          "paper_path_auc_diagnostic": 0.6393294511182301,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_randwin_f100_s87",
+          "stored": 0.6471191623047763,
+          "reproduced": 0.6471202678869936,
+          "abs_diff": 1.105582217331147e-06,
+          "paper_path_auc_diagnostic": 0.6451983237604655,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_randwin_f100_s123",
+          "stored": 0.6341075651895498,
+          "reproduced": 0.6341073440731063,
+          "abs_diff": 2.2111644348843384e-07,
+          "paper_path_auc_diagnostic": 0.6323470360667454,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_exact_both_f100_s13",
+          "stored": 0.6177040418316931,
+          "reproduced": 0.6177040418316931,
+          "abs_diff": 0.0,
+          "paper_path_auc_diagnostic": 0.6151450612315655,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_exact_both_f100_s21",
+          "stored": 0.6111373256939077,
+          "reproduced": 0.6111362201116903,
+          "abs_diff": 1.105582217331147e-06,
+          "paper_path_auc_diagnostic": 0.608133237693101,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_exact_both_f100_s42",
+          "stored": 0.6469937892813362,
+          "reproduced": 0.6469937892813362,
+          "abs_diff": 0.0,
+          "paper_path_auc_diagnostic": 0.6452721766525801,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_exact_both_f100_s87",
+          "stored": 0.6540544795538047,
+          "reproduced": 0.6540549217866916,
+          "abs_diff": 4.422328868658454e-07,
+          "paper_path_auc_diagnostic": 0.6540695154719598,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_exact_both_f100_s123",
+          "stored": 0.6491815153728996,
+          "reproduced": 0.6491810731400127,
+          "abs_diff": 4.422328868658454e-07,
+          "paper_path_auc_diagnostic": 0.6499417137055048,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_exact_ineligible_f100_s13",
+          "stored": 0.620882369589944,
+          "reproduced": 0.6208825907063875,
+          "abs_diff": 2.2111644348843384e-07,
+          "paper_path_auc_diagnostic": 0.6192500880043444,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_exact_ineligible_f100_s21",
+          "stored": 0.6301287959059848,
+          "reproduced": 0.6301287959059848,
+          "abs_diff": 0.0,
+          "paper_path_auc_diagnostic": 0.63066257100049,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_exact_ineligible_f100_s42",
+          "stored": 0.6548613334559792,
+          "reproduced": 0.6548611123395359,
+          "abs_diff": 2.2111644326638924e-07,
+          "paper_path_auc_diagnostic": 0.6544577959466703,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_exact_ineligible_f100_s87",
+          "stored": 0.6519487876627639,
+          "reproduced": 0.6519487876627637,
+          "abs_diff": 2.220446049250313e-16,
+          "paper_path_auc_diagnostic": 0.6522791356292886,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_exact_ineligible_f100_s123",
+          "stored": 0.631366605756457,
+          "reproduced": 0.6313655001742396,
+          "abs_diff": 1.105582217331147e-06,
+          "paper_path_auc_diagnostic": 0.6290320583464382,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_exact_not_relevant_f100_s13",
+          "stored": 0.6225869562525538,
+          "reproduced": 0.6225867351361105,
+          "abs_diff": 2.2111644326638924e-07,
+          "paper_path_auc_diagnostic": 0.6200794957837517,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_exact_not_relevant_f100_s21",
+          "stored": 0.6309566558702877,
+          "reproduced": 0.6309566558702877,
+          "abs_diff": 0.0,
+          "paper_path_auc_diagnostic": 0.6277933640301921,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_exact_not_relevant_f100_s42",
+          "stored": 0.6573320885951677,
+          "reproduced": 0.6573305407800634,
+          "abs_diff": 1.5478151043080146e-06,
+          "paper_path_auc_diagnostic": 0.6562572415635233,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_exact_not_relevant_f100_s87",
+          "stored": 0.6530349116330245,
+          "reproduced": 0.6530335849343638,
+          "abs_diff": 1.3266986607085585e-06,
+          "paper_path_auc_diagnostic": 0.6521212584886603,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_exact_not_relevant_f100_s123",
+          "stored": 0.6528359068339132,
+          "reproduced": 0.6528352434845829,
+          "abs_diff": 6.633493303542792e-07,
+          "paper_path_auc_diagnostic": 0.6524018552554072,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_hierarchy_both_f100_s13",
+          "stored": 0.6203286940155277,
+          "reproduced": 0.6203284728990843,
+          "abs_diff": 2.2111644337741154e-07,
+          "paper_path_auc_diagnostic": 0.6175337821702314,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_hierarchy_both_f100_s21",
+          "stored": 0.6095492673969996,
+          "reproduced": 0.6095488251641126,
+          "abs_diff": 4.422328869768677e-07,
+          "paper_path_auc_diagnostic": 0.6055541354966187,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_hierarchy_both_f100_s42",
+          "stored": 0.6225500298064965,
+          "reproduced": 0.6225493664571662,
+          "abs_diff": 6.633493303542792e-07,
+          "paper_path_auc_diagnostic": 0.6219351049772426,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_hierarchy_both_f100_s87",
+          "stored": 0.6441555386131224,
+          "reproduced": 0.6441555386131222,
+          "abs_diff": 1.1102230246251565e-16,
+          "paper_path_auc_diagnostic": 0.643177098350825,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_hierarchy_both_f100_s123",
+          "stored": 0.6486663140596449,
+          "reproduced": 0.6486663140596449,
+          "abs_diff": 0.0,
+          "paper_path_auc_diagnostic": 0.6476398915291175,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_hierarchy_ineligible_f100_s13",
+          "stored": 0.6275868412720033,
+          "reproduced": 0.6275868412720033,
+          "abs_diff": 0.0,
+          "paper_path_auc_diagnostic": 0.6250466555695694,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_hierarchy_ineligible_f100_s21",
+          "stored": 0.6219282503674955,
+          "reproduced": 0.6219280292510521,
+          "abs_diff": 2.2111644348843384e-07,
+          "paper_path_auc_diagnostic": 0.6220021032596101,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_hierarchy_ineligible_f100_s42",
+          "stored": 0.6478229759442998,
+          "reproduced": 0.6478238604100737,
+          "abs_diff": 8.844657738427131e-07,
+          "paper_path_auc_diagnostic": 0.6466545966570731,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_hierarchy_ineligible_f100_s87",
+          "stored": 0.6268401310424492,
+          "reproduced": 0.6268390254602317,
+          "abs_diff": 1.1055822174421692e-06,
+          "paper_path_auc_diagnostic": 0.626909782722138,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_hierarchy_ineligible_f100_s123",
+          "stored": 0.6439649362388623,
+          "reproduced": 0.6439649362388623,
+          "abs_diff": 0.0,
+          "paper_path_auc_diagnostic": 0.6437442620282923,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_hierarchy_not_relevant_f100_s13",
+          "stored": 0.6265800981049436,
+          "reproduced": 0.6265803192213871,
+          "abs_diff": 2.2111644348843384e-07,
+          "paper_path_auc_diagnostic": 0.623398011367154,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_hierarchy_not_relevant_f100_s21",
+          "stored": 0.6328699764555211,
+          "reproduced": 0.6328693131061908,
+          "abs_diff": 6.633493303542792e-07,
+          "paper_path_auc_diagnostic": 0.6315917022958961,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_hierarchy_not_relevant_f100_s42",
+          "stored": 0.6362718529381068,
+          "reproduced": 0.6362716318216634,
+          "abs_diff": 2.2111644348843384e-07,
+          "paper_path_auc_diagnostic": 0.63596759671191,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_hierarchy_not_relevant_f100_s87",
+          "stored": 0.6629371693203587,
+          "reproduced": 0.6629371693203588,
+          "abs_diff": 1.1102230246251565e-16,
+          "paper_path_auc_diagnostic": 0.662650381293195,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        },
+        {
+          "run": "trials_disease_hierarchy_not_relevant_f100_s123",
+          "stored": 0.6356474201017843,
+          "reproduced": 0.6356465356360105,
+          "abs_diff": 8.844657738427131e-07,
+          "paper_path_auc_diagnostic": 0.6347227111352473,
+          "stored_dataset_size": 3108,
+          "counts_equal": true
+        }
+      ],
+      "passed": true
+    },
+    "G3a": {
+      "what": "TREC-CT 2022 trained primary \u0394 pooled AUC (P104) via an.assemble_2022 + C19,P + fc.summarize",
+      "target": {
+        "point": 0.008130328340083865,
+        "ci95": [
+          0.0038075551940810626,
+          0.01353139312587327
+        ]
+      },
+      "reproduced": {
+        "point": 0.008130328340083865,
+        "ci95": [
+          0.0038075551940810626,
+          0.01353139312587327
+        ]
+      },
+      "abs_diff": 0.0,
+      "source": "results/m3_baselines/_inputs/trials/analysis.json cohorts/2022/trained/primary/pooled (sha256 90583a6fe54d49ec0caf362ef8596dbb29b9055afa26f034bc3d5ec0a9a86a0a)",
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    "G3c": {
+      "what": "TREC-CT 2022 trained (19 models) text-only pooled AUC level via ppm(zapply(test_text, zstats(validation_text))) and fc.point_stat",
+      "target": 0.7813868575063643,
+      "reproduced": 0.7813868575063643,
+      "abs_diff": 0.0,
+      "source": "results/trials_rank_extra/trials_rank_extra.json 2022/trained/pooled/text",
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    "G2": {
+      "what": "A-pub f100_s13 validation_text recomputed from the local published checkpoint via published_prepared + fc.text_scores; AZ-X w via fc.fit_arm",
+      "target": {
+        "validation_text_sha256": null,
+        "w": 0.4
+      },
+      "reproduced": {
+        "w": 0.4
+      },
+      "abs_diff": 4.032626748085022e-07,
+      "checkpoint_sha256": "484e4ea387633af521f4f7079dec1119ccd0624f67bf7c6731a4c4fb1829074d",
+      "checkpoint_sha256_pinned": "484e4ea387633af521f4f7079dec1119ccd0624f67bf7c6731a4c4fb1829074d",
+      "phi_X_equal_A_all_vs_apub": {
+        "validation": true,
+        "test": true
+      },
+      "source": "HF-data results/go_ppi_fusion_confirm/scores/apub/all/f100_s13.npz validation_text; selected_w.json models.f100_s13.arms.AZ-X.w",
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    "G2b": {
+      "what": "published validation pairs scored by go_ppi_randwin_f100_s13 via per-protein embedding lookup vs fc.text_scores(published_prepared(validation))",
+      "target": "prepared-file path scores (same run)",
+      "reproduced": "lookup path scores",
+      "abs_diff": 0.0,
+      "n_pairs": 5587,
+      "tolerance": 1e-06,
+      "passed": true,
+      "source": "computed in this run"
+    },
+    "G3b": {
+      "what": "A-pub AZ-X \u0394 pooled AUC via an.Group, an.model_deltas, dA.with_models(dA.C_extra, 15)",
+      "target": {
+        "point": 0.02708388623916783,
+        "ci95": [
+          0.01999239241258235,
+          0.034444680009184825
+        ],
+        "n_defined": 735
+      },
+      "reproduced": {
+        "point": 0.02708388623916783,
+        "ci95": [
+          0.01999239241258235,
+          0.034444680009184825
+        ],
+        "n_defined": 735
+      },
+      "abs_diff": 0.0,
+      "tolerance": 1e-12,
+      "source": "results/go_ppi_fusion_confirm/analysis.json sensitivities['A-pub (15 published checkpoints, descriptive)'].estimates['AZ-X'].pooled (sha256 6bb189937a83b9b34647c67aff6b85ecc4ad31a93bc8a005258ee2b528a48ead)",
+      "passed": true
+    }
+  }
+}

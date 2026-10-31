@@ -1,0 +1,32 @@
+pid,figure,panel,row,label,encoder,estimate,lo,hi,source
+P010,fig3,a,1,"Proteins, published split",trained,0.031,0.024,0.039,results_go_ppi_fusion_confirm.md L37
+P026,fig3,a,2,"Proteins, replication",trained,0.022,0.018,0.026,results_go_ppi_fusion_confirm.md L37
+P040,fig3,a,3,"Proteins, HuRI",trained,0.001,-0.002,0.005,results_go_ppi_fusion_confirm.md L37
+P104,fig3,a,4,TREC-CT 2022,trained,0.008,0.004,0.014,results_trials_fusion.md L22
+P106,fig3,a,5,TREC-CT 2021,trained,0.012,0.007,0.018,results_trials_fusion.md L22
+P063,fig3,a,1,"Proteins, published split",zero-shot,0.030,0.021,0.038,Fusion results.pdf p.4
+P060,fig3,a,2,"Proteins, replication",zero-shot,0.022,0.018,0.026,Fusion results.pdf p.5
+P070,fig3,a,3,"Proteins, HuRI",zero-shot,-0.001,-0.004,0.003,Fusion results.pdf p.5
+P311,fig3,a,4,TREC-CT 2022,zero-shot,0.012,0.006,0.019,Fusion results.pdf p.9
+P113,fig3,a,5,TREC-CT 2021,zero-shot,0.004,0.002,0.006,results_trials_fusion.md L27
+P011,fig3,b,1,"Proteins, published split",trained,0.050,0.036,0.066,results_go_ppi_fusion_confirm.md L38
+P027,fig3,b,2,"Proteins, replication",trained,0.040,0.031,0.049,results_go_ppi_fusion_confirm.md L38
+P041,fig3,b,3,"Proteins, HuRI",trained,-0.001,-0.007,0.005,results_go_ppi_fusion_confirm.md L38
+P105,fig3,b,4,TREC-CT 2022,trained,0.012,0.005,0.020,results_trials_fusion.md L23
+P107,fig3,b,5,TREC-CT 2021,trained,0.012,0.005,0.021,results_trials_fusion.md L23 (rounded from analysis.json full precision)
+P065,fig3,b,1,"Proteins, published split",zero-shot,0.048,0.032,0.064,Fusion results.pdf p.5
+P061,fig3,b,2,"Proteins, replication",zero-shot,0.035,0.027,0.044,Fusion results.pdf p.5
+P072,fig3,b,3,"Proteins, HuRI",zero-shot,-0.001,-0.008,0.006,Fusion results.pdf p.5 (rounded from analysis.json full precision)
+P312,fig3,b,4,TREC-CT 2022,zero-shot,0.011,0.002,0.020,Fusion results.pdf p.9
+P114,fig3,b,5,TREC-CT 2021,zero-shot,0.002,-0.001,0.005,results_trials_fusion.md L27
+P028,fig4,a,1,Replication: hard,trained,0.025,0.019,0.031,Fusion results.pdf p.3
+P029,fig4,a,2,Replication: easy,trained,0.018,0.015,0.021,Fusion results.pdf p.3
+P030,fig4,a,3,Replication: weak vs none,trained,0.010,0.008,0.011,Fusion results.pdf p.3
+P042,fig4,a,4,HuRI: hard,trained,-0.001,-0.010,0.009,Fusion results.pdf p.3
+P043,fig4,a,5,HuRI: easy,trained,0.002,-0.002,0.005,Fusion results.pdf p.3
+P044,fig4,a,6,HuRI: weak vs none,trained,0.007,0.002,0.012,Fusion results.pdf p.3
+P310,fig4,a,7,TREC-CT 2022: relevance,trained,0.009,0.004,0.015,Fusion results.pdf p.8 (rounded from analysis.json full precision)
+P310,fig4,a,8,TREC-CT 2021: relevance,trained,0.012,0.006,0.018,Fusion results.pdf p.8
+P308,fig4,a,9,TREC-CT 2022: eligibility,trained,0.001,-0.005,0.007,Fusion results.pdf p.8
+P309,fig4,a,10,TREC-CT 2021: eligibility,trained,0.007,0.002,0.013,Fusion results.pdf p.8
+P336,fig4,a,0,equivalence margin,none,0.01,,,results_synthesis.md B2

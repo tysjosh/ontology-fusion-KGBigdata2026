@@ -1,0 +1,85 @@
+{
+  "files": {
+    "test": {
+      "path": "preprocess/go_ppi_fusion_confirm/huri/test.jsonl",
+      "sha256": "1f4b1c489b4c36018e4a2870e40735860ae857fff3c92b4c7897964ce6935a12",
+      "records": 16928,
+      "embedding_sources": {
+        "frozen_cache": 0,
+        "chunks": 1193
+      },
+      "shuffle": {
+        "id": "huri_test",
+        "draws": [
+          14,
+          91,
+          75,
+          36,
+          7,
+          9,
+          53,
+          3,
+          1,
+          364
+        ],
+        "n_units": 707
+      },
+      "phi_variants": [
+        "Bz",
+        "N",
+        "P",
+        "S",
+        "S_P",
+        "T",
+        "U",
+        "UX",
+        "X"
+      ]
+    }
+  },
+  "models": {
+    "f100_s13": {
+      "kind": "ontology_guided",
+      "arm": "go_P_ancestor",
+      "checkpoint": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_P_ancestor_f100_s13/best_checkpoint.pt",
+      "sha256": "86d41b478b3bffd1f0c8c8b89485a28ad00eff1990430551c9a35ccd7366863a",
+      "fraction": 100,
+      "seed": 13
+    },
+    "f100_s21": {
+      "kind": "ontology_guided",
+      "arm": "go_P_ancestor",
+      "checkpoint": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_P_ancestor_f100_s21/best_checkpoint.pt",
+      "sha256": "4840ef01b0ae0fd0d084cd755e2ba70534cdd3afca1fcc111889dd69aa4d201c",
+      "fraction": 100,
+      "seed": 21
+    },
+    "f100_s42": {
+      "kind": "ontology_guided",
+      "arm": "go_P_ancestor",
+      "checkpoint": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_P_ancestor_f100_s42/best_checkpoint.pt",
+      "sha256": "94dc9107a5cf712b4e4eaab8a6d16a565f64a45715f0d1c74097c4ce7f027822",
+      "fraction": 100,
+      "seed": 42
+    },
+    "f100_s87": {
+      "kind": "ontology_guided",
+      "arm": "go_P_ancestor",
+      "checkpoint": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_P_ancestor_f100_s87/best_checkpoint.pt",
+      "sha256": "f3e8b0ccd0e6859bf9afaa633db1beeaf274f2c142415e09061e5920f3dac681",
+      "fraction": 100,
+      "seed": 87
+    },
+    "f100_s123": {
+      "kind": "ontology_guided",
+      "arm": "go_P_ancestor",
+      "checkpoint": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_P_ancestor_f100_s123/best_checkpoint.pt",
+      "sha256": "6b406cf12a1ec95c7089f16b2ef8cdc5592b84bc4887a0c2bf4731e60fc5a5f0",
+      "fraction": 100,
+      "seed": 123
+    }
+  },
+  "post_hoc": true,
+  "label": "POST HOC: complementarity of inference-time fusion with ontology-guided training negatives; not preregistered; descriptive, uncorrected",
+  "note": "weights come from the published validation file (proteins_<arm>_published), as the paper's HuRI cohort"
+}

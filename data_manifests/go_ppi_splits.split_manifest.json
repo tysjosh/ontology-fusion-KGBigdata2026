@@ -1,0 +1,68 @@
+{
+  "strategy": "protein_disjoint",
+  "policy": "proteins partitioned; a pair is kept only when BOTH endpoints fall in the same partition, so no protein appears in two splits in any role",
+  "seed": 42,
+  "val_fraction": 0.1,
+  "test_fraction": 0.2,
+  "records": {
+    "train": 15708,
+    "validation": 5587,
+    "test": 22341
+  },
+  "records_by_grade": {
+    "train": {
+      "high_confidence": 15708
+    },
+    "validation": {
+      "weak_evidence": 2479,
+      "no_interaction": 2787,
+      "high_confidence": 321
+    },
+    "test": {
+      "high_confidence": 1165,
+      "weak_evidence": 10011,
+      "no_interaction": 11165
+    }
+  },
+  "anchors": {
+    "train": 4948,
+    "validation": 697,
+    "test": 1396
+  },
+  "entities_per_split": {
+    "train": 10608,
+    "validation": 1457,
+    "test": 3014
+  },
+  "entity_overlap_between_splits": {
+    "train_validation": 0,
+    "train_test": 0,
+    "validation_test": 0
+  },
+  "pairs_dropped_cross_split": 261608,
+  "pairs_total": 572637,
+  "grade_mapping": {
+    "2": {
+      "grade_name": "high_confidence",
+      "original_label": "good_fit",
+      "label": 1
+    },
+    "1": {
+      "grade_name": "weak_evidence",
+      "original_label": "potential_fit",
+      "label": 0
+    },
+    "0": {
+      "grade_name": "no_interaction",
+      "original_label": "no_fit",
+      "label": 0
+    }
+  },
+  "val_no_interaction_cap": 20,
+  "test_no_interaction_cap": 0,
+  "negative_pool_totals": {
+    "weak_evidence": 141358,
+    "no_interaction": 152477
+  },
+  "anchors_without_weak_pool": 3
+}

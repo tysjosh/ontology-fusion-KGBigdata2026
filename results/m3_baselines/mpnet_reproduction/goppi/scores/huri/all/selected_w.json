@@ -1,0 +1,84 @@
+{
+  "files": {
+    "test": {
+      "path": "preprocess/go_ppi_fusion_confirm/huri/test.jsonl",
+      "sha256": "1f4b1c489b4c36018e4a2870e40735860ae857fff3c92b4c7897964ce6935a12",
+      "records": 16928,
+      "embedding_sources": {
+        "frozen_cache": 0,
+        "chunks": 1193
+      },
+      "shuffle": {
+        "id": "huri_test",
+        "draws": [
+          14,
+          91,
+          75,
+          36,
+          7,
+          9,
+          53,
+          3,
+          1,
+          364
+        ],
+        "n_units": 707
+      },
+      "phi_variants": [
+        "Bz",
+        "N",
+        "P",
+        "S",
+        "S_P",
+        "T",
+        "U",
+        "UX",
+        "X"
+      ]
+    },
+    "test_g1u": {
+      "path": "preprocess/go_ppi_fusion_confirm/huri/test_grade1_unrestricted.jsonl",
+      "sha256": "e952b6744455c9db2403289138b03f91a74da7bffc6b2204b7fe985138d5dd26",
+      "records": 18550,
+      "embedding_sources": {
+        "frozen_cache": 0,
+        "chunks": 1924
+      },
+      "shuffle": {
+        "id": "huri_test_grade1_unrestricted",
+        "draws": [
+          14,
+          91,
+          75,
+          36,
+          7,
+          9,
+          53,
+          3,
+          1,
+          364
+        ],
+        "n_units": 707
+      },
+      "phi_variants": [
+        "Bz",
+        "N",
+        "P",
+        "S",
+        "S_P",
+        "T",
+        "U",
+        "UX",
+        "X"
+      ]
+    }
+  },
+  "models": {
+    "zeroshot": {
+      "kind": "zeroshot",
+      "arms": {}
+    }
+  },
+  "post_hoc": true,
+  "label": "POST HOC: reviewer-requested baseline comparison, not preregistered; descriptive, uncorrected"
+}

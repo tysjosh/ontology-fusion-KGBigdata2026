@@ -1,0 +1,67 @@
+{
+  "phi": {
+    "file": "preprocess/go_withholding/splits/validation.jsonl",
+    "records": 5587,
+    "file_sha256_equals_stored": true,
+    "pair_order_equal": true,
+    "phi_X_max_abs_diff": 0.0,
+    "phi_P_max_abs_diff": 0.0,
+    "stored_copy_sha256_equals_hf_confirmed_export": {
+      "phis_validation.npz": true,
+      "phis_test.npz": true,
+      "zeroshot.npz": true
+    },
+    "max_abs_diff": 0.0,
+    "pass": true
+  },
+  "metric": {
+    "cohort": "A (published split), test file",
+    "mpnet_text_pooled_reproduced": 0.8297150875850435,
+    "mpnet_text_pooled_stored": 0.8297150875850435,
+    "stored_source": "results/m3_baselines/mpnet_reproduction/goppi/analysis.json cohorts/A/metrics/pooled/text",
+    "text_level_exact": true,
+    "table_ii_3dp": 0.83,
+    "table_ii_match": true,
+    "azx_delta_pooled_reproduced": {
+      "point": 0.02950921346367397,
+      "p": 0.0009995002498750624,
+      "ci95": [
+        0.021359578438468457,
+        0.03759829822593382
+      ],
+      "ci90": [
+        0.0227162414840026,
+        0.03622760916605954
+      ],
+      "ci975": [
+        0.020203767888275045,
+        0.03936921632109628
+      ],
+      "ci9833": [
+        0.019547475267911157,
+        0.03993653196275612
+      ],
+      "sd": 0.004156192371722084,
+      "n_defined": 735,
+      "per_model": [
+        0.02950921346367397
+      ],
+      "n_models_positive": 1
+    },
+    "azx_delta_pooled_confirmed": {
+      "point": 0.02950921346367397,
+      "ci95": [
+        0.021359578438468457,
+        0.03759829822593382
+      ],
+      "p": 0.0009995002498750624
+    },
+    "confirmed_source": "results/go_ppi_fusion_confirm/analysis.json cohorts/A/zeroshot/estimates/AZ-X/pooled",
+    "delta_exact": true,
+    "w_recomputed_equals_stored": true,
+    "w": 0.4,
+    "pass": true
+  },
+  "created_utc": "2026-10-30T18:01:38Z",
+  "pass": true
+}

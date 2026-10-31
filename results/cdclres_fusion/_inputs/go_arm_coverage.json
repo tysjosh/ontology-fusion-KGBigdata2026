@@ -1,0 +1,115 @@
+{
+  "index_sha256": {
+    "P": "56892eaaf1363d24e22b8bf697dc16c4b68de6672afb019f7263bcdb2968d042",
+    "F": "60e508aa38bc0433cacef77c1878ffbed09c8e523c735a465ab62584e09b1ca6",
+    "C": "d24c2e9a54176f012818163ace83865abcc8ecd4743322fff16e2f73f3a1c0e4"
+  },
+  "go_P_exact": {
+    "go_aspect": "P",
+    "go_similarity_mode": "exact",
+    "n_anchors": 4547,
+    "n_unannotated": 0,
+    "share": 0.0,
+    "expected_unannotated": 0,
+    "matches_expected": true
+  },
+  "go_P_ancestor": {
+    "go_aspect": "P",
+    "go_similarity_mode": "ancestor",
+    "n_anchors": 4547,
+    "n_unannotated": 0,
+    "share": 0.0,
+    "expected_unannotated": 0,
+    "matches_expected": true
+  },
+  "go_P_simgic": {
+    "go_aspect": "P",
+    "go_similarity_mode": "simgic",
+    "n_anchors": 4547,
+    "n_unannotated": 0,
+    "share": 0.0,
+    "expected_unannotated": 0,
+    "matches_expected": true
+  },
+  "go_F_exact": {
+    "go_aspect": "F",
+    "go_similarity_mode": "exact",
+    "n_anchors": 4547,
+    "n_unannotated": 486,
+    "share": 0.10688365955575105,
+    "expected_unannotated": 486,
+    "matches_expected": true
+  },
+  "go_F_ancestor": {
+    "go_aspect": "F",
+    "go_similarity_mode": "ancestor",
+    "n_anchors": 4547,
+    "n_unannotated": 486,
+    "share": 0.10688365955575105,
+    "expected_unannotated": 486,
+    "matches_expected": true
+  },
+  "go_F_simgic": {
+    "go_aspect": "F",
+    "go_similarity_mode": "simgic",
+    "n_anchors": 4547,
+    "n_unannotated": 486,
+    "share": 0.10688365955575105,
+    "expected_unannotated": 486,
+    "matches_expected": true
+  },
+  "go_C_exact": {
+    "go_aspect": "C",
+    "go_similarity_mode": "exact",
+    "n_anchors": 4547,
+    "n_unannotated": 25,
+    "share": 0.005498130635583902,
+    "expected_unannotated": 25,
+    "matches_expected": true
+  },
+  "go_C_ancestor": {
+    "go_aspect": "C",
+    "go_similarity_mode": "ancestor",
+    "n_anchors": 4547,
+    "n_unannotated": 25,
+    "share": 0.005498130635583902,
+    "expected_unannotated": 25,
+    "matches_expected": true
+  },
+  "go_C_simgic": {
+    "go_aspect": "C",
+    "go_similarity_mode": "simgic",
+    "n_anchors": 4547,
+    "n_unannotated": 25,
+    "share": 0.005498130635583902,
+    "expected_unannotated": 25,
+    "matches_expected": true
+  },
+  "go_A_exact": {
+    "go_aspect": "A",
+    "go_similarity_mode": "exact",
+    "n_anchors": 4547,
+    "n_unannotated": 0,
+    "share": 0.0,
+    "expected_unannotated": 0,
+    "matches_expected": true
+  },
+  "go_A_ancestor": {
+    "go_aspect": "A",
+    "go_similarity_mode": "ancestor",
+    "n_anchors": 4547,
+    "n_unannotated": 0,
+    "share": 0.0,
+    "expected_unannotated": 0,
+    "matches_expected": true
+  },
+  "go_A_simgic": {
+    "go_aspect": "A",
+    "go_similarity_mode": "simgic",
+    "n_anchors": 4547,
+    "n_unannotated": 0,
+    "share": 0.0,
+    "expected_unannotated": 0,
+    "matches_expected": true
+  }
+}

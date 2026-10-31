@@ -1,0 +1,238 @@
+{
+  "files": {
+    "test": {
+      "path": "preprocess/go_ppi_fusion_confirm/huri/test.jsonl",
+      "sha256": "1f4b1c489b4c36018e4a2870e40735860ae857fff3c92b4c7897964ce6935a12",
+      "records": 16928,
+      "embedding_sources": {
+        "frozen_cache": 0,
+        "chunks": 1193
+      },
+      "shuffle": {
+        "id": "huri_test",
+        "draws": [
+          14,
+          91,
+          75,
+          36,
+          7,
+          9,
+          53,
+          3,
+          1,
+          364
+        ],
+        "n_units": 707
+      },
+      "phi_variants": [
+        "Bz",
+        "N",
+        "P",
+        "S",
+        "S_P",
+        "T",
+        "U",
+        "UX",
+        "X"
+      ]
+    },
+    "test_g1u": {
+      "path": "preprocess/go_ppi_fusion_confirm/huri/test_grade1_unrestricted.jsonl",
+      "sha256": "e952b6744455c9db2403289138b03f91a74da7bffc6b2204b7fe985138d5dd26",
+      "records": 18550,
+      "embedding_sources": {
+        "frozen_cache": 0,
+        "chunks": 1924
+      },
+      "shuffle": {
+        "id": "huri_test_grade1_unrestricted",
+        "draws": [
+          14,
+          91,
+          75,
+          36,
+          7,
+          9,
+          53,
+          3,
+          1,
+          364
+        ],
+        "n_units": 707
+      },
+      "phi_variants": [
+        "Bz",
+        "N",
+        "P",
+        "S",
+        "S_P",
+        "T",
+        "U",
+        "UX",
+        "X"
+      ]
+    }
+  },
+  "models": {
+    "f10_s42": {
+      "kind": "new",
+      "checkpoint": "results/go_ppi_fusion_confirm/cohortA/checkpoints/go_ppi_baseline_f10_s42/best_checkpoint.pt",
+      "sha256": "8208e9c7fc536e2836e1834a30d38457af467e70dd1455b01d21257409fbe2e3",
+      "fraction": 10,
+      "seed": 42,
+      "k": null
+    },
+    "f10_s13": {
+      "kind": "new",
+      "checkpoint": "results/go_ppi_fusion_confirm/cohortA/checkpoints/go_ppi_baseline_f10_s13/best_checkpoint.pt",
+      "sha256": "f592160ac80859823e1f8495a369b9bbd828413a58a1aeb1a8a68d56d06b3cf0",
+      "fraction": 10,
+      "seed": 13,
+      "k": null
+    },
+    "f10_s21": {
+      "kind": "new",
+      "checkpoint": "results/go_ppi_fusion_confirm/cohortA/checkpoints/go_ppi_baseline_f10_s21/best_checkpoint.pt",
+      "sha256": "7f6708df78ac0dfde85c36f61aab8aab7f626dce2f4b1eb392d461d6a60cdff6",
+      "fraction": 10,
+      "seed": 21,
+      "k": null
+    },
+    "f25_s42": {
+      "kind": "new",
+      "checkpoint": "results/go_ppi_fusion_confirm/cohortA/checkpoints/go_ppi_baseline_f25_s42/best_checkpoint.pt",
+      "sha256": "87862e888b8a9a620cc850ed34ab10dbd42d7c126507c436e624301babac58e0",
+      "fraction": 25,
+      "seed": 42,
+      "k": null
+    },
+    "f25_s13": {
+      "kind": "new",
+      "checkpoint": "results/go_ppi_fusion_confirm/cohortA/checkpoints/go_ppi_baseline_f25_s13/best_checkpoint.pt",
+      "sha256": "535218ed350366c75312a572a9438afa5735d075d2083264464084dab189746c",
+      "fraction": 25,
+      "seed": 13,
+      "k": null
+    },
+    "f25_s21": {
+      "kind": "new",
+      "checkpoint": "results/go_ppi_fusion_confirm/cohortA/checkpoints/go_ppi_baseline_f25_s21/best_checkpoint.pt",
+      "sha256": "cbaf16376814991c69aea1554b7271d610ca75ea8cce60263a3d109863b46e9b",
+      "fraction": 25,
+      "seed": 21,
+      "k": null
+    },
+    "f25_s87": {
+      "kind": "new",
+      "checkpoint": "results/go_ppi_fusion_confirm/cohortA/checkpoints/go_ppi_baseline_f25_s87/best_checkpoint.pt",
+      "sha256": "8473ada668b304fae7e6b6fe5470a6d594d845d511f8048154429bbd62893598",
+      "fraction": 25,
+      "seed": 87,
+      "k": null
+    },
+    "f25_s123": {
+      "kind": "new",
+      "checkpoint": "results/go_ppi_fusion_confirm/cohortA/checkpoints/go_ppi_baseline_f25_s123/best_checkpoint.pt",
+      "sha256": "264efac5c9de2251b3a3b7cb4d7f33c1353b839e17053097eeee57349f60cba9",
+      "fraction": 25,
+      "seed": 123,
+      "k": null
+    },
+    "f50_s42": {
+      "kind": "new",
+      "checkpoint": "results/go_ppi_fusion_confirm/cohortA/checkpoints/go_ppi_baseline_f50_s42/best_checkpoint.pt",
+      "sha256": "8ee7086c83c7ad6a1bad65998eef729e47349f3d4820c26444e66b6bd6f141ad",
+      "fraction": 50,
+      "seed": 42,
+      "k": null
+    },
+    "f50_s13": {
+      "kind": "new",
+      "checkpoint": "results/go_ppi_fusion_confirm/cohortA/checkpoints/go_ppi_baseline_f50_s13/best_checkpoint.pt",
+      "sha256": "182bad2d377f0021f63aedfc690e9018cbe3674956e3dacecb1bbaa486cfe0e7",
+      "fraction": 50,
+      "seed": 13,
+      "k": null
+    },
+    "f50_s21": {
+      "kind": "new",
+      "checkpoint": "results/go_ppi_fusion_confirm/cohortA/checkpoints/go_ppi_baseline_f50_s21/best_checkpoint.pt",
+      "sha256": "366c85e5daf5843bd1b46ceebc768b3c3fe8a802054ed585353c10d6fad3762d",
+      "fraction": 50,
+      "seed": 21,
+      "k": null
+    },
+    "f75_s42": {
+      "kind": "new",
+      "checkpoint": "results/go_ppi_fusion_confirm/cohortA/checkpoints/go_ppi_baseline_f75_s42/best_checkpoint.pt",
+      "sha256": "1234c23632225a9573e764c078a91cabe3735a0203893f63b04c09f44580e645",
+      "fraction": 75,
+      "seed": 42,
+      "k": null
+    },
+    "f75_s13": {
+      "kind": "new",
+      "checkpoint": "results/go_ppi_fusion_confirm/cohortA/checkpoints/go_ppi_baseline_f75_s13/best_checkpoint.pt",
+      "sha256": "68a6d5af6325b1d937e4c8e65169ba944e2e07b6daae908af91e218e401df778",
+      "fraction": 75,
+      "seed": 13,
+      "k": null
+    },
+    "f75_s21": {
+      "kind": "new",
+      "checkpoint": "results/go_ppi_fusion_confirm/cohortA/checkpoints/go_ppi_baseline_f75_s21/best_checkpoint.pt",
+      "sha256": "37fbab43bdf1b4ad7f335e65baf226ce419e328a28ec4443998320df5aca7876",
+      "fraction": 75,
+      "seed": 21,
+      "k": null
+    },
+    "f100_s42": {
+      "kind": "new",
+      "checkpoint": "results/go_ppi_fusion_confirm/cohortA/checkpoints/go_ppi_baseline_f100_s42/best_checkpoint.pt",
+      "sha256": "a43140ecb497da65ea5c0071507d8cba2d89fcd3a248af4c7450e77a21dad849",
+      "fraction": 100,
+      "seed": 42,
+      "k": null
+    },
+    "f100_s13": {
+      "kind": "new",
+      "checkpoint": "results/go_ppi_fusion_confirm/cohortA/checkpoints/go_ppi_baseline_f100_s13/best_checkpoint.pt",
+      "sha256": "b52696ab7e5b110f660e8552de339cb418a6a63f0e6a3a02be522c83db1362a3",
+      "fraction": 100,
+      "seed": 13,
+      "k": null
+    },
+    "f100_s21": {
+      "kind": "new",
+      "checkpoint": "results/go_ppi_fusion_confirm/cohortA/checkpoints/go_ppi_baseline_f100_s21/best_checkpoint.pt",
+      "sha256": "2722ba340fb13bd03ba5f4ebc603e0679c1c030d9afb474ffecd624a99d15384",
+      "fraction": 100,
+      "seed": 21,
+      "k": null
+    },
+    "f100_s87": {
+      "kind": "new",
+      "checkpoint": "results/go_ppi_fusion_confirm/cohortA/checkpoints/go_ppi_baseline_f100_s87/best_checkpoint.pt",
+      "sha256": "d1f02515b6931366294a92c3f0b0c17ae96089b095babbde7dff6901801fee5f",
+      "fraction": 100,
+      "seed": 87,
+      "k": null
+    },
+    "f100_s123": {
+      "kind": "new",
+      "checkpoint": "results/go_ppi_fusion_confirm/cohortA/checkpoints/go_ppi_baseline_f100_s123/best_checkpoint.pt",
+      "sha256": "d9d298690d5e7ad7bbfa4512a311798d3ed1aa9b9ea8f4c09a73888e70d18258",
+      "fraction": 100,
+      "seed": 123,
+      "k": null
+    },
+    "zeroshot": {
+      "kind": "zeroshot",
+      "checkpoint": null,
+      "sha256": null,
+      "fraction": null,
+      "seed": null,
+      "k": null
+    }
+  }
+}

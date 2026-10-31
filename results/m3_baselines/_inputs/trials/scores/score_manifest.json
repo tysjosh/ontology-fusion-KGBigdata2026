@@ -1,0 +1,28 @@
+{
+  "schema": "trials_fusion_confirm/scores/v1",
+  "created_utc": "2026-10-11T14:59:29Z",
+  "confirmatory": true,
+  "pins": {
+    "path": "results/trials_fusion_confirm/pins_r2.json",
+    "sha256": "b66823783d3967ddf23451c9de673db44d24e3f8618ddea661aad9a8acb8f335"
+  },
+  "ledger": {
+    "path": "results/trials_fusion_confirm/run_ledger.json",
+    "sha256": "bb37d1b5bd4267c6de6259095b136f05491daf6122898b71a357de13a9697514"
+  },
+  "excluded_runs": [],
+  "groups": {
+    "2022/all": 20,
+    "2021/fold_0": 4,
+    "2021/fold_1": 4,
+    "2021/fold_2": 4,
+    "2021/fold_3": 4,
+    "2021/fold_4": 4
+  },
+  "device": "cpu",
+  "run_env": {
+    "PYTHONHASHSEED": "0",
+    "HF_HUB_OFFLINE": "1",
+    "CUDA_VISIBLE_DEVICES": ""
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "post_hoc": true,
+  "label": "POST HOC: complementarity of inference-time fusion with ontology-guided training negatives; not preregistered; descriptive, uncorrected",
+  "command": "PYTHONHASHSEED=0 .venv/bin/python scripts/cdclres_fusion/analyze_trials.py --rerun-reason first invocation crashed in report rendering (KeyError 'metrics' in report.render: per-population analysis.json lacked the metric list) after computing and writing _analysis/trials_trec2022.json and trials_randwin_trec2022/analysis.json; code bug fixed, same inputs, frozen weights and draws; numbers compared with the crashed run's JSON",
+  "gate": {
+    "passed": true,
+    "target": 0.6134137194792973,
+    "source": "<internal-notes>/hf_cdcl_results/clinical-trial/mesh_disease_decomposition/trials_randwin_f100_s13/eval_validation2021/phase1_evaluation_results.json metrics.auc_roc",
+    "reproduced": 0.6134141617121842,
+    "abs_diff": 4.422328868658454e-07,
+    "primary_gate": "G1",
+    "tolerance": 0.0001,
+    "all_gates_passed": {
+      "G1": true,
+      "G2": true,
+      "G2b": true,
+      "G3a": true,
+      "G3b": true,
+      "G3c": true
+    },
+    "post_hoc": true,
+    "label": "POST HOC: complementarity of inference-time fusion with ontology-guided training negatives; not preregistered; descriptive, uncorrected",
+    "created_utc": "2026-10-29T11:15:42Z",
+    "seconds": {
+      "trials": 24.6,
+      "proteins": 22.4
+    },
+    "eval_code_sha256": {
+      "trials_domain/fusion_confirm.py": "c8c7b71fe42a88a69d8d5b9a9bd72281d2bce69f82b0965fcb0623091be22dce",
+      "go_ppi_domain/fusion_confirm.py": "a8d27b89a35e2404fe5d301a634eef9e1e0cbb465e3b33aa74ba5732379debbd",
+      "scripts/trials_fusion_confirm/analyze.py": "dac08614c06c8ffee66645e7553963add8333bded561712d9a212da322f9843e",
+      "scripts/trials_fusion_confirm/score.py": "c472eb4733170ec1b40acdd45304c326fbfc9c0e2716aa7f1943461e003167e5",
+      "scripts/go_ppi_fusion_confirm/analyze.py": "cdb77681c807309f3f64ecf7b3288f072612875b51667d995fdba3b93b6d92ec",
+      "scripts/go_ppi_fusion_confirm/score.py": "1621660130089f4f603a9b2cfdc48af73b971827a3560934abae452cdcac45f2",
+      "scripts/evaluate_publication_fusion.py": "606793ef413229dc9fcec9e6facb0f89b363476e402c98b8719b1bd760616947",
+      "run_phase1_embedding_evaluation.py": "7755c78c16e39e6c8ed3bac6a8be5b72e95552ccef0c8decf866b39488555108",
+      "scripts/trials_rank_extra/trials_rank_extra.py": "62491de30122403ba6b5c4c37e6f5cc2b3eb83f16886121b73895117c91e4a33",
+      "go_ppi_fusion/fusion.py": "26c957dbd402db277cb6a9f444dfc41bf53a5b1947a647a784f6339c0b625a9b",
+      "go_ppi_fusion/metrics.py": "e862cf53d2cf439ea62d7b3ddfa17c24b075b0ece4c28c9fac1746cfd8705473",
+      "scripts/m3_baselines/common.py": "00757fc7400357417a24c320414bc4ae4d57e71289218d84144c3439cda71d33"
+    }
+  },
+  "G4": {
+    "what": "global pooled 2022 test AUC (grade 2 vs rest, 35,394 pairs) of the 10 checkpoints in test2022_summary.json, fresh MPS encode at max_seq_length 384 (the stored numbers' source)",
+    "tolerance": 0.0001,
+    "max_abs_diff": 7.66739671753669e-08,
+    "rows": [
+      {
+        "arm": "randwin",
+        "seed": 13,
+        "stored": 0.7185390752126825,
+        "reproduced": 0.718539010645131,
+        "abs_diff": 6.456755141659443e-08,
+        "paper_path_global_auc": 0.7185711168600446
+      },
+      {
+        "arm": "randwin",
+        "seed": 21,
+        "stored": 0.6826656423024644,
+        "reproduced": 0.6826656140541606,
+        "abs_diff": 2.8248303807210107e-08,
+        "paper_path_global_auc": 0.6828268957265119
+      },
+      {
+        "arm": "randwin",
+        "seed": 42,
+        "stored": 0.7445238100714807,
+        "reproduced": 0.7445237777877051,
+        "abs_diff": 3.228377565278606e-08,
+        "paper_path_global_auc": 0.7445237091846818
+      },
+      {
+        "arm": "randwin",
+        "seed": 87,
+        "stored": 0.7674615174367295,
+        "reproduced": 0.7674615376140892,
+        "abs_diff": 2.0177359671968986e-08,
+        "paper_path_global_auc": 0.7674221957979519
+      },
+      {
+        "arm": "randwin",
+        "seed": 123,
+        "stored": 0.7383451917694612,
+        "reproduced": 0.7383452563370126,
+        "abs_diff": 6.456755141659443e-08,
+        "paper_path_global_auc": 0.7385502058514425
+      },
+      {
+        "arm": "disease_exact_not_relevant",
+        "seed": 13,
+        "stored": 0.7123090530688372,
+        "reproduced": 0.712309065175253,
+        "abs_diff": 1.2106415869794773e-08,
+        "paper_path_global_auc": 0.7123799684175893
+      },
+      {
+        "arm": "disease_exact_not_relevant",
+        "seed": 21,
+        "stored": 0.7045857933065967,
+        "reproduced": 0.7045857166326295,
+        "abs_diff": 7.66739671753669e-08,
+        "paper_path_global_auc": 0.7046751547976778
+      },
+      {
+        "arm": "disease_exact_not_relevant",
+        "seed": 42,
+        "stored": 0.7343014551629404,
+        "reproduced": 0.7343014390210526,
+        "abs_diff": 1.614188782639303e-08,
+        "paper_path_global_auc": 0.7343427743603383
+      },
+      {
+        "arm": "disease_exact_not_relevant",
+        "seed": 87,
+        "stored": 0.7448728299703526,
+        "reproduced": 0.7448728703250721,
+        "abs_diff": 4.0354719454960275e-08,
+        "paper_path_global_auc": 0.7448366398578158
+      },
+      {
+        "arm": "disease_exact_not_relevant",
+        "seed": 123,
+        "stored": 0.7307947349520176,
+        "reproduced": 0.7307947430229615,
+        "abs_diff": 8.070943913196515e-09,
+        "paper_path_global_auc": 0.7310346881502279
+      }
+    ],
+    "old_mean_delta_pooled_auc": {
+      "stored": -0.004934274066414756,
+      "recomputed": -0.004934272452225952,
+      "abs_diff": 1.6141888043233465e-09
+    },
+    "fresh_encode": {
+      "file": "preprocess/trec_ct_splits/test.jsonl",
+      "file_sha256": "4030cc85ff1b4ef389896fa2ce7f3bed827b9640028446dfa96548f00ae24348",
+      "n_texts": 26627,
+      "device": "mps",
+      "max_seq_length": 384,
+      "snapshot": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+      "seconds": 1178.2,
+      "utc": "2026-10-29T12:03:19Z"
+    },
+    "seconds": 6.1,
+    "passed": true
+  },
+  "reruns": [
+    {
+      "utc": "2026-10-29T12:05:09Z",
+      "reason": "first invocation crashed in report rendering (KeyError 'metrics' in report.render: per-population analysis.json lacked the metric list) after computing and writing _analysis/trials_trec2022.json and trials_randwin_trec2022/analysis.json; code bug fixed, same inputs, frozen weights and draws; numbers compared with the crashed run's JSON"
+    }
+  ],
+  "libs": {
+    "python": "3.13.5",
+    "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+    "numpy": "2.3.2",
+    "torch": "2.8.0",
+    "transformers": "4.55.4",
+    "sentence_transformers": "5.1.0",
+    "scipy": "1.16.1",
+    "nltk": "3.9.1"
+  },
+  "eval_code_sha256": {
+    "trials_domain/fusion_confirm.py": "c8c7b71fe42a88a69d8d5b9a9bd72281d2bce69f82b0965fcb0623091be22dce",
+    "go_ppi_domain/fusion_confirm.py": "a8d27b89a35e2404fe5d301a634eef9e1e0cbb465e3b33aa74ba5732379debbd",
+    "scripts/trials_fusion_confirm/analyze.py": "dac08614c06c8ffee66645e7553963add8333bded561712d9a212da322f9843e",
+    "scripts/trials_fusion_confirm/score.py": "c472eb4733170ec1b40acdd45304c326fbfc9c0e2716aa7f1943461e003167e5",
+    "scripts/go_ppi_fusion_confirm/analyze.py": "cdb77681c807309f3f64ecf7b3288f072612875b51667d995fdba3b93b6d92ec",
+    "scripts/go_ppi_fusion_confirm/score.py": "1621660130089f4f603a9b2cfdc48af73b971827a3560934abae452cdcac45f2",
+    "scripts/evaluate_publication_fusion.py": "606793ef413229dc9fcec9e6facb0f89b363476e402c98b8719b1bd760616947",
+    "run_phase1_embedding_evaluation.py": "7755c78c16e39e6c8ed3bac6a8be5b72e95552ccef0c8decf866b39488555108",
+    "scripts/trials_rank_extra/trials_rank_extra.py": "62491de30122403ba6b5c4c37e6f5cc2b3eb83f16886121b73895117c91e4a33",
+    "go_ppi_fusion/fusion.py": "26c957dbd402db277cb6a9f444dfc41bf53a5b1947a647a784f6339c0b625a9b",
+    "go_ppi_fusion/metrics.py": "e862cf53d2cf439ea62d7b3ddfa17c24b075b0ece4c28c9fac1746cfd8705473",
+    "scripts/m3_baselines/common.py": "00757fc7400357417a24c320414bc4ae4d57e71289218d84144c3439cda71d33"
+  },
+  "query_draw_seed": [
+    31415,
+    2022
+  ],
+  "model_draw_seed": [
+    31415,
+    2022,
+    9101
+  ],
+  "B": 2000,
+  "coverage": {
+    "disease_exact_both": {
+      "n_patients": 60,
+      "n_without_descriptors": 2,
+      "patients_without_descriptors": [
+        "2021_53",
+        "2021_67"
+      ],
+      "rule_for_them": "control rule (random 34% window for both tiers)"
+    },
+    "disease_exact_ineligible": {
+      "n_patients": 60,
+      "n_without_descriptors": 2,
+      "patients_without_descriptors": [
+        "2021_53",
+        "2021_67"
+      ],
+      "rule_for_them": "control rule (random 34% window for both tiers)"
+    },
+    "disease_exact_not_relevant": {
+      "n_patients": 60,
+      "n_without_descriptors": 2,
+      "patients_without_descriptors": [
+        "2021_53",
+        "2021_67"
+      ],
+      "rule_for_them": "control rule (random 34% window for both tiers)"
+    },
+    "disease_hierarchy_both": {
+      "n_patients": 60,
+      "n_without_descriptors": 2,
+      "patients_without_descriptors": [
+        "2021_53",
+        "2021_67"
+      ],
+      "rule_for_them": "control rule (random 34% window for both tiers)"
+    },
+    "disease_hierarchy_ineligible": {
+      "n_patients": 60,
+      "n_without_descriptors": 2,
+      "patients_without_descriptors": [
+        "2021_53",
+        "2021_67"
+      ],
+      "rule_for_them": "control rule (random 34% window for both tiers)"
+    },
+    "disease_hierarchy_not_relevant": {
+      "n_patients": 60,
+      "n_without_descriptors": 2,
+      "patients_without_descriptors": [
+        "2021_53",
+        "2021_67"
+      ],
+      "rule_for_them": "control rule (random 34% window for both tiers)"
+    }
+  },
+  "seconds": 40.2,
+  "finished_utc": "2026-10-29T12:05:49Z",
+  "prior_test_exposure": "randwin and disease_exact_not_relevant (10 checkpoints) were scored once on 2022 with a global AUC by the decomposition study; the other 25 MeSH checkpoints never",
+  "single_test_evaluation": "one analyze_trials.py invocation; every 2022 test metric of every arm computed here",
+  "population": "randwin",
+  "checkpoints": [
+    {
+      "run": "trials_randwin_f100_s13",
+      "sha256": "73a1726ac61effdf9187bb0a8245bd95df7b099c14e4c7e116600d2a7e93f892",
+      "best_epoch": 2,
+      "val_loss": 2.1898994320317318
+    },
+    {
+      "run": "trials_randwin_f100_s21",
+      "sha256": "80dc257ca6e1134b8de601fab39c73c4697784f18b3e2dd471c4815b59d9b156",
+      "best_epoch": 4,
+      "val_loss": 2.240842530601903
+    },
+    {
+      "run": "trials_randwin_f100_s42",
+      "sha256": "f7181567072ba333256ba353b39f8e6d4422d6dc8fbb6ac894eaf0bf63a9c317",
+      "best_epoch": 3,
+      "val_loss": 2.1598403391085172
+    },
+    {
+      "run": "trials_randwin_f100_s87",
+      "sha256": "28c1076134156a081814af0c2d4567f17a724d2d05fe61aec8876965651d424c",
+      "best_epoch": 3,
+      "val_loss": 2.2087923727537455
+    },
+    {
+      "run": "trials_randwin_f100_s123",
+      "sha256": "2ea7831850c76cd15e195edf71257fa311e1009d617aadcad8d3755c7d924201",
+      "best_epoch": 2,
+      "val_loss": 2.1973777319255627
+    }
+  ],
+  "metadata_patches": [
+    {
+      "utc": "2026-10-29T12:07:04Z",
+      "script": "patch_metadata.py",
+      "what": "rule text and checkpoint list; no metric recomputed"
+    }
+  ]
+}

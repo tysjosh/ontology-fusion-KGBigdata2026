@@ -1,0 +1,174 @@
+{
+  "post_hoc": true,
+  "label": "POST HOC: reviewer-requested baseline comparison, not preregistered; descriptive, uncorrected",
+  "baseline": "spubmedbert",
+  "description": "S-PubMedBert-MS-MARCO, zero-shot",
+  "score_function": "cosine",
+  "input": "masked protein view",
+  "models": {
+    "spubmedbert": {
+      "repo": "pritamdeka/S-PubMedBert-MS-MARCO",
+      "revision": "96786c7024f95c5aac7f2b9a18086c7b97b23036"
+    }
+  },
+  "command": "PYTHONHASHSEED=0 TOKENIZERS_PARALLELISM=false HF_HUB_OFFLINE=1 .venv/bin/python scripts/m3_baselines/goppi_run.py --baseline spubmedbert",
+  "seeds": {
+    "bootstrap_rng": {
+      "A": [
+        31415,
+        1
+      ],
+      "Bclean": [
+        31415,
+        2
+      ],
+      "huri": [
+        31415,
+        3
+      ]
+    },
+    "B": 2000,
+    "draws": "fc.Draws(seed, n_trained, n_anchors, B[, strata, extra_models]).zero_shot(), as an.main (A: 19 trained + 15 published; Bclean: 3; HuRI: 19)"
+  },
+  "libs": {
+    "python": "3.13.5",
+    "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+    "numpy": "2.3.2",
+    "torch": "2.8.0",
+    "transformers": "4.55.4",
+    "sentence_transformers": "5.1.0",
+    "scipy": "1.16.1",
+    "nltk": "3.9.1"
+  },
+  "started_utc": "2026-10-29T04:01:07Z",
+  "reruns": [],
+  "embeddings": {
+    "proteins": {
+      "created_utc": "2026-10-29T03:53:17Z",
+      "model": "pritamdeka/S-PubMedBert-MS-MARCO",
+      "revision": "96786c7024f95c5aac7f2b9a18086c7b97b23036",
+      "side": "doc",
+      "n": 15155,
+      "dim": 768,
+      "device_check": {
+        "device": "mps",
+        "n": 64,
+        "min_cosine": 0.9999998807907104,
+        "pass": true
+      },
+      "encoder": {
+        "max_seq_length": 350,
+        "pooling": "sentence-transformers modules (mean)",
+        "normalised": false
+      },
+      "seconds": 280.4,
+      "libs": {
+        "python": "3.13.5",
+        "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+        "numpy": "2.3.2",
+        "torch": "2.8.0",
+        "transformers": "4.55.4",
+        "sentence_transformers": "5.1.0",
+        "scipy": "1.16.1",
+        "nltk": "3.9.1"
+      },
+      "embeddings_sha256": "36d50fc112736052941170c4e6bdec5855f974bb353d8db0618d2f170cd7f803"
+    }
+  },
+  "inputs": {
+    "pins_r3_sha256": "965e56f4bb062eba0346c6b9b2809248023ea34adc7a855d732235aeee7c2630",
+    "proteins_jsonl_sha256": "4c542c739c06754a4f24508f9c58af007f2f8f629f9b160ff7bd3fda09b711ff",
+    "stored_zeroshot_npz_sha256": {
+      "A/all": "3a888d792c695da9635edd9516c6dd5d6f7cccd8e75c21150887724daf5ee62b",
+      "B/fold_0": "28135a548f8bd17c662b10ac42251d73e4e1d79260e698d7b9d06e7877e035bb",
+      "B/fold_1": "f91d3c6fe9d80393be1cc650d1534c8b0662ce1a4575c1d138a4a402365e07d4",
+      "B/fold_2": "7b45e5b9b984af2075da3bc882af1815473c0d5bb034c61f18ce825a89badf37",
+      "B/fold_3": "2c13f6a10159c7e773d89426c04fe83e3ee8797ccc9bed1b1354aa7781a15a12",
+      "B/fold_4": "2bdcba8fe177cc212be0be9f13cdd05dc613a978151b004ae4a4564774991db6",
+      "huri/all": "bbb25abaaec6383db7671d24993dae9c6a66d1ab19bbe2a96f0af52ea16203aa"
+    }
+  },
+  "smoke": {
+    "finite": true,
+    "length_equals_stored": true,
+    "not_constant_within_query": true,
+    "selected_w_in_grid": true,
+    "pass": true
+  },
+  "tree": {
+    "A/all": {
+      "text_sha256": {
+        "validation_text": "f624587e4ced77bd89a02fba793ad882f2bb2944a09de9896e216b5e3495fb3d",
+        "test_text": "a5403f1604052b9af906188a4659b2ac829b21efab162a92774923720a3e9d1c"
+      },
+      "ties": {
+        "validation_text": 0,
+        "test_text": 0
+      }
+    },
+    "B/fold_0": {
+      "text_sha256": {
+        "validation_text": "6a0e4d1ebc689b641d57216b90a618edfa229b4028a1a64d19f3e27f5fdf3d2c",
+        "test_text": "cb9246597fa59a08c4875c1c105a5fe91e7f3732d1653979e6d5a090219eff68"
+      },
+      "ties": {
+        "validation_text": 0,
+        "test_text": 0
+      }
+    },
+    "B/fold_1": {
+      "text_sha256": {
+        "validation_text": "d231c04bd2e0d7766d0b808cebab4212da8e50888cf3e6eda8e82ccbb1d437ab",
+        "test_text": "76e9ac576de60712637ef5093221dbce3562aeac6168d11681e4f61d104ad012"
+      },
+      "ties": {
+        "validation_text": 0,
+        "test_text": 0
+      }
+    },
+    "B/fold_2": {
+      "text_sha256": {
+        "validation_text": "a2ab27dee02124b4b3f2bde65006c1946bc6e920bf485f23d26ed117c0432e1c",
+        "test_text": "963ab94642f1912dc51ef7bc87ac61bd3b46517e974e6de2e60b3d9cba1e2612"
+      },
+      "ties": {
+        "validation_text": 0,
+        "test_text": 0
+      }
+    },
+    "B/fold_3": {
+      "text_sha256": {
+        "validation_text": "1c340d88ef9223ad5391201cac86d582840fa456a1c2afa04bffb0e7e64dfeeb",
+        "test_text": "5dd1f06af3d5fda6174ad19644f8aac5889f6368fdd1fc9dca34a49594ef272b"
+      },
+      "ties": {
+        "validation_text": 0,
+        "test_text": 0
+      }
+    },
+    "B/fold_4": {
+      "text_sha256": {
+        "validation_text": "f09dfc589e9e95bf0ae2c647ad7a1614f360259c141c1d5ab69a4d0e5350fbf8",
+        "test_text": "b5563f533630f7388e94979db72e1d16b87dd74cfd5ac633feec0fceb3951563"
+      },
+      "ties": {
+        "validation_text": 0,
+        "test_text": 0
+      }
+    },
+    "huri/all": {
+      "text_sha256": {
+        "test_text": "86b1d141b722d5e7c92f115cbbf146641562b5dd0e62cee986e61ba5772aad0d",
+        "test_g1u_text": "8a5ed4aa46f7acb27eb27ef004390d621743a9527d537cf853d6e6dbc2986546"
+      },
+      "ties": {
+        "test_text": 0,
+        "test_g1u_text": 0
+      }
+    }
+  },
+  "tree_dir": "results/m3_baselines/spubmedbert_goppi_scores",
+  "scoring_done_utc": "2026-10-29T04:01:11Z",
+  "finished_utc": "2026-10-29T04:01:41Z",
+  "seconds": 69.5
+}

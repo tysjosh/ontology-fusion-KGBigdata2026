@@ -1,0 +1,106 @@
+{
+  "trials": {
+    "randwin": {
+      "tier_scope": null,
+      "similarity": null,
+      "rule": "random 34% window in both lower-grade pools (ineligible, not relevant)"
+    },
+    "disease_exact_both": {
+      "tier_scope": "both",
+      "similarity": "exact",
+      "rule": "both pools: MeSH-closest 34% window (exact disease-descriptor similarity)"
+    },
+    "disease_exact_ineligible": {
+      "tier_scope": "ineligible",
+      "similarity": "exact",
+      "rule": "ineligible pool: MeSH-closest 34% window (exact disease-descriptor similarity); other pool random 34% window"
+    },
+    "disease_exact_not_relevant": {
+      "tier_scope": "not_relevant",
+      "similarity": "exact",
+      "rule": "not-relevant pool: MeSH-closest 34% window (exact disease-descriptor similarity); other pool random 34% window"
+    },
+    "disease_hierarchy_both": {
+      "tier_scope": "both",
+      "similarity": "hierarchy",
+      "rule": "both pools: MeSH-closest 34% window (hierarchy disease-descriptor similarity)"
+    },
+    "disease_hierarchy_ineligible": {
+      "tier_scope": "ineligible",
+      "similarity": "hierarchy",
+      "rule": "ineligible pool: MeSH-closest 34% window (hierarchy disease-descriptor similarity); other pool random 34% window"
+    },
+    "disease_hierarchy_not_relevant": {
+      "tier_scope": "not_relevant",
+      "similarity": "hierarchy",
+      "rule": "not-relevant pool: MeSH-closest 34% window (hierarchy disease-descriptor similarity); other pool random 34% window"
+    }
+  },
+  "proteins": {
+    "randwin": {
+      "go_branch": null,
+      "similarity": null,
+      "rule": "random 34% window in both pools"
+    },
+    "go_P_exact": {
+      "go_branch": "biological process",
+      "similarity": "exact",
+      "rule": "both pools: GO-closest 34% window (biological process, exact); anchors without an annotation in the branch draw from the full pool at random"
+    },
+    "go_P_ancestor": {
+      "go_branch": "biological process",
+      "similarity": "ancestor",
+      "rule": "both pools: GO-closest 34% window (biological process, ancestor); anchors without an annotation in the branch draw from the full pool at random"
+    },
+    "go_P_simgic": {
+      "go_branch": "biological process",
+      "similarity": "simgic",
+      "rule": "both pools: GO-closest 34% window (biological process, simgic); anchors without an annotation in the branch draw from the full pool at random"
+    },
+    "go_F_exact": {
+      "go_branch": "molecular function",
+      "similarity": "exact",
+      "rule": "both pools: GO-closest 34% window (molecular function, exact); anchors without an annotation in the branch draw from the full pool at random"
+    },
+    "go_F_ancestor": {
+      "go_branch": "molecular function",
+      "similarity": "ancestor",
+      "rule": "both pools: GO-closest 34% window (molecular function, ancestor); anchors without an annotation in the branch draw from the full pool at random"
+    },
+    "go_F_simgic": {
+      "go_branch": "molecular function",
+      "similarity": "simgic",
+      "rule": "both pools: GO-closest 34% window (molecular function, simgic); anchors without an annotation in the branch draw from the full pool at random"
+    },
+    "go_C_exact": {
+      "go_branch": "cellular component",
+      "similarity": "exact",
+      "rule": "both pools: GO-closest 34% window (cellular component, exact); anchors without an annotation in the branch draw from the full pool at random"
+    },
+    "go_C_ancestor": {
+      "go_branch": "cellular component",
+      "similarity": "ancestor",
+      "rule": "both pools: GO-closest 34% window (cellular component, ancestor); anchors without an annotation in the branch draw from the full pool at random"
+    },
+    "go_C_simgic": {
+      "go_branch": "cellular component",
+      "similarity": "simgic",
+      "rule": "both pools: GO-closest 34% window (cellular component, simgic); anchors without an annotation in the branch draw from the full pool at random"
+    },
+    "go_A_exact": {
+      "go_branch": "all three branches",
+      "similarity": "exact",
+      "rule": "both pools: GO-closest 34% window (all three branches, exact); anchors without an annotation in the branch draw from the full pool at random"
+    },
+    "go_A_ancestor": {
+      "go_branch": "all three branches",
+      "similarity": "ancestor",
+      "rule": "both pools: GO-closest 34% window (all three branches, ancestor); anchors without an annotation in the branch draw from the full pool at random"
+    },
+    "go_A_simgic": {
+      "go_branch": "all three branches",
+      "similarity": "simgic",
+      "rule": "both pools: GO-closest 34% window (all three branches, simgic); anchors without an annotation in the branch draw from the full pool at random"
+    }
+  }
+}

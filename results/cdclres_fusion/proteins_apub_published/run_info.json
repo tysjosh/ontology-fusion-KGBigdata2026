@@ -1,0 +1,737 @@
+{
+  "post_hoc": true,
+  "label": "POST HOC: complementarity of inference-time fusion with ontology-guided training negatives; not preregistered; descriptive, uncorrected",
+  "command": "PYTHONHASHSEED=0 .venv/bin/python scripts/cdclres_fusion/analyze_proteins.py",
+  "gate": {
+    "passed": true,
+    "target": 0.6134137194792973,
+    "source": "<internal-notes>/hf_cdcl_results/clinical-trial/mesh_disease_decomposition/trials_randwin_f100_s13/eval_validation2021/phase1_evaluation_results.json metrics.auc_roc",
+    "reproduced": 0.6134141617121842,
+    "abs_diff": 4.422328868658454e-07,
+    "primary_gate": "G1",
+    "tolerance": 0.0001,
+    "all_gates_passed": {
+      "G1": true,
+      "G2": true,
+      "G2b": true,
+      "G3a": true,
+      "G3b": true,
+      "G3c": true
+    },
+    "post_hoc": true,
+    "label": "POST HOC: complementarity of inference-time fusion with ontology-guided training negatives; not preregistered; descriptive, uncorrected",
+    "created_utc": "2026-10-29T11:15:42Z",
+    "seconds": {
+      "trials": 24.6,
+      "proteins": 22.4
+    },
+    "eval_code_sha256": {
+      "trials_domain/fusion_confirm.py": "c8c7b71fe42a88a69d8d5b9a9bd72281d2bce69f82b0965fcb0623091be22dce",
+      "go_ppi_domain/fusion_confirm.py": "a8d27b89a35e2404fe5d301a634eef9e1e0cbb465e3b33aa74ba5732379debbd",
+      "scripts/trials_fusion_confirm/analyze.py": "dac08614c06c8ffee66645e7553963add8333bded561712d9a212da322f9843e",
+      "scripts/trials_fusion_confirm/score.py": "c472eb4733170ec1b40acdd45304c326fbfc9c0e2716aa7f1943461e003167e5",
+      "scripts/go_ppi_fusion_confirm/analyze.py": "cdb77681c807309f3f64ecf7b3288f072612875b51667d995fdba3b93b6d92ec",
+      "scripts/go_ppi_fusion_confirm/score.py": "1621660130089f4f603a9b2cfdc48af73b971827a3560934abae452cdcac45f2",
+      "scripts/evaluate_publication_fusion.py": "606793ef413229dc9fcec9e6facb0f89b363476e402c98b8719b1bd760616947",
+      "run_phase1_embedding_evaluation.py": "7755c78c16e39e6c8ed3bac6a8be5b72e95552ccef0c8decf866b39488555108",
+      "scripts/trials_rank_extra/trials_rank_extra.py": "62491de30122403ba6b5c4c37e6f5cc2b3eb83f16886121b73895117c91e4a33",
+      "go_ppi_fusion/fusion.py": "26c957dbd402db277cb6a9f444dfc41bf53a5b1947a647a784f6339c0b625a9b",
+      "go_ppi_fusion/metrics.py": "e862cf53d2cf439ea62d7b3ddfa17c24b075b0ece4c28c9fac1746cfd8705473",
+      "scripts/m3_baselines/common.py": "00757fc7400357417a24c320414bc4ae4d57e71289218d84144c3439cda71d33"
+    }
+  },
+  "G4": {
+    "what": "global pooled test AUC (grade 2 vs rest, 22,341 pairs) of the 65 heads, fresh MPS encode at max_seq_length 384 (the stored eval_test numbers' source)",
+    "tolerance": 0.0001,
+    "max_abs_diff": 2.432099825977474e-07,
+    "rows": [
+      {
+        "run": "go_ppi_randwin_f100_s13",
+        "stored": 0.8442898349577058,
+        "reproduced": 0.8442898754927028,
+        "abs_diff": 4.05349970256097e-08,
+        "paper_path_global_auc": 0.844289875492703,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_randwin_f100_s21",
+        "stored": 0.8497103977131775,
+        "reproduced": 0.8497102558406878,
+        "abs_diff": 1.418724896451451e-07,
+        "paper_path_global_auc": 0.8497105801206646,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_randwin_f100_s42",
+        "stored": 0.8461952432991596,
+        "reproduced": 0.8461951419616668,
+        "abs_diff": 1.0133749284158e-07,
+        "paper_path_global_auc": 0.8461952230316611,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_randwin_f100_s87",
+        "stored": 0.8511696981439836,
+        "reproduced": 0.8511695968064907,
+        "abs_diff": 1.0133749284158e-07,
+        "paper_path_global_auc": 0.8511697589464792,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_randwin_f100_s123",
+        "stored": 0.854736473876816,
+        "reproduced": 0.8547364333418187,
+        "abs_diff": 4.05349972476543e-08,
+        "paper_path_global_auc": 0.8547366157493057,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_P_exact_f100_s13",
+        "stored": 0.8318530898206895,
+        "reproduced": 0.8318531708906836,
+        "abs_diff": 8.10699940512194e-08,
+        "paper_path_global_auc": 0.8318530898206894,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_P_exact_f100_s21",
+        "stored": 0.8326200930359253,
+        "reproduced": 0.8326198903609399,
+        "abs_diff": 2.026749854611154e-07,
+        "paper_path_global_auc": 0.8326201943734182,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_P_exact_f100_s42",
+        "stored": 0.8289081209434601,
+        "reproduced": 0.8289080398734658,
+        "abs_diff": 8.1069994273264e-08,
+        "paper_path_global_auc": 0.8289081817459558,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_P_exact_f100_s87",
+        "stored": 0.8305173400610619,
+        "reproduced": 0.830517340061062,
+        "abs_diff": 1.1102230246251565e-16,
+        "paper_path_global_auc": 0.8305173603285606,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_P_exact_f100_s123",
+        "stored": 0.8399824037577563,
+        "reproduced": 0.8399823024202636,
+        "abs_diff": 1.013374927305577e-07,
+        "paper_path_global_auc": 0.8399823834902578,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_P_ancestor_f100_s13",
+        "stored": 0.8411900021240339,
+        "reproduced": 0.8411899818565354,
+        "abs_diff": 2.0267498568316e-08,
+        "paper_path_global_auc": 0.8411899210540396,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_P_ancestor_f100_s21",
+        "stored": 0.8467816225672921,
+        "reproduced": 0.8467817239047848,
+        "abs_diff": 1.013374927305577e-07,
+        "paper_path_global_auc": 0.8467818455097762,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_P_ancestor_f100_s42",
+        "stored": 0.8387876144505643,
+        "reproduced": 0.8387877765905528,
+        "abs_diff": 1.62139988546528e-07,
+        "paper_path_global_auc": 0.8387876955205584,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_P_ancestor_f100_s87",
+        "stored": 0.8429181306556456,
+        "reproduced": 0.8429180090506542,
+        "abs_diff": 1.21604991409896e-07,
+        "paper_path_global_auc": 0.8429180495856512,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_P_ancestor_f100_s123",
+        "stored": 0.8473600367084935,
+        "reproduced": 0.8473598340335078,
+        "abs_diff": 2.0267498568316e-07,
+        "paper_path_global_auc": 0.8473600975109891,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_P_simgic_f100_s13",
+        "stored": 0.8384446883750494,
+        "reproduced": 0.8384447694450434,
+        "abs_diff": 8.10699940512194e-08,
+        "paper_path_global_auc": 0.838444789712542,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_P_simgic_f100_s21",
+        "stored": 0.8444905237283766,
+        "reproduced": 0.8444904831933795,
+        "abs_diff": 4.0534997136632e-08,
+        "paper_path_global_auc": 0.8444905845308721,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_P_simgic_f100_s42",
+        "stored": 0.8378622004666391,
+        "reproduced": 0.8378622410016361,
+        "abs_diff": 4.05349970256097e-08,
+        "paper_path_global_auc": 0.8378624842116187,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_P_simgic_f100_s87",
+        "stored": 0.8441586231720744,
+        "reproduced": 0.8441586231720744,
+        "abs_diff": 0.0,
+        "paper_path_global_auc": 0.8441584407645873,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_P_simgic_f100_s123",
+        "stored": 0.8463897099477748,
+        "reproduced": 0.8463897504827719,
+        "abs_diff": 4.05349970256097e-08,
+        "paper_path_global_auc": 0.8463897707502703,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_F_exact_f100_s13",
+        "stored": 0.8354972671304951,
+        "reproduced": 0.8354971860605009,
+        "abs_diff": 8.10699941622417e-08,
+        "paper_path_global_auc": 0.8354970847230082,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_F_exact_f100_s21",
+        "stored": 0.8409022036445826,
+        "reproduced": 0.8409024063195681,
+        "abs_diff": 2.026749855721377e-07,
+        "paper_path_global_auc": 0.8409021225745885,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_F_exact_f100_s42",
+        "stored": 0.8324959748747873,
+        "reproduced": 0.8324958330022975,
+        "abs_diff": 1.418724898671897e-07,
+        "paper_path_global_auc": 0.8324957924673004,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_F_exact_f100_s87",
+        "stored": 0.8412520409371044,
+        "reproduced": 0.8412520206696057,
+        "abs_diff": 2.0267498679338303e-08,
+        "paper_path_global_auc": 0.8412520612046029,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_F_exact_f100_s123",
+        "stored": 0.8455732540360696,
+        "reproduced": 0.8455732135010725,
+        "abs_diff": 4.0534997136632e-08,
+        "paper_path_global_auc": 0.8455731324310785,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_F_ancestor_f100_s13",
+        "stored": 0.8431245956634038,
+        "reproduced": 0.8431245956634038,
+        "abs_diff": 0.0,
+        "paper_path_global_auc": 0.8431244943259112,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_F_ancestor_f100_s21",
+        "stored": 0.8439425311025033,
+        "reproduced": 0.8439424905675061,
+        "abs_diff": 4.0534997136632e-08,
+        "paper_path_global_auc": 0.8439426121724976,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_F_ancestor_f100_s42",
+        "stored": 0.844269972809124,
+        "reproduced": 0.844269972809124,
+        "abs_diff": 0.0,
+        "paper_path_global_auc": 0.8442700538791181,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_F_ancestor_f100_s87",
+        "stored": 0.8460511819194455,
+        "reproduced": 0.8460511819194456,
+        "abs_diff": 1.1102230246251565e-16,
+        "paper_path_global_auc": 0.8460512427219412,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_F_ancestor_f100_s123",
+        "stored": 0.8481718716305283,
+        "reproduced": 0.8481719932355197,
+        "abs_diff": 1.21604991409896e-07,
+        "paper_path_global_auc": 0.8481721756430067,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_F_simgic_f100_s13",
+        "stored": 0.847369258420335,
+        "reproduced": 0.8473692786878335,
+        "abs_diff": 2.0267498568316e-08,
+        "paper_path_global_auc": 0.8473693192228307,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_F_simgic_f100_s21",
+        "stored": 0.8445693642977474,
+        "reproduced": 0.8445693642977473,
+        "abs_diff": 1.1102230246251565e-16,
+        "paper_path_global_auc": 0.8445694048327446,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_F_simgic_f100_s42",
+        "stored": 0.8395001386296903,
+        "reproduced": 0.8395002602346815,
+        "abs_diff": 1.216049911878514e-07,
+        "paper_path_global_auc": 0.8395001791646873,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_F_simgic_f100_s87",
+        "stored": 0.8445459148019215,
+        "reproduced": 0.8445458945344232,
+        "abs_diff": 2.0267498346271395e-08,
+        "paper_path_global_auc": 0.8445459756044175,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_F_simgic_f100_s123",
+        "stored": 0.847895686427748,
+        "reproduced": 0.8478955850902551,
+        "abs_diff": 1.013374929526023e-07,
+        "paper_path_global_auc": 0.8478959093702321,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_C_exact_f100_s13",
+        "stored": 0.8377829748147956,
+        "reproduced": 0.8377830356172912,
+        "abs_diff": 6.08024955939257e-08,
+        "paper_path_global_auc": 0.8377832382922767,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_C_exact_f100_s21",
+        "stored": 0.8425859868893605,
+        "reproduced": 0.842585966621862,
+        "abs_diff": 2.0267498457293698e-08,
+        "paper_path_global_auc": 0.8425859463543636,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_C_exact_f100_s42",
+        "stored": 0.837419538030745,
+        "reproduced": 0.8374196393682377,
+        "abs_diff": 1.013374927305577e-07,
+        "paper_path_global_auc": 0.8374196596357363,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_C_exact_f100_s87",
+        "stored": 0.844956959940073,
+        "reproduced": 0.8449570004750702,
+        "abs_diff": 4.0534997136632e-08,
+        "paper_path_global_auc": 0.8449571220800616,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_C_exact_f100_s123",
+        "stored": 0.8412005412232814,
+        "reproduced": 0.8412005817582785,
+        "abs_diff": 4.0534997136632e-08,
+        "paper_path_global_auc": 0.8412006628282728,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_C_ancestor_f100_s13",
+        "stored": 0.8347361820248366,
+        "reproduced": 0.8347362022923351,
+        "abs_diff": 2.0267498568316e-08,
+        "paper_path_global_auc": 0.834735979349851,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_C_ancestor_f100_s21",
+        "stored": 0.8412021220881686,
+        "reproduced": 0.8412021626231656,
+        "abs_diff": 4.05349970256097e-08,
+        "paper_path_global_auc": 0.8412020410181741,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_C_ancestor_f100_s42",
+        "stored": 0.8413029731609677,
+        "reproduced": 0.8413027907534808,
+        "abs_diff": 1.824074868927994e-07,
+        "paper_path_global_auc": 0.8413032771734461,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_C_ancestor_f100_s87",
+        "stored": 0.8434210686322356,
+        "reproduced": 0.8434211699697284,
+        "abs_diff": 1.013374927305577e-07,
+        "paper_path_global_auc": 0.8434211699697285,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_C_ancestor_f100_s123",
+        "stored": 0.8415006218068557,
+        "reproduced": 0.8415007028768497,
+        "abs_diff": 8.10699940512194e-08,
+        "paper_path_global_auc": 0.8415006218068556,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_C_simgic_f100_s13",
+        "stored": 0.8407365371114113,
+        "reproduced": 0.8407367803213939,
+        "abs_diff": 2.432099825977474e-07,
+        "paper_path_global_auc": 0.8407366587164025,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_C_simgic_f100_s21",
+        "stored": 0.8452773282896987,
+        "reproduced": 0.8452772877547017,
+        "abs_diff": 4.05349970256097e-08,
+        "paper_path_global_auc": 0.84527744989469,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_C_simgic_f100_s42",
+        "stored": 0.8387979508748262,
+        "reproduced": 0.8387977481998408,
+        "abs_diff": 2.026749854611154e-07,
+        "paper_path_global_auc": 0.8387979508748263,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_C_simgic_f100_s87",
+        "stored": 0.8444194658784501,
+        "reproduced": 0.844419567215943,
+        "abs_diff": 1.013374929526023e-07,
+        "paper_path_global_auc": 0.8444198712284212,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_C_simgic_f100_s123",
+        "stored": 0.8410729370523924,
+        "reproduced": 0.841072815447401,
+        "abs_diff": 1.21604991409896e-07,
+        "paper_path_global_auc": 0.8410729573198908,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_A_exact_f100_s13",
+        "stored": 0.8366404553863714,
+        "reproduced": 0.8366402729788845,
+        "abs_diff": 1.824074868927994e-07,
+        "paper_path_global_auc": 0.836640151373893,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_A_exact_f100_s21",
+        "stored": 0.8420677266838643,
+        "reproduced": 0.8420677064163657,
+        "abs_diff": 2.0267498568316e-08,
+        "paper_path_global_auc": 0.8420676253463716,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_A_exact_f100_s42",
+        "stored": 0.8367599728253379,
+        "reproduced": 0.8367599322903408,
+        "abs_diff": 4.05349970256097e-08,
+        "paper_path_global_auc": 0.8367598512203467,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_A_exact_f100_s87",
+        "stored": 0.8430051998294288,
+        "reproduced": 0.8430050376894404,
+        "abs_diff": 1.621399884355057e-07,
+        "paper_path_global_auc": 0.8430052808994228,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_A_exact_f100_s123",
+        "stored": 0.8457847656509677,
+        "reproduced": 0.8457846035109794,
+        "abs_diff": 1.621399883244834e-07,
+        "paper_path_global_auc": 0.8457848061859647,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_A_ancestor_f100_s13",
+        "stored": 0.8373338875818604,
+        "reproduced": 0.8373340699893473,
+        "abs_diff": 1.824074868927994e-07,
+        "paper_path_global_auc": 0.8373338470468633,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_A_ancestor_f100_s21",
+        "stored": 0.8428429787710112,
+        "reproduced": 0.8428427760960258,
+        "abs_diff": 2.026749854611154e-07,
+        "paper_path_global_auc": 0.8428427558285273,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_A_ancestor_f100_s42",
+        "stored": 0.840141260411414,
+        "reproduced": 0.8401411590739213,
+        "abs_diff": 1.013374927305577e-07,
+        "paper_path_global_auc": 0.8401413617489069,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_A_ancestor_f100_s87",
+        "stored": 0.8374733887744,
+        "reproduced": 0.8374733887744,
+        "abs_diff": 0.0,
+        "paper_path_global_auc": 0.8374733077044059,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_A_ancestor_f100_s123",
+        "stored": 0.8421467699282207,
+        "reproduced": 0.8421467901957193,
+        "abs_diff": 2.0267498568316e-08,
+        "paper_path_global_auc": 0.8421469523357077,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_A_simgic_f100_s13",
+        "stored": 0.8378020465309339,
+        "reproduced": 0.8378018641234468,
+        "abs_diff": 1.82407487114844e-07,
+        "paper_path_global_auc": 0.8378020059959367,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_A_simgic_f100_s21",
+        "stored": 0.8450756869465958,
+        "reproduced": 0.8450756058766017,
+        "abs_diff": 8.10699941622417e-08,
+        "paper_path_global_auc": 0.8450754842716104,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_A_simgic_f100_s42",
+        "stored": 0.8396347958900755,
+        "reproduced": 0.8396348364250728,
+        "abs_diff": 4.05349972476543e-08,
+        "paper_path_global_auc": 0.8396347553550785,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_A_simgic_f100_s87",
+        "stored": 0.8406133917902039,
+        "reproduced": 0.8406133917902037,
+        "abs_diff": 2.220446049250313e-16,
+        "paper_path_global_auc": 0.8406135539301922,
+        "dataset_size_equal": true
+      },
+      {
+        "run": "go_ppi_go_A_simgic_f100_s123",
+        "stored": 0.8469472485654663,
+        "reproduced": 0.846947228297968,
+        "abs_diff": 2.0267498346271395e-08,
+        "paper_path_global_auc": 0.8469475120429477,
+        "dataset_size_equal": true
+      }
+    ],
+    "fresh_encode": {
+      "file": "preprocess/go_ppi_splits/test.jsonl",
+      "file_sha256": "c65a1d2ca0e5c16a1c69ecd70d921e670531d325c52625aa15dba88c2e2481e4",
+      "n_texts": 3014,
+      "device": "mps",
+      "max_seq_length": 384,
+      "snapshot": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+      "seconds": 41.9,
+      "utc": "2026-10-29T11:11:41Z"
+    },
+    "seconds": 10.8,
+    "passed": true
+  },
+  "reruns": [],
+  "libs": {
+    "python": "3.13.5",
+    "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+    "numpy": "2.3.2",
+    "torch": "2.8.0",
+    "transformers": "4.55.4",
+    "sentence_transformers": "5.1.0",
+    "scipy": "1.16.1",
+    "nltk": "3.9.1"
+  },
+  "eval_code_sha256": {
+    "trials_domain/fusion_confirm.py": "c8c7b71fe42a88a69d8d5b9a9bd72281d2bce69f82b0965fcb0623091be22dce",
+    "go_ppi_domain/fusion_confirm.py": "a8d27b89a35e2404fe5d301a634eef9e1e0cbb465e3b33aa74ba5732379debbd",
+    "scripts/trials_fusion_confirm/analyze.py": "dac08614c06c8ffee66645e7553963add8333bded561712d9a212da322f9843e",
+    "scripts/trials_fusion_confirm/score.py": "c472eb4733170ec1b40acdd45304c326fbfc9c0e2716aa7f1943461e003167e5",
+    "scripts/go_ppi_fusion_confirm/analyze.py": "cdb77681c807309f3f64ecf7b3288f072612875b51667d995fdba3b93b6d92ec",
+    "scripts/go_ppi_fusion_confirm/score.py": "1621660130089f4f603a9b2cfdc48af73b971827a3560934abae452cdcac45f2",
+    "scripts/evaluate_publication_fusion.py": "606793ef413229dc9fcec9e6facb0f89b363476e402c98b8719b1bd760616947",
+    "run_phase1_embedding_evaluation.py": "7755c78c16e39e6c8ed3bac6a8be5b72e95552ccef0c8decf866b39488555108",
+    "scripts/trials_rank_extra/trials_rank_extra.py": "62491de30122403ba6b5c4c37e6f5cc2b3eb83f16886121b73895117c91e4a33",
+    "go_ppi_fusion/fusion.py": "26c957dbd402db277cb6a9f444dfc41bf53a5b1947a647a784f6339c0b625a9b",
+    "go_ppi_fusion/metrics.py": "e862cf53d2cf439ea62d7b3ddfa17c24b075b0ece4c28c9fac1746cfd8705473",
+    "scripts/m3_baselines/common.py": "00757fc7400357417a24c320414bc4ae4d57e71289218d84144c3439cda71d33"
+  },
+  "B": 2000,
+  "coverage": {
+    "index_sha256": {
+      "P": "56892eaaf1363d24e22b8bf697dc16c4b68de6672afb019f7263bcdb2968d042",
+      "F": "60e508aa38bc0433cacef77c1878ffbed09c8e523c735a465ab62584e09b1ca6",
+      "C": "d24c2e9a54176f012818163ace83865abcc8ecd4743322fff16e2f73f3a1c0e4"
+    },
+    "go_P_exact": {
+      "go_aspect": "P",
+      "go_similarity_mode": "exact",
+      "n_anchors": 4547,
+      "n_unannotated": 0,
+      "share": 0.0,
+      "expected_unannotated": 0,
+      "matches_expected": true
+    },
+    "go_P_ancestor": {
+      "go_aspect": "P",
+      "go_similarity_mode": "ancestor",
+      "n_anchors": 4547,
+      "n_unannotated": 0,
+      "share": 0.0,
+      "expected_unannotated": 0,
+      "matches_expected": true
+    },
+    "go_P_simgic": {
+      "go_aspect": "P",
+      "go_similarity_mode": "simgic",
+      "n_anchors": 4547,
+      "n_unannotated": 0,
+      "share": 0.0,
+      "expected_unannotated": 0,
+      "matches_expected": true
+    },
+    "go_F_exact": {
+      "go_aspect": "F",
+      "go_similarity_mode": "exact",
+      "n_anchors": 4547,
+      "n_unannotated": 486,
+      "share": 0.10688365955575105,
+      "expected_unannotated": 486,
+      "matches_expected": true
+    },
+    "go_F_ancestor": {
+      "go_aspect": "F",
+      "go_similarity_mode": "ancestor",
+      "n_anchors": 4547,
+      "n_unannotated": 486,
+      "share": 0.10688365955575105,
+      "expected_unannotated": 486,
+      "matches_expected": true
+    },
+    "go_F_simgic": {
+      "go_aspect": "F",
+      "go_similarity_mode": "simgic",
+      "n_anchors": 4547,
+      "n_unannotated": 486,
+      "share": 0.10688365955575105,
+      "expected_unannotated": 486,
+      "matches_expected": true
+    },
+    "go_C_exact": {
+      "go_aspect": "C",
+      "go_similarity_mode": "exact",
+      "n_anchors": 4547,
+      "n_unannotated": 25,
+      "share": 0.005498130635583902,
+      "expected_unannotated": 25,
+      "matches_expected": true
+    },
+    "go_C_ancestor": {
+      "go_aspect": "C",
+      "go_similarity_mode": "ancestor",
+      "n_anchors": 4547,
+      "n_unannotated": 25,
+      "share": 0.005498130635583902,
+      "expected_unannotated": 25,
+      "matches_expected": true
+    },
+    "go_C_simgic": {
+      "go_aspect": "C",
+      "go_similarity_mode": "simgic",
+      "n_anchors": 4547,
+      "n_unannotated": 25,
+      "share": 0.005498130635583902,
+      "expected_unannotated": 25,
+      "matches_expected": true
+    },
+    "go_A_exact": {
+      "go_aspect": "A",
+      "go_similarity_mode": "exact",
+      "n_anchors": 4547,
+      "n_unannotated": 0,
+      "share": 0.0,
+      "expected_unannotated": 0,
+      "matches_expected": true
+    },
+    "go_A_ancestor": {
+      "go_aspect": "A",
+      "go_similarity_mode": "ancestor",
+      "n_anchors": 4547,
+      "n_unannotated": 0,
+      "share": 0.0,
+      "expected_unannotated": 0,
+      "matches_expected": true
+    },
+    "go_A_simgic": {
+      "go_aspect": "A",
+      "go_similarity_mode": "simgic",
+      "n_anchors": 4547,
+      "n_unannotated": 0,
+      "share": 0.0,
+      "expected_unannotated": 0,
+      "matches_expected": true
+    }
+  },
+  "seconds": 164.3,
+  "finished_utc": "2026-10-29T11:19:55Z",
+  "prior_test_exposure": "all 65 heads already had a stored global published-split test AUC (eval_test); nothing is selected on test",
+  "single_test_evaluation": "one analyze_proteins.py invocation; every published-split and HuRI test metric of every arm computed here",
+  "population": "apub",
+  "cohort": "published",
+  "checkpoints": [],
+  "metadata_patches": [
+    {
+      "utc": "2026-10-29T12:07:04Z",
+      "script": "patch_metadata.py",
+      "what": "rule text and checkpoint list; no metric recomputed"
+    }
+  ]
+}

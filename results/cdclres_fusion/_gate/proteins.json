@@ -1,0 +1,60 @@
+{
+  "gates": {
+    "G2": {
+      "what": "A-pub f100_s13 validation_text recomputed from the local published checkpoint via published_prepared + fc.text_scores; AZ-X w via fc.fit_arm",
+      "target": {
+        "validation_text_sha256": null,
+        "w": 0.4
+      },
+      "reproduced": {
+        "w": 0.4
+      },
+      "abs_diff": 4.032626748085022e-07,
+      "checkpoint_sha256": "484e4ea387633af521f4f7079dec1119ccd0624f67bf7c6731a4c4fb1829074d",
+      "checkpoint_sha256_pinned": "484e4ea387633af521f4f7079dec1119ccd0624f67bf7c6731a4c4fb1829074d",
+      "phi_X_equal_A_all_vs_apub": {
+        "validation": true,
+        "test": true
+      },
+      "source": "HF-data results/go_ppi_fusion_confirm/scores/apub/all/f100_s13.npz validation_text; selected_w.json models.f100_s13.arms.AZ-X.w",
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    "G2b": {
+      "what": "published validation pairs scored by go_ppi_randwin_f100_s13 via per-protein embedding lookup vs fc.text_scores(published_prepared(validation))",
+      "target": "prepared-file path scores (same run)",
+      "reproduced": "lookup path scores",
+      "abs_diff": 0.0,
+      "n_pairs": 5587,
+      "tolerance": 1e-06,
+      "passed": true,
+      "source": "computed in this run"
+    },
+    "G3b": {
+      "what": "A-pub AZ-X \u0394 pooled AUC via an.Group, an.model_deltas, dA.with_models(dA.C_extra, 15)",
+      "target": {
+        "point": 0.02708388623916783,
+        "ci95": [
+          0.01999239241258235,
+          0.034444680009184825
+        ],
+        "n_defined": 735
+      },
+      "reproduced": {
+        "point": 0.02708388623916783,
+        "ci95": [
+          0.01999239241258235,
+          0.034444680009184825
+        ],
+        "n_defined": 735
+      },
+      "abs_diff": 0.0,
+      "tolerance": 1e-12,
+      "source": "results/go_ppi_fusion_confirm/analysis.json sensitivities['A-pub (15 published checkpoints, descriptive)'].estimates['AZ-X'].pooled (sha256 6bb189937a83b9b34647c67aff6b85ecc4ad31a93bc8a005258ee2b528a48ead)",
+      "passed": true
+    }
+  },
+  "seconds": 22.4,
+  "utc": "2026-10-29T11:15:41Z",
+  "command": "PYTHONHASHSEED=0 .venv/bin/python scripts/cdclres_fusion/gate.py --domain proteins"
+}

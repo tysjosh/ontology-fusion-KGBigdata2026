@@ -1,0 +1,26 @@
+{
+  "post_hoc": true,
+  "label": "POST HOC: ontology-only ranking (score = \u03c6 alone, the w = 1 end of the fusion, no text); not preregistered; descriptive, uncorrected",
+  "command": "PYTHONHASHSEED=0 .venv/bin/python scripts/ontology_only/trials.py --rerun-reason score redefined as the fusion's own normalised phi (w = 1 end) so floating-point near-ties of raw phi (|dphi| ~ 2e-18, trials hierarchy) count as ties; first run ranked raw phi (level change <= 1.5e-5); no other change",
+  "rerun_reason": "score redefined as the fusion's own normalised phi (w = 1 end) so floating-point near-ties of raw phi (|dphi| ~ 2e-18, trials hierarchy) count as ties; first run ranked raw phi (level change <= 1.5e-5); no other change",
+  "libs": {
+    "python": "3.13.5",
+    "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+    "numpy": "2.3.2",
+    "scipy": "1.16.1"
+  },
+  "seconds": 6.6,
+  "inputs": {
+    "pins_r2_sha256": "b66823783d3967ddf23451c9de673db44d24e3f8618ddea661aad9a8acb8f335",
+    "confirmed_analysis_sha256": "90583a6fe54d49ec0caf362ef8596dbb29b9055afa26f034bc3d5ec0a9a86a0a",
+    "zeroshot_npz_sha256": {
+      "2022/all": "48f6536a3ded52865466a0d3c219e4d9485e12366f7db24e0beae4068dc472cb",
+      "2021/fold_0": "57d2fe64f242c7ac5a7fb5704e5e5ee4033e7577b057f3cc36e3115dc12cabf0",
+      "2021/fold_1": "347062d2bda12a237a19113acb98307ede8214866ee56b38b67178f7f6d7f34f",
+      "2021/fold_2": "c8eafa83f1a611d2e7d1d4da2abb608b92b4f8a8cca1ca6534bc2e7680132334",
+      "2021/fold_3": "e85b5040d85a7ea3ff58818689971cd8531b7c13932b006e1d73b00292e41e0c",
+      "2021/fold_4": "004f1fb933d55294641128a6b7aafa3fe0fa22ede5db161da50d578bd6496bdb"
+    }
+  },
+  "finished_utc": "2026-10-30T18:01:37Z"
+}

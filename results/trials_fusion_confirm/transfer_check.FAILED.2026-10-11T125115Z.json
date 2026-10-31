@@ -1,0 +1,293 @@
+{
+  "schema": "trials_fusion_confirm/transfer_check/v1",
+  "created_utc": "2026-10-11T12:51:15Z",
+  "passed": false,
+  "parsed_protocol_path": "protocols/protocol_trials_fusion.md",
+  "parsed_protocol_sha256": "9782029243e1f0dfa7221df2d01bb69196821e882d7872bd154be7b26c862a74",
+  "n_checkpoint_rows": 15,
+  "n_input_rows": 21,
+  "checks": [
+    {
+      "kind": "input",
+      "path": "config/lc_trials_baseline.json",
+      "expected": "708aa7da9669166008f716089373a6af264aaa801aa18cd19869ce954894f333",
+      "sha256": "708aa7da9669166008f716089373a6af264aaa801aa18cd19869ce954894f333",
+      "ok": true
+    },
+    {
+      "kind": "input",
+      "path": "embedding_cache/mesh2021_index.pkl",
+      "expected": "780cfce2b1d0ed97bd3086b0aa96b5cf9e0a4d16d6c54a66df3543faa4467610",
+      "sha256": "780cfce2b1d0ed97bd3086b0aa96b5cf9e0a4d16d6c54a66df3543faa4467610",
+      "ok": true
+    },
+    {
+      "kind": "input",
+      "path": "embedding_cache/trials_text_embeddings.pt",
+      "expected": "fa83e10a95a37a378c3d54e110678a64f702a850aef2442b06148d2589e31d4e",
+      "sha256": "fa83e10a95a37a378c3d54e110678a64f702a850aef2442b06148d2589e31d4e",
+      "ok": true
+    },
+    {
+      "kind": "input",
+      "path": "preprocess/trec_ct_lc/frac_10/train.jsonl",
+      "expected": "e62cdc23f24d33ea4bcc1f0ae47d7c4fbcddcdb558b39fb54162ee971b956b9b",
+      "sha256": "e62cdc23f24d33ea4bcc1f0ae47d7c4fbcddcdb558b39fb54162ee971b956b9b",
+      "ok": true
+    },
+    {
+      "kind": "input",
+      "path": "preprocess/trec_ct_lc/frac_100/train.jsonl",
+      "expected": "e4620c65c0a2ac8229ae35dd47440accfd7442e25a5d931182012cc519a7bfa8",
+      "sha256": "e4620c65c0a2ac8229ae35dd47440accfd7442e25a5d931182012cc519a7bfa8",
+      "ok": true
+    },
+    {
+      "kind": "input",
+      "path": "preprocess/trec_ct_lc/frac_25/train.jsonl",
+      "expected": "9fb56dbec881a09c17d714cfd1e03714a7384f40ede9aa41f17f26cdb28a893c",
+      "sha256": "9fb56dbec881a09c17d714cfd1e03714a7384f40ede9aa41f17f26cdb28a893c",
+      "ok": true
+    },
+    {
+      "kind": "input",
+      "path": "preprocess/trec_ct_lc/frac_50/train.jsonl",
+      "expected": "85be44a38742ad4bce65225c759a44673b043acda3877f5b401674de7891f685",
+      "sha256": "85be44a38742ad4bce65225c759a44673b043acda3877f5b401674de7891f685",
+      "ok": true
+    },
+    {
+      "kind": "input",
+      "path": "preprocess/trec_ct_lc/frac_75/train.jsonl",
+      "expected": "6361db769b4d01c6df6a9d79ed7aa8806ab5a0486303b17962d4e4e21aced115",
+      "sha256": "6361db769b4d01c6df6a9d79ed7aa8806ab5a0486303b17962d4e4e21aced115",
+      "ok": true
+    },
+    {
+      "kind": "input",
+      "path": "preprocess/trec_ct_lc/validation_positive.jsonl",
+      "expected": "197b9c910dc1b443dd9114740b6ff1ddbc53c82e83f26ad4568aeb1ad80960e7",
+      "sha256": "197b9c910dc1b443dd9114740b6ff1ddbc53c82e83f26ad4568aeb1ad80960e7",
+      "ok": true
+    },
+    {
+      "kind": "input",
+      "path": "preprocess/trec_ct_splits/negative_pools.jsonl",
+      "expected": "f190ab7ca6a0c154c2381d44dfeb25c884565aa0957252c16eda2c39269c6af3",
+      "sha256": "f190ab7ca6a0c154c2381d44dfeb25c884565aa0957252c16eda2c39269c6af3",
+      "ok": true
+    },
+    {
+      "kind": "input",
+      "path": "preprocess/trec_ct_splits/split_manifest.json",
+      "expected": "32160deaa0f149f902e4379644adb93028ace195c0f1f171a9e367460e9d2d66",
+      "sha256": "32160deaa0f149f902e4379644adb93028ace195c0f1f171a9e367460e9d2d66",
+      "ok": true
+    },
+    {
+      "kind": "input",
+      "path": "preprocess/trec_ct_splits/test.jsonl",
+      "expected": "4030cc85ff1b4ef389896fa2ce7f3bed827b9640028446dfa96548f00ae24348",
+      "sha256": "4030cc85ff1b4ef389896fa2ce7f3bed827b9640028446dfa96548f00ae24348",
+      "ok": true
+    },
+    {
+      "kind": "input",
+      "path": "preprocess/trec_ct_splits/train.jsonl",
+      "expected": "e4620c65c0a2ac8229ae35dd47440accfd7442e25a5d931182012cc519a7bfa8",
+      "sha256": "e4620c65c0a2ac8229ae35dd47440accfd7442e25a5d931182012cc519a7bfa8",
+      "ok": true
+    },
+    {
+      "kind": "input",
+      "path": "preprocess/trec_ct_splits/validation.jsonl",
+      "expected": "5defb59b858bdeeed2c04ad737e20def86bc53196dd27ac3828a41d4375cdfe1",
+      "sha256": "5defb59b858bdeeed2c04ad737e20def86bc53196dd27ac3828a41d4375cdfe1",
+      "ok": true
+    },
+    {
+      "kind": "input",
+      "path": "results/publication_phase1_fixedval/trials_fusion_learning_curve_ndcg_selected.json",
+      "expected": "da95c726f7c097577907d08b0cbf7418349014654b0b7ac9c48121b63ec49f86",
+      "sha256": "da95c726f7c097577907d08b0cbf7418349014654b0b7ac9c48121b63ec49f86",
+      "ok": true
+    },
+    {
+      "kind": "input",
+      "path": "scripts/evaluate_publication_fusion.py",
+      "expected": "606793ef413229dc9fcec9e6facb0f89b363476e402c98b8719b1bd760616947",
+      "sha256": "606793ef413229dc9fcec9e6facb0f89b363476e402c98b8719b1bd760616947",
+      "ok": true
+    },
+    {
+      "kind": "input",
+      "path": "scripts/run_learning_curve_point.py",
+      "expected": "67f1d4887e04b6c478ddcaf9cf81667493b7a341e45ebeaed5dd0da932e22121",
+      "sha256": "67f1d4887e04b6c478ddcaf9cf81667493b7a341e45ebeaed5dd0da932e22121",
+      "ok": true
+    },
+    {
+      "kind": "input",
+      "path": "trec-clinical-trials/raw/ontology/desc2021.gz",
+      "expected": "97de49d3263b5c9a03ab0f08ee4c2440603263d90d0b43b9fc7f92bfde565212",
+      "sha256": "97de49d3263b5c9a03ab0f08ee4c2440603263d90d0b43b9fc7f92bfde565212",
+      "ok": true
+    },
+    {
+      "kind": "checkpoint",
+      "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f10_s42/best_checkpoint.pt",
+      "expected": "1cc69264e0dc0452605287ac5a79181cf02ba1022b4a30c94b6068ad16f33195",
+      "sha256": "1cc69264e0dc0452605287ac5a79181cf02ba1022b4a30c94b6068ad16f33195",
+      "ok": true
+    },
+    {
+      "kind": "checkpoint",
+      "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f10_s13/best_checkpoint.pt",
+      "expected": "e8b6a30ecc8b9b5376b0f6c998cc3a8acb2d19e665e8572934f2d72d16a52d6b",
+      "sha256": "e8b6a30ecc8b9b5376b0f6c998cc3a8acb2d19e665e8572934f2d72d16a52d6b",
+      "ok": true
+    },
+    {
+      "kind": "checkpoint",
+      "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f10_s21/best_checkpoint.pt",
+      "expected": "f35de3be330cfa677052f6a1fa6994224d30195ef3fa0e7321968d857c6bffe8",
+      "sha256": "f35de3be330cfa677052f6a1fa6994224d30195ef3fa0e7321968d857c6bffe8",
+      "ok": true
+    },
+    {
+      "kind": "checkpoint",
+      "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f25_s42/best_checkpoint.pt",
+      "expected": "7f0eb96f2a4ca97aaec09d6cb9018bfe34716325f95d9300f2e29c618f42c961",
+      "sha256": "7f0eb96f2a4ca97aaec09d6cb9018bfe34716325f95d9300f2e29c618f42c961",
+      "ok": true
+    },
+    {
+      "kind": "checkpoint",
+      "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f25_s13/best_checkpoint.pt",
+      "expected": "8af9aaa0e293505b97773384d0ac626a73261fa4a52cf416ee25e049269a08f0",
+      "sha256": "8af9aaa0e293505b97773384d0ac626a73261fa4a52cf416ee25e049269a08f0",
+      "ok": true
+    },
+    {
+      "kind": "checkpoint",
+      "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f25_s21/best_checkpoint.pt",
+      "expected": "c3286f97ae3346cb86ede69d92572e9fb8fa5a463f71718af04c92a06c8aa95d",
+      "sha256": "c3286f97ae3346cb86ede69d92572e9fb8fa5a463f71718af04c92a06c8aa95d",
+      "ok": true
+    },
+    {
+      "kind": "checkpoint",
+      "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f50_s42/best_checkpoint.pt",
+      "expected": "4223d683787abfb5660f29f4e1e1a45652860847a66134b30abd618412d1fbfd",
+      "sha256": "4223d683787abfb5660f29f4e1e1a45652860847a66134b30abd618412d1fbfd",
+      "ok": true
+    },
+    {
+      "kind": "checkpoint",
+      "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f50_s13/best_checkpoint.pt",
+      "expected": "a0cd38bbc68965dd09e847b6dd0358e891d4ab9e0db4955047e50e8d04b2bddd",
+      "sha256": "a0cd38bbc68965dd09e847b6dd0358e891d4ab9e0db4955047e50e8d04b2bddd",
+      "ok": true
+    },
+    {
+      "kind": "checkpoint",
+      "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f50_s21/best_checkpoint.pt",
+      "expected": "f49070675ef8223cda797ba5dad6df7cca21f68c3a6c52af823047ab3876e8bc",
+      "sha256": "f49070675ef8223cda797ba5dad6df7cca21f68c3a6c52af823047ab3876e8bc",
+      "ok": true
+    },
+    {
+      "kind": "checkpoint",
+      "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f75_s42/best_checkpoint.pt",
+      "expected": "b68d0d694fc8b590cc9a06b7c0eed898e0bf514080272c6233cbdd55632ca9ca",
+      "sha256": "b68d0d694fc8b590cc9a06b7c0eed898e0bf514080272c6233cbdd55632ca9ca",
+      "ok": true
+    },
+    {
+      "kind": "checkpoint",
+      "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f75_s13/best_checkpoint.pt",
+      "expected": "b83b7a51a70d10fc3378261de1cf9ce4032ad2664fad8226fa2a78730be866cd",
+      "sha256": "b83b7a51a70d10fc3378261de1cf9ce4032ad2664fad8226fa2a78730be866cd",
+      "ok": true
+    },
+    {
+      "kind": "checkpoint",
+      "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f75_s21/best_checkpoint.pt",
+      "expected": "d180e2e1df1d7609e8841599a5705916be8e5de5eac7550ebbc5e9df590c5978",
+      "sha256": "d180e2e1df1d7609e8841599a5705916be8e5de5eac7550ebbc5e9df590c5978",
+      "ok": true
+    },
+    {
+      "kind": "checkpoint",
+      "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f100_s42/best_checkpoint.pt",
+      "expected": "ebc411127139613838180fc8dad6e81e9dfc1cd107d341a7cb0c02478f9081be",
+      "sha256": "ebc411127139613838180fc8dad6e81e9dfc1cd107d341a7cb0c02478f9081be",
+      "ok": true
+    },
+    {
+      "kind": "checkpoint",
+      "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f100_s13/best_checkpoint.pt",
+      "expected": "e0ba6967394b2488ea798ef7a7f6746ae9138b31cd96ddf803bb753b924fa9d0",
+      "sha256": "e0ba6967394b2488ea798ef7a7f6746ae9138b31cd96ddf803bb753b924fa9d0",
+      "ok": true
+    },
+    {
+      "kind": "checkpoint",
+      "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f100_s21/best_checkpoint.pt",
+      "expected": "bfa32901701db4d446f19774de304161a8a2de414b466e5283aea7043ab52c1f",
+      "sha256": "bfa32901701db4d446f19774de304161a8a2de414b466e5283aea7043ab52c1f",
+      "ok": true
+    }
+  ],
+  "chunks": {
+    "test_dir": "results/publication_phase1_fixedval/prepared_embeddings/trials/test_4030cc85ff1b4ef3_sentence-transformers_all-mpnet-base-v2",
+    "n_chunks": 36,
+    "expected_n_chunks": 36,
+    "manifest_digest": "3d015e60c7d8484a12289299023fa8101a6d12c594af4812995e15e411c03f11",
+    "expected_manifest_digest": "3d015e60c7d8484a12289299023fa8101a6d12c594af4812995e15e411c03f11",
+    "validation_dir": "results/publication_phase1_fixedval/prepared_embeddings/trials/validation_5defb59b858bdeee_sentence-transformers_all-mpnet-base-v2",
+    "validation_dir_exists": true,
+    "validation_n_chunks": 0
+  },
+  "code": {
+    "manifest": "<internal-notes>/code_hashes_trials_fusion.mac.json",
+    "manifest_sha256": "57275b291f38b2b0b8ec136424d956046502f9faf14edca8de75418f87d84d1d",
+    "n_files": 56,
+    "mac_git_head": "<commit>",
+    "ok": true,
+    "differences": []
+  },
+  "mpnet": {
+    "expected": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+    "ok": false,
+    "error": "The cached snapshot for 'sentence-transformers/all-mpnet-base-v2' (revision 'main', commit e8c3b32edf5434bc2275fc9bab85f82640a19130) is incomplete: 24 file(s) are missing (.gitattributes, config.json, config_sentence_transformers.json, ... (21 more)). Outgoing traffic is disabled ('local_files_only=True'). Re-run the download with network access to complete the snapshot."
+  },
+  "failures": [
+    {
+      "kind": "input",
+      "path": "preprocess/trec_ct/qrels.jsonl",
+      "reason": "missing"
+    },
+    {
+      "kind": "input",
+      "path": "preprocess/trec_ct/topics.jsonl",
+      "reason": "missing"
+    },
+    {
+      "kind": "input",
+      "path": "preprocess/trec_ct/trials.jsonl",
+      "reason": "missing"
+    },
+    {
+      "kind": "mpnet_snapshot",
+      "expected": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+      "ok": false,
+      "error": "The cached snapshot for 'sentence-transformers/all-mpnet-base-v2' (revision 'main', commit e8c3b32edf5434bc2275fc9bab85f82640a19130) is incomplete: 24 file(s) are missing (.gitattributes, config.json, config_sentence_transformers.json, ... (21 more)). Outgoing traffic is disabled ('local_files_only=True'). Re-run the download with network access to complete the snapshot."
+    }
+  ],
+  "run_env": {
+    "PYTHONHASHSEED": "0",
+    "HF_HUB_OFFLINE": "1",
+    "CUDA_VISIBLE_DEVICES": ""
+  }
+}

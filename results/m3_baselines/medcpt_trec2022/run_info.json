@@ -1,0 +1,225 @@
+{
+  "post_hoc": true,
+  "label": "POST HOC: reviewer-requested baseline comparison, not preregistered; descriptive, uncorrected",
+  "baseline": "medcpt",
+  "description": "MedCPT query/article encoders, zero-shot",
+  "score_function": "dot product of [CLS] vectors",
+  "models": {
+    "medcpt_query": {
+      "repo": "ncbi/MedCPT-Query-Encoder",
+      "revision": "d83a36cc6b8e3a5c5e9d9d6ba156808c1643dcbc"
+    },
+    "medcpt_article": {
+      "repo": "ncbi/MedCPT-Article-Encoder",
+      "revision": "d05a736da4bb84ee4057b7f7999485be6ed85465"
+    }
+  },
+  "command": "PYTHONHASHSEED=0 TOKENIZERS_PARALLELISM=false HF_HUB_OFFLINE=1 .venv/bin/python scripts/m3_baselines/trials_run.py --baseline medcpt",
+  "seeds": {
+    "bootstrap_rng": {
+      "2022": [
+        31415,
+        2022
+      ],
+      "2021": [
+        31415,
+        2021
+      ]
+    },
+    "B": 2000,
+    "draws": "fc.draw_indices(default_rng(seed), n_trained, n_patients, B); zero-shot reuses P with C = 0 (n_trained 19 for 2022, 3 for 2021)"
+  },
+  "libs": {
+    "python": "3.13.5",
+    "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+    "numpy": "2.3.2",
+    "torch": "2.8.0",
+    "transformers": "4.55.4",
+    "sentence_transformers": "5.1.0",
+    "scipy": "1.16.1",
+    "nltk": "3.9.1"
+  },
+  "started_utc": "2026-10-29T05:20:03Z",
+  "reruns": [],
+  "inputs": {
+    "pins_r2_sha256": "b66823783d3967ddf23451c9de673db44d24e3f8618ddea661aad9a8acb8f335",
+    "stored_zeroshot_npz_sha256": {
+      "2022/all": "48f6536a3ded52865466a0d3c219e4d9485e12366f7db24e0beae4068dc472cb",
+      "2021/fold_0": "57d2fe64f242c7ac5a7fb5704e5e5ee4033e7577b057f3cc36e3115dc12cabf0",
+      "2021/fold_1": "347062d2bda12a237a19113acb98307ede8214866ee56b38b67178f7f6d7f34f",
+      "2021/fold_2": "c8eafa83f1a611d2e7d1d4da2abb608b92b4f8a8cca1ca6534bc2e7680132334",
+      "2021/fold_3": "e85b5040d85a7ea3ff58818689971cd8531b7c13932b006e1d73b00292e41e0c",
+      "2021/fold_4": "004f1fb933d55294641128a6b7aafa3fe0fa22ede5db161da50d578bd6496bdb"
+    },
+    "trials_jsonl_sha256": "c393a4608cc65c756475d3b856d7fbdb249d04abefb4c327bfaac23fd4ebde72",
+    "topics_jsonl_sha256": "ab79d0ef3767fb7a1639a431ba90fa5dd2a04a02c918e5f7b42881f0adf70588"
+  },
+  "alignment": {
+    "2022/all/validation": {
+      "n": 3108,
+      "pairs_equal_stored": true,
+      "views_equal_corpus": true
+    },
+    "2022/all/test": {
+      "n": 35394,
+      "pairs_equal_stored": true,
+      "views_equal_corpus": true
+    },
+    "2021/fold_0/validation": {
+      "n": 3575,
+      "pairs_equal_stored": true,
+      "views_equal_corpus": true
+    },
+    "2021/fold_0/test": {
+      "n": 7806,
+      "pairs_equal_stored": true,
+      "views_equal_corpus": true
+    },
+    "2021/fold_1/validation": {
+      "n": 3130,
+      "pairs_equal_stored": true,
+      "views_equal_corpus": true
+    },
+    "2021/fold_1/test": {
+      "n": 6920,
+      "pairs_equal_stored": true,
+      "views_equal_corpus": true
+    },
+    "2021/fold_2/validation": {
+      "n": 3633,
+      "pairs_equal_stored": true,
+      "views_equal_corpus": true
+    },
+    "2021/fold_2/test": {
+      "n": 6936,
+      "pairs_equal_stored": true,
+      "views_equal_corpus": true
+    },
+    "2021/fold_3/validation": {
+      "n": 2633,
+      "pairs_equal_stored": true,
+      "views_equal_corpus": true
+    },
+    "2021/fold_3/test": {
+      "n": 7646,
+      "pairs_equal_stored": true,
+      "views_equal_corpus": true
+    },
+    "2021/fold_4/validation": {
+      "n": 3118,
+      "pairs_equal_stored": true,
+      "views_equal_corpus": true
+    },
+    "2021/fold_4/test": {
+      "n": 6524,
+      "pairs_equal_stored": true,
+      "views_equal_corpus": true
+    }
+  },
+  "embeddings": {
+    "topics": {
+      "created_utc": "2026-10-29T03:53:58Z",
+      "model": "ncbi/MedCPT-Query-Encoder",
+      "revision": "d83a36cc6b8e3a5c5e9d9d6ba156808c1643dcbc",
+      "side": "query",
+      "n": 125,
+      "dim": 768,
+      "device_check": {
+        "device": "mps",
+        "n": 64,
+        "min_cosine": 0.9999998211860657,
+        "pass": true
+      },
+      "encoder": {
+        "max_length": 512,
+        "pooling": "[CLS] of last hidden state",
+        "input": "text"
+      },
+      "seconds": 2.7,
+      "libs": {
+        "python": "3.13.5",
+        "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+        "numpy": "2.3.2",
+        "torch": "2.8.0",
+        "transformers": "4.55.4",
+        "sentence_transformers": "5.1.0",
+        "scipy": "1.16.1",
+        "nltk": "3.9.1"
+      },
+      "embeddings_sha256": "ddc1d3a8b18a7eaaa2e2c75f93135f0ecbc3814b8d3ac214381792072e18d221"
+    },
+    "trials": {
+      "created_utc": "2026-10-29T05:18:20Z",
+      "model": "ncbi/MedCPT-Article-Encoder",
+      "revision": "d05a736da4bb84ee4057b7f7999485be6ed85465",
+      "side": "article",
+      "n": 48714,
+      "dim": 768,
+      "device_check": {
+        "device": "mps",
+        "n": 64,
+        "min_cosine": 0.9999998807907104,
+        "pass": true
+      },
+      "encoder": {
+        "max_length": 512,
+        "pooling": "[CLS] of last hidden state",
+        "input": "[title, rest] pair"
+      },
+      "seconds": 32.6,
+      "libs": {
+        "python": "3.13.5",
+        "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+        "numpy": "2.3.2",
+        "torch": "2.8.0",
+        "transformers": "4.55.4",
+        "sentence_transformers": "5.1.0",
+        "scipy": "1.16.1",
+        "nltk": "3.9.1"
+      },
+      "embeddings_sha256": "0239813aa00f3e384bb2c5fe58803e2dff5b6e8c6a2e53da938a60c77ac4e901"
+    }
+  },
+  "smoke": {
+    "finite": true,
+    "length_equals_stored": true,
+    "not_constant_within_query": true,
+    "selected_w_in_grid": true,
+    "pass": true
+  },
+  "tree": {
+    "2022/all": {
+      "selected_w": {
+        "hierarchy": {
+          "global_z": 0.4,
+          "within_patient_z": 0.3
+        },
+        "exact": {
+          "global_z": 0.4,
+          "within_patient_z": 0.5
+        },
+        "shuffled": {
+          "global_z": 0.4,
+          "within_patient_z": 0.2
+        }
+      },
+      "text_sha256": {
+        "validation": "964be3723153420a15657b322c255b85a77cd6b78176d254b31d1b54ad7b609c",
+        "test": "ca0219fc0c67ba416e4c3461f8d6f3010d4a977cede55d2fac75e5a1230283db"
+      },
+      "ties": {
+        "validation": 0,
+        "test": 12
+      }
+    }
+  },
+  "scoring_done_utc": "2026-10-29T05:20:10Z",
+  "fused_ties_primary": {
+    "2022/all": {
+      "validation": 0,
+      "test": 12
+    }
+  },
+  "finished_utc": "2026-10-29T05:20:12Z",
+  "seconds": 16.7
+}

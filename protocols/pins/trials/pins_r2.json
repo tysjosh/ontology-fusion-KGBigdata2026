@@ -1,0 +1,1352 @@
+{
+  "schema": "trials_fusion_confirm/pins/v7",
+  "revision": 2,
+  "supersedes": {
+    "path": "results/trials_fusion_confirm/pins.json",
+    "sha256": "04bcf1a5d57c3ec1777eb76b9438732c78d52a5ee8fb7c9a5d705cae64fe0fa2"
+  },
+  "amendment": {
+    "id": "A2",
+    "date": "2026-10-11",
+    "reason": "gate-2 tolerance: float32 tier medians and per-patient AP (protocol \u00a79 A2)",
+    "confirmatory_output_seen": false,
+    "changed_fields": [
+      "analysis.gate2_leaf_classes",
+      "analysis.gate2_tolerance_abs"
+    ],
+    "previous": {
+      "git": {
+        "head": "<commit>",
+        "branch": "<branch>",
+        "dirty_paths": []
+      },
+      "environment": {
+        "host": "a100",
+        "hostname": "remote-gpu-host",
+        "platform": "Linux-6.8.0-134-generic-x86_64-with-glibc2.39",
+        "machine": "x86_64",
+        "gpu_name": "NVIDIA L40S",
+        "gpu_count": 1,
+        "nvidia_driver": "580.159.03",
+        "cuda_runtime": "13.0",
+        "torch": "2.14.1+cu130",
+        "torch_cuda_build": "13.0",
+        "cudnn": 92400,
+        "python": "3.12.3",
+        "sentence_transformers": "5.1.0",
+        "numpy": "2.3.2",
+        "scipy": "1.16.1",
+        "blas": "blas:scipy-openblas 0.3.30; lapack:scipy-openblas 0.3.30",
+        "torch_blas": "- LAPACK is enabled (usually provided by MKL); - Build settings: BLAS_INFO=mkl, BUILD_TYPE=Release, COMMIT_SHA=5c4886908584029761b579af026dcfb627c84070, CUDA_FLAGS= -DLIBCUDACXX_ENABLE_SIMPLIFIED_COMPLEX_OPERATIONS -Xfatbin -compress-all -DONNX_NAMESPACE=onnx_torch -gencode arch=compute_75,code=sm_75 -gencode arch=compute_80,code=sm_80 -gencode arch=compute_86,code=sm_86 -gencode arch=compute_90,code=sm_90 -gencode arch=compute_100,code=sm_100 -gencode arch=compute_120,code=sm_120 -Xcudafe --dia",
+        "torch_mkl": true,
+        "mpnet_snapshot": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+        "device_policy": {
+          "training": "cuda",
+          "scoring": "cpu",
+          "fresh_encode": "cpu",
+          "analysis": "cpu"
+        },
+        "PYTHONHASHSEED": "0",
+        "HF_HUB_OFFLINE": "1"
+      }
+    }
+  },
+  "confirmatory": true,
+  "created_utc": "2026-10-11T13:20:24Z",
+  "protocol": {
+    "path": "protocols/protocol_trials_fusion.md",
+    "sha256": "c6b4ca60c72d5245edc328655e2b08e2ae812b28cce0de81bc7a264bcc9021f2"
+  },
+  "git": {
+    "head": "<commit>",
+    "branch": "<branch>",
+    "dirty_paths": []
+  },
+  "environment": {
+    "host": "remote-gpu-host",
+    "hostname": "remote-gpu-host",
+    "platform": "Linux-6.8.0-134-generic-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "gpu_name": "NVIDIA L40S",
+    "gpu_count": 1,
+    "nvidia_driver": "580.159.03",
+    "cuda_runtime": "13.0",
+    "torch": "2.14.1+cu130",
+    "torch_cuda_build": "13.0",
+    "cudnn": 92400,
+    "python": "3.12.3",
+    "sentence_transformers": "5.1.0",
+    "numpy": "2.3.2",
+    "scipy": "1.16.1",
+    "blas": "blas:scipy-openblas 0.3.30; lapack:scipy-openblas 0.3.30",
+    "torch_blas": "- LAPACK is enabled (usually provided by MKL); - Build settings: BLAS_INFO=mkl, BUILD_TYPE=Release, COMMIT_SHA=5c4886908584029761b579af026dcfb627c84070, CUDA_FLAGS= -DLIBCUDACXX_ENABLE_SIMPLIFIED_COMPLEX_OPERATIONS -Xfatbin -compress-all -DONNX_NAMESPACE=onnx_torch -gencode arch=compute_75,code=sm_75 -gencode arch=compute_80,code=sm_80 -gencode arch=compute_86,code=sm_86 -gencode arch=compute_90,code=sm_90 -gencode arch=compute_100,code=sm_100 -gencode arch=compute_120,code=sm_120 -Xcudafe --dia",
+    "torch_mkl": true,
+    "mpnet_snapshot": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+    "device_policy": {
+      "training": "cuda",
+      "scoring": "cpu",
+      "fresh_encode": "cpu",
+      "analysis": "cpu"
+    },
+    "PYTHONHASHSEED": "0",
+    "HF_HUB_OFFLINE": "1"
+  },
+  "transfer_check": {
+    "path": "results/trials_fusion_confirm/transfer_check.json",
+    "sha256": "d2d2e153f46200c0227af8356cd4b4aeb8df6603a89576098c5ed9f1729d77d0",
+    "passed": true,
+    "parsed_protocol_sha256": "9782029243e1f0dfa7221df2d01bb69196821e882d7872bd154be7b26c862a74"
+  },
+  "results_dir": "results/trials_fusion_confirm",
+  "inputs": {
+    "config/lc_trials_baseline.json": "708aa7da9669166008f716089373a6af264aaa801aa18cd19869ce954894f333",
+    "embedding_cache/mesh2021_index.pkl": "780cfce2b1d0ed97bd3086b0aa96b5cf9e0a4d16d6c54a66df3543faa4467610",
+    "embedding_cache/trials_text_embeddings.pt": "fa83e10a95a37a378c3d54e110678a64f702a850aef2442b06148d2589e31d4e",
+    "preprocess/trec_ct/qrels.jsonl": "ae4631741963c5fd14c6d62a86ee1c0aaa15bb61771fc2e16f6c2534501ac18a",
+    "preprocess/trec_ct/topics.jsonl": "ab79d0ef3767fb7a1639a431ba90fa5dd2a04a02c918e5f7b42881f0adf70588",
+    "preprocess/trec_ct/trials.jsonl": "c393a4608cc65c756475d3b856d7fbdb249d04abefb4c327bfaac23fd4ebde72",
+    "preprocess/trec_ct_lc/frac_10/train.jsonl": "e62cdc23f24d33ea4bcc1f0ae47d7c4fbcddcdb558b39fb54162ee971b956b9b",
+    "preprocess/trec_ct_lc/frac_100/train.jsonl": "e4620c65c0a2ac8229ae35dd47440accfd7442e25a5d931182012cc519a7bfa8",
+    "preprocess/trec_ct_lc/frac_25/train.jsonl": "9fb56dbec881a09c17d714cfd1e03714a7384f40ede9aa41f17f26cdb28a893c",
+    "preprocess/trec_ct_lc/frac_50/train.jsonl": "85be44a38742ad4bce65225c759a44673b043acda3877f5b401674de7891f685",
+    "preprocess/trec_ct_lc/frac_75/train.jsonl": "6361db769b4d01c6df6a9d79ed7aa8806ab5a0486303b17962d4e4e21aced115",
+    "preprocess/trec_ct_lc/validation_positive.jsonl": "197b9c910dc1b443dd9114740b6ff1ddbc53c82e83f26ad4568aeb1ad80960e7",
+    "preprocess/trec_ct_splits/negative_pools.jsonl": "f190ab7ca6a0c154c2381d44dfeb25c884565aa0957252c16eda2c39269c6af3",
+    "preprocess/trec_ct_splits/split_manifest.json": "32160deaa0f149f902e4379644adb93028ace195c0f1f171a9e367460e9d2d66",
+    "preprocess/trec_ct_splits/test.jsonl": "4030cc85ff1b4ef389896fa2ce7f3bed827b9640028446dfa96548f00ae24348",
+    "preprocess/trec_ct_splits/train.jsonl": "e4620c65c0a2ac8229ae35dd47440accfd7442e25a5d931182012cc519a7bfa8",
+    "preprocess/trec_ct_splits/validation.jsonl": "5defb59b858bdeeed2c04ad737e20def86bc53196dd27ac3828a41d4375cdfe1",
+    "results/publication_phase1_fixedval/trials_fusion_learning_curve_ndcg_selected.json": "da95c726f7c097577907d08b0cbf7418349014654b0b7ac9c48121b63ec49f86",
+    "scripts/evaluate_publication_fusion.py": "606793ef413229dc9fcec9e6facb0f89b363476e402c98b8719b1bd760616947",
+    "scripts/run_learning_curve_point.py": "67f1d4887e04b6c478ddcaf9cf81667493b7a341e45ebeaed5dd0da932e22121",
+    "trec-clinical-trials/raw/ontology/desc2021.gz": "97de49d3263b5c9a03ab0f08ee4c2440603263d90d0b43b9fc7f92bfde565212",
+    "preprocess/trials_fusion_confirm/cv2021/fold_0/fold_manifest.json": "c760234e699eb7ff02500d0c424c2a8e7b646b8df2edef0eba32dba431680b06",
+    "preprocess/trials_fusion_confirm/cv2021/fold_0/negative_pools.jsonl": "8a35b796e20070f94576a75169e68731569ab7b5530e4e6d6b92c7635c465dd5",
+    "preprocess/trials_fusion_confirm/cv2021/fold_0/test.jsonl": "b2ce3f6f8f3e2099fa18dcb965150739a1f4e92a3198f368ec601a73e2758f03",
+    "preprocess/trials_fusion_confirm/cv2021/fold_0/train.jsonl": "34092b918be333bb930d21ddb82f7fbd9e2dab715cd25e6ebcf0f7babbdaf29c",
+    "preprocess/trials_fusion_confirm/cv2021/fold_0/validation.jsonl": "cdabc732bf8931b4a99d356041fc269cb60e10362d28df0536d658d439684018",
+    "preprocess/trials_fusion_confirm/cv2021/fold_0/validation_positive.jsonl": "092880a65bd90dc1834a9a5452de7439e02da459f77e911134db6aece66f82c5",
+    "preprocess/trials_fusion_confirm/cv2021/fold_1/fold_manifest.json": "c9baf03f0bd8c5d12c10681971180dcdf9b1cf2c18bd3fca782cd058dd44647c",
+    "preprocess/trials_fusion_confirm/cv2021/fold_1/negative_pools.jsonl": "bbaf30e960158a915319a89cfb8b32b1daa470987f3d078ba6f93c47a0e6b13f",
+    "preprocess/trials_fusion_confirm/cv2021/fold_1/test.jsonl": "17948e520291d03be7741c8edbc84d13fb2d9b207370f0c0395064e500eecad8",
+    "preprocess/trials_fusion_confirm/cv2021/fold_1/train.jsonl": "6962e537eedeecb6ba18f32dad9eaf92ea69155a62e8c2e1e9c28fbcc2c00bd5",
+    "preprocess/trials_fusion_confirm/cv2021/fold_1/validation.jsonl": "6c13213bc08c2d1396a00138d27b1a896a9e5fd285f1357762d0264f8ee9b583",
+    "preprocess/trials_fusion_confirm/cv2021/fold_1/validation_positive.jsonl": "bd7de677a1467922e51a94347acd4a0d3ae52749160839b872e5a93787c31eda",
+    "preprocess/trials_fusion_confirm/cv2021/fold_2/fold_manifest.json": "8312d59931cb720e96568db5f83a10cbedb52b39efe5b5fd1698b275a86aab51",
+    "preprocess/trials_fusion_confirm/cv2021/fold_2/negative_pools.jsonl": "6ab7c197738d580336f1bbb20f0c07b2d742920d904f22099d0b5992cab5d411",
+    "preprocess/trials_fusion_confirm/cv2021/fold_2/test.jsonl": "d0f391945721e4aa9e19b56344b4b2a1328745c037dba89a7b2cbeb086ec3da2",
+    "preprocess/trials_fusion_confirm/cv2021/fold_2/train.jsonl": "e52301bc11b2d3af6b9f363243ccf7753bae46978b9b8f1e5c55c28a9838941a",
+    "preprocess/trials_fusion_confirm/cv2021/fold_2/validation.jsonl": "8fc4e20ae886261710a24431ac3076ecb7fcc66ea4818bff4a0207afc23b6ec9",
+    "preprocess/trials_fusion_confirm/cv2021/fold_2/validation_positive.jsonl": "2894465eed4d524615f2d99e3fc1c0c8b72e70d01ad86dffc7a0aefdd0471d5a",
+    "preprocess/trials_fusion_confirm/cv2021/fold_3/fold_manifest.json": "a0aac33875f679818c402d7300b8c4cee7e58f2abb03419a0a018db3ff81ca89",
+    "preprocess/trials_fusion_confirm/cv2021/fold_3/negative_pools.jsonl": "19a58a65d815fe846f5b8ddeca6eb509f8c9023c4346a35a44c022717f642509",
+    "preprocess/trials_fusion_confirm/cv2021/fold_3/test.jsonl": "11b0dad2696036e146e6c2c3bc0a482b0f3c73171372349e6b0e0156a13960f6",
+    "preprocess/trials_fusion_confirm/cv2021/fold_3/train.jsonl": "bb557d5a3379f9e46f0144bb881d824960304c5ab53e53426a71c705ff2f24ac",
+    "preprocess/trials_fusion_confirm/cv2021/fold_3/validation.jsonl": "bb1f22be3c28ee3febeb5d6f5a0fea6f476b4f71d386bd5d7b9fb1c754241c61",
+    "preprocess/trials_fusion_confirm/cv2021/fold_3/validation_positive.jsonl": "20035a8629a2f0449e3b9f77a08d09c366ee504f9e31bc703b5f29d3fc760de9",
+    "preprocess/trials_fusion_confirm/cv2021/fold_4/fold_manifest.json": "5712c2a134e50cbbc800dfb745433088157cf7258d81fe876e46204214aaefa3",
+    "preprocess/trials_fusion_confirm/cv2021/fold_4/negative_pools.jsonl": "ebd2d876cb991acd94f4ea723e3d52d4a7291ddb7bcec07f69124167fcb0aab3",
+    "preprocess/trials_fusion_confirm/cv2021/fold_4/test.jsonl": "4c896462c2a1adfa5fb19d98f7ab929f08fef5132212ee2cc3b0dfd56162a948",
+    "preprocess/trials_fusion_confirm/cv2021/fold_4/train.jsonl": "16a8ec96b7c1a312f6ceb85c22c07d54047f9eaa357b5acddfe4bd6c70726ffd",
+    "preprocess/trials_fusion_confirm/cv2021/fold_4/validation.jsonl": "d7567e55b8afbf9fbc99520df810f0af6ddf987dfd6f3bba3758ba67720069b0",
+    "preprocess/trials_fusion_confirm/cv2021/fold_4/validation_positive.jsonl": "14efaecd43a5314a15ff957dc65f02f4cdb078971ad0c709ce4b07e7c912d0af",
+    "preprocess/trials_fusion_confirm/cv2021/cv2021_manifest.json": "277f74579186f7a9c8eaae25f98653c21cc0f8e59f95168740c7948e5be015c3",
+    "results/trials_fusion_confirm/cache/trials_text_embeddings.pt@pin_time": "fa83e10a95a37a378c3d54e110678a64f702a850aef2442b06148d2589e31d4e"
+  },
+  "published_prepared_cache": {
+    "test_dir": "results/publication_phase1_fixedval/prepared_embeddings/trials/test_4030cc85ff1b4ef3_sentence-transformers_all-mpnet-base-v2",
+    "validation_dir": "results/publication_phase1_fixedval/prepared_embeddings/trials/validation_5defb59b858bdeee_sentence-transformers_all-mpnet-base-v2",
+    "chunks": {
+      "chunk_0f805e74b633a438.npz": "4a526d380b706ff68d30819a4ae6db5b9ee40815e32de12192508d9ae0f30cb8",
+      "chunk_10297f53ee599eeb.npz": "3381ae2f357eb472f4fc3b1fc6db75184c36b1343cf45370215d83343a2c73cc",
+      "chunk_1937a362df700676.npz": "ae47fcde39869f323024abc9de2f82367ff80286651d3eccae2db161469306b7",
+      "chunk_1dee6eee46300ad1.npz": "f8009fb74e6a1706f399353b90282bf72f3504ea512b7e571c7b727b5275f54b",
+      "chunk_245ecb6b15384f0e.npz": "bad58bed72cbf1502b9991e09b9f8981b8ddfdf4b9c81969ee3507c6a2112b05",
+      "chunk_26b6f39941c0a6fb.npz": "a83c3439c492a6073ccddc38d91279ea541a95e8775418bfd7d85074ddcc6831",
+      "chunk_298fe41387d78b49.npz": "72c38d7d72f84dce227dca500f10128a61d859cd5fb6bd225d0422d1d5a13f24",
+      "chunk_29f3195edab66dcf.npz": "6e70fd0b0497f1e0eaf14f1f44255bfd609eed19e2e5947a966279363cee9f31",
+      "chunk_2cbb305059114bf7.npz": "872412dbd88a574e79d1b7ea9237f505041c7cbaddf872a91c8fd176095eb968",
+      "chunk_355eb986bb96e639.npz": "2452202df66845e3e03a6f85ca204fbcea3d0244c7da4a8162754179bf80bc66",
+      "chunk_3c05bd404f9833c4.npz": "83a164bdd1716a5e81a88b26c702aa4f814a04aa81daaf29b0958a0377bd7074",
+      "chunk_40a696d4d6f3024d.npz": "3a6c435a65cb797bfb5dade1b406dbe77c43282bad2769e9428470704aa1a654",
+      "chunk_50989c9611f3860e.npz": "ed8e80f5129856051612f0ad8c92c12dad6656647bde1349fc8decd02811af37",
+      "chunk_51b00e9744510345.npz": "9c9368b6b5155495f35252ae767557a9e2c95576db03602bfe45baacf4199ee7",
+      "chunk_5da91bb4a27f7d95.npz": "d1bc6c51f42e490ced8d41e103379579838b60c8cfeb41f8c801049de72a4431",
+      "chunk_6190a1573d165292.npz": "02cbf1cb2b7ddecaddb96045ec7ffc2a7979368901a7ddadc9627f0f2322aa90",
+      "chunk_73209cf543f6cd3b.npz": "cea577669e6d58790122986ec65d30d13c18ff841912c1cb7bebcb9a9fd0edc0",
+      "chunk_7408fdf619823ee1.npz": "1b1eb0523777e20d1e6b49cf33354e5c9480a22f78c7729d6d59cfc5547dfd6f",
+      "chunk_7e130718b2ff990c.npz": "9645cc970d6d793f99868759c38fa85db4dfe668706a50f45997c9bff2fc6da6",
+      "chunk_8733711f6da957ca.npz": "5f7b38b3eeff88b7c3a85888764c595528321347cc29c9fa095c329644721ff1",
+      "chunk_8aad957fb00b9a08.npz": "15cf6b3d0e0af52b57b8074094818ae0a3790f8b5cb6aeee371d40ba10b128cc",
+      "chunk_94cc2d00554fc460.npz": "deff0b3e5338099bc99b101b01d4d0bcff8c2a1842d88c85477c7666a4600a2d",
+      "chunk_9b589ab975f36b9b.npz": "6a40ed7706d9b726eed59b9bb47e8b6ca4fb6e40396ed29c1978a2866dc88dd0",
+      "chunk_9bb9ff55e5012a43.npz": "045faf94ca1ab0c0c46e8c20dd46232888f86625650d30d5d718418732ade32a",
+      "chunk_a98cb52fb4d12881.npz": "502c8fa36cde4656d31ec81cba46c9bd3da1421f9ede7dd1bfaa81bc82cbe19f",
+      "chunk_aa811fc5d0c26b30.npz": "d87a37e31a8aea5c4a148ea0e7819790269bc5ef60856e197f691a146d3445f3",
+      "chunk_c4a4260caccce0a2.npz": "906f46d5b5b9a492b8cc9a37191fc56c63db145ea0927432387c77e2910f6247",
+      "chunk_cc7154f0484b937f.npz": "2b4ac8a9d9d29500ba11fbe324cf53fe91f3245faeac2c18a0f09b52fc7904f7",
+      "chunk_d235d64aab164c2a.npz": "780b5ca72aa218385b68a17f703fdda872fb31c3381782cb1e9afb2dc57f4ab4",
+      "chunk_d376dc42b99fc1dc.npz": "a15c54d748c180f3b582eaa1f1440e31e91c798a5f109db3371fde7dc9392e17",
+      "chunk_d5a861aecc71bcfe.npz": "686a549587ebdbdff74dea293d3da2ab8654d68dcfb1a5dfff1551d3bb6433d1",
+      "chunk_d78ea99443b8d3f7.npz": "eab11193824b32d5500629332af428226872b816dd420c6d64640e3004d6d249",
+      "chunk_dc7f477b169b3de2.npz": "dd5a4f4a89707c54582a88864712fc0b47541d1250d4c10b67e9d3f18a861773",
+      "chunk_e61a6ebb1300b875.npz": "e478494fd2426cabceb3b45ac2410caae83ccb35016891dd14838a33daba7036",
+      "chunk_f198950a57d005b7.npz": "842aae457e442e9c55b36aa5c26be477bbf1f434f37c819f8c8888657ba6cc27",
+      "chunk_fa1058ec972e76c4.npz": "48a6cf38a132151c88f1c41897bd6d78d81ea2a586de5b09d33178d60c002044"
+    },
+    "n_chunks": {
+      "test": 36,
+      "validation": 0
+    },
+    "manifest_digest": "3d015e60c7d8484a12289299023fa8101a6d12c594af4812995e15e411c03f11"
+  },
+  "code": {
+    "contrastive_learning/__init__.py": "44fc16bcd0fa390787cef40b634f7e16f56f0ec50ee392090a06f67215ba5364",
+    "contrastive_learning/__main__.py": "5df471609d5a12dd65ac61d9993d315297a4bd3510b9cb0cafde54744c7ab447",
+    "contrastive_learning/batch_processor.py": "c4b83347d77f2835b69d62bcb6ab478419edaf2230a514f49e6f684165cad884",
+    "contrastive_learning/career_graph.py": "60c4d8130a788a1406afec144ddd8c257779f5f7fa6bd26de578b3b254067621",
+    "contrastive_learning/career_graph_builder.py": "7545dedfff66aa1aefb14f51c2bd49fded5f471d7db14f84c0c44b62fcc092ef",
+    "contrastive_learning/cli.py": "5c9343cc6206aeb5562c6d2be7b4e9d1d18c6183ea06e1495b707800432c21c2",
+    "contrastive_learning/contrastive_classification_model.py": "f4d6e7f1e42eea1ceccf20da9348b6ec44382206c79aecdf6b9416f1742bfab9",
+    "contrastive_learning/data_adapter.py": "597907b4d8930d354df0eab9cbc90ebdcfbb9d9e81763a135863acd85047ff35",
+    "contrastive_learning/data_loader.py": "d90bc72b14d6e3dc3b6df5be6959929ec78dacea27a326f28747ec07bec60199",
+    "contrastive_learning/data_splitter.py": "44117fa065d08b2e5aeeeba0e119928ca10baa83903295fd7c50b2e98e02edcd",
+    "contrastive_learning/data_structures.py": "7f0c4f32670e305b8385fdf69572e2e2240c80c49dbd10f072ce30708e2f7543",
+    "contrastive_learning/domain_adapters.py": "8543abd99a0a971e681e8cce633e1087d37dc91e1abe633840b31cde1a11277d",
+    "contrastive_learning/embedding_cache.py": "cc7743295184e0be8a61fc11f30d121a216b9441ddfbbe4b93e5f8e550740931",
+    "contrastive_learning/evaluator.py": "f5713cac018db1ec4e74d8c550916bcc9be5545c1a32926d02b5cfc5131c7c51",
+    "contrastive_learning/fine_tuning_trainer.py": "d597a5d0210a4fc51d9687b88e22534433f8fcb5e5c774313b341955d75ff640",
+    "contrastive_learning/logging_utils.py": "ca9b383049ab5a91135e88e14148247f67b1657b979202758c8fe4fed9d10490",
+    "contrastive_learning/loss_engine.py": "db0c484f3c320cd47cc78f34421bd841c39a90cd435676c3cb61e182a745afd1",
+    "contrastive_learning/monitoring_integration.py": "6f22c8003c0a3da6fa7567aff8261c053714fa928c6fbc6a9edafde5852e04c6",
+    "contrastive_learning/ontology_skill_matcher.py": "493d91f6a5ad9bc9e500ce55b7b3d99fec16d4a5f7114e8783d67a8b3010f32c",
+    "contrastive_learning/pipeline.py": "142170ee509c2f360ebf36730f77640dedd3bc8fd7ec22379d59f5010e62ab66",
+    "contrastive_learning/pipeline_config.py": "5ee53be8f7158f5281c0eda0bb811b00d994d0ac0eccfaccbc921a278e1e232a",
+    "contrastive_learning/structured_features.py": "ae1adebd0f0211a7532e49ab64beb8d2ff218e165d6869e8c3a37e440aee699d",
+    "contrastive_learning/trainer.py": "71480722d6b3e60d8b2e19529a9cff2eafe0ad5cfd96af8e168eccd283c335a6",
+    "contrastive_learning/training_mode_detector.py": "ad4853ca762e6c3a45af8e855f36003ec5779bc02ed324170bd35a6d3e3ed797",
+    "contrastive_learning/training_strategy.py": "2216d610fce249527cc85b652f552660c84b5d79b7e749ca4a64db1a7ebcb547",
+    "contrastive_learning/two_phase_metrics.py": "b06e6ff0168d54b08b5633a58bce474c97e84c85e9ce857c7a3f823069b65789",
+    "contrastive_learning/two_phase_orchestrator.py": "6c9394a20f91b0506dbc8f8c1b06ed6bca7e17f19b8f9edacf4ebd92506d768d",
+    "contrastive_learning/two_phase_trainer.py": "9097a404bcfac8af28ec7ce5a89e5ea5c282363748b824508dc5a2f5f0c2cb76",
+    "contrastive_learning/view_generator.py": "9c274541ce6e9bb6b5fce3779aec8838e00f547c61d26cd893e1c2118e07be97",
+    "run_phase1_embedding_evaluation.py": "7755c78c16e39e6c8ed3bac6a8be5b72e95552ccef0c8decf866b39488555108",
+    "scripts/evaluate_publication_fusion.py": "606793ef413229dc9fcec9e6facb0f89b363476e402c98b8719b1bd760616947",
+    "scripts/run_learning_curve_point.py": "67f1d4887e04b6c478ddcaf9cf81667493b7a341e45ebeaed5dd0da932e22121",
+    "scripts/trials_fusion_confirm/analyze.py": "dac08614c06c8ffee66645e7553963add8333bded561712d9a212da322f9843e",
+    "scripts/trials_fusion_confirm/build_cv2021.py": "c54f885ca02b8001b32ba7dcee51ba36781cd970d4b4b7ad5ba03c7e548dc120",
+    "scripts/trials_fusion_confirm/dump_code_hashes.py": "8e627d248048e4237369b52d17ecd685dd67460b993ce8a66394d87ed6d81475",
+    "scripts/trials_fusion_confirm/make_pins.py": "3247d4b698ced97f089e0abe4d18e40cfe4447cfe483f33e27341192dfb3be6c",
+    "scripts/trials_fusion_confirm/requirements-remote.txt": "f3b89f200a22dd4f77c63e43b2a5b69ff0f32f702187dbd5029fb0f2a5c48229",
+    "scripts/trials_fusion_confirm/score.py": "c472eb4733170ec1b40acdd45304c326fbfc9c0e2716aa7f1943461e003167e5",
+    "scripts/trials_fusion_confirm/train.py": "da02b69003db5ec49075b065945af53c88120f2a1311887d4b66bc8372ac8aa8",
+    "scripts/trials_fusion_confirm/verify_transfer.py": "f5ea2ee43083a0ac2d1562b079686cc1e0e2b07634f8388b482f5b7a7ea533aa",
+    "trials_domain/__init__.py": "77f46aa8fabafeab6afad4155b596b63aae00bef08d6cd8f7eb902387fbe67ee",
+    "trials_domain/concept_extractor.py": "5df82bb25cbeec55162eb851bf780a67704316d553070ca05c09ff109fe2a597",
+    "trials_domain/corpus_negative_selector.py": "67b6d932ccc85a79058aefd813b64062f25c10c658e31ef2564f49d2c06b9629",
+    "trials_domain/criterion_pilot.py": "065ce744adb555a6b68414a0d9f4e05e63ee020ff0e3071e47180f81189f9530",
+    "trials_domain/data_converter.py": "1d780423604df985f4596015d6a9fad1f1f4439c8820408ef31bfc87f590db64",
+    "trials_domain/data_splitter.py": "6dfe4456fb02b08378ac489a25ca3de6564dcd6ae9587fa92a8f9f7d03c3c97d",
+    "trials_domain/fusion_confirm.py": "c8c7b71fe42a88a69d8d5b9a9bd72281d2bce69f82b0965fcb0623091be22dce",
+    "trials_domain/label_budget.py": "b09641c94a71174ccfe1e383860dd94910140ddf02e4935ffc6b01c222ff9f95",
+    "trials_domain/label_budget_runner.py": "63fe1013addb98fbfe72ed5937835a37c3a582435db4980e9a3eb101c7245664",
+    "trials_domain/mesh_ontology.py": "7e9ac0f36b7129492c9daabb4dbc487a13f35bcda954c78184a8b3b167aa1ca0",
+    "trials_domain/negative_selector.py": "38d5473af777c11d4109b9ff9b8d573edf3f89e0267e0fdc16c6a47468474bc0",
+    "trials_domain/patient_metrics.py": "6bd53b981c48333bc5c1fdb1b386cf46efe7fec0faa5be2a6df75ba946c807fc",
+    "trials_domain/record_adapter.py": "08ece2015d9ae2a72e4978a3062668a8a2ce118dbfb1040b31e43fbf4239c71a",
+    "trials_domain/run_config.py": "1c5b94d338337bddf9cf4102911aea665da37a1454df89ce8a72d427bff5bd25",
+    "trials_domain/soft_sampling.py": "1a2f01bcc96f71af32acf7f9927819f76bf25674eff605e4acba081ad43d3379",
+    "trials_domain/tests/test_fusion_confirm.py": "33442f590b69fc24196872cd9f56c192dbc6f671aa2b5d7bc2d6ea852b95d39a"
+  },
+  "configs": {
+    "base": {
+      "path": "config/lc_trials_baseline.json",
+      "sha256": "708aa7da9669166008f716089373a6af264aaa801aa18cd19869ce954894f333"
+    },
+    "derived": {
+      "results/trials_fusion_confirm/configs/lc_trials_baseline_cache.json": {
+        "sha256": "ab7f20e80917cc6507b0fe6b4ab80f1b2c22fcc6a7f7267949e7841c47924b40",
+        "diff_vs_base": {
+          "embedding_cache_path": [
+            "embedding_cache/trials_text_embeddings.pt",
+            "results/trials_fusion_confirm/cache/trials_text_embeddings.pt"
+          ]
+        },
+        "expected_unexpected_fields": [
+          "embedding_cache_path"
+        ]
+      },
+      "results/trials_fusion_confirm/configs/lc_trials_baseline_cv2021_fold0.json": {
+        "sha256": "15e6c0451e40653d3e4a10be493adb0eef870b8bf015e7c2af2ce90f84041c28",
+        "diff_vs_base": {
+          "embedding_cache_path": [
+            "embedding_cache/trials_text_embeddings.pt",
+            "results/trials_fusion_confirm/cache/trials_text_embeddings.pt"
+          ],
+          "trials_split_dir": [
+            "preprocess/trec_ct_splits",
+            "preprocess/trials_fusion_confirm/cv2021/fold_0"
+          ]
+        },
+        "expected_unexpected_fields": [
+          "embedding_cache_path",
+          "trials_split_dir"
+        ]
+      },
+      "results/trials_fusion_confirm/configs/lc_trials_baseline_cv2021_fold1.json": {
+        "sha256": "c541f830026c15c9462b35cc153ac09ba2e62d5fcf35226f41ff52a8a3f752dd",
+        "diff_vs_base": {
+          "embedding_cache_path": [
+            "embedding_cache/trials_text_embeddings.pt",
+            "results/trials_fusion_confirm/cache/trials_text_embeddings.pt"
+          ],
+          "trials_split_dir": [
+            "preprocess/trec_ct_splits",
+            "preprocess/trials_fusion_confirm/cv2021/fold_1"
+          ]
+        },
+        "expected_unexpected_fields": [
+          "embedding_cache_path",
+          "trials_split_dir"
+        ]
+      },
+      "results/trials_fusion_confirm/configs/lc_trials_baseline_cv2021_fold2.json": {
+        "sha256": "8fc4866dd39371963f9ed4667b4eb4795802f509648078477099f1a98ed32618",
+        "diff_vs_base": {
+          "embedding_cache_path": [
+            "embedding_cache/trials_text_embeddings.pt",
+            "results/trials_fusion_confirm/cache/trials_text_embeddings.pt"
+          ],
+          "trials_split_dir": [
+            "preprocess/trec_ct_splits",
+            "preprocess/trials_fusion_confirm/cv2021/fold_2"
+          ]
+        },
+        "expected_unexpected_fields": [
+          "embedding_cache_path",
+          "trials_split_dir"
+        ]
+      },
+      "results/trials_fusion_confirm/configs/lc_trials_baseline_cv2021_fold3.json": {
+        "sha256": "7eb1e80c567c823d5ea0adca633c57e9d969442af841cc0cf30e7171a470b04a",
+        "diff_vs_base": {
+          "embedding_cache_path": [
+            "embedding_cache/trials_text_embeddings.pt",
+            "results/trials_fusion_confirm/cache/trials_text_embeddings.pt"
+          ],
+          "trials_split_dir": [
+            "preprocess/trec_ct_splits",
+            "preprocess/trials_fusion_confirm/cv2021/fold_3"
+          ]
+        },
+        "expected_unexpected_fields": [
+          "embedding_cache_path",
+          "trials_split_dir"
+        ]
+      },
+      "results/trials_fusion_confirm/configs/lc_trials_baseline_cv2021_fold4.json": {
+        "sha256": "311d87c9e03e7b7e4e55a271249723440c5a1a247ff1660e65fde09eea20b601",
+        "diff_vs_base": {
+          "embedding_cache_path": [
+            "embedding_cache/trials_text_embeddings.pt",
+            "results/trials_fusion_confirm/cache/trials_text_embeddings.pt"
+          ],
+          "trials_split_dir": [
+            "preprocess/trec_ct_splits",
+            "preprocess/trials_fusion_confirm/cv2021/fold_4"
+          ]
+        },
+        "expected_unexpected_fields": [
+          "embedding_cache_path",
+          "trials_split_dir"
+        ]
+      }
+    }
+  },
+  "cohort2022": {
+    "existing_checkpoints": [
+      {
+        "fraction": 10,
+        "seed": 42,
+        "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f10_s42/best_checkpoint.pt",
+        "sha256": "1cc69264e0dc0452605287ac5a79181cf02ba1022b4a30c94b6068ad16f33195",
+        "training_device": null
+      },
+      {
+        "fraction": 10,
+        "seed": 13,
+        "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f10_s13/best_checkpoint.pt",
+        "sha256": "e8b6a30ecc8b9b5376b0f6c998cc3a8acb2d19e665e8572934f2d72d16a52d6b",
+        "training_device": null
+      },
+      {
+        "fraction": 10,
+        "seed": 21,
+        "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f10_s21/best_checkpoint.pt",
+        "sha256": "f35de3be330cfa677052f6a1fa6994224d30195ef3fa0e7321968d857c6bffe8",
+        "training_device": null
+      },
+      {
+        "fraction": 25,
+        "seed": 42,
+        "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f25_s42/best_checkpoint.pt",
+        "sha256": "7f0eb96f2a4ca97aaec09d6cb9018bfe34716325f95d9300f2e29c618f42c961",
+        "training_device": null
+      },
+      {
+        "fraction": 25,
+        "seed": 13,
+        "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f25_s13/best_checkpoint.pt",
+        "sha256": "8af9aaa0e293505b97773384d0ac626a73261fa4a52cf416ee25e049269a08f0",
+        "training_device": null
+      },
+      {
+        "fraction": 25,
+        "seed": 21,
+        "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f25_s21/best_checkpoint.pt",
+        "sha256": "c3286f97ae3346cb86ede69d92572e9fb8fa5a463f71718af04c92a06c8aa95d",
+        "training_device": null
+      },
+      {
+        "fraction": 50,
+        "seed": 42,
+        "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f50_s42/best_checkpoint.pt",
+        "sha256": "4223d683787abfb5660f29f4e1e1a45652860847a66134b30abd618412d1fbfd",
+        "training_device": null
+      },
+      {
+        "fraction": 50,
+        "seed": 13,
+        "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f50_s13/best_checkpoint.pt",
+        "sha256": "a0cd38bbc68965dd09e847b6dd0358e891d4ab9e0db4955047e50e8d04b2bddd",
+        "training_device": null
+      },
+      {
+        "fraction": 50,
+        "seed": 21,
+        "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f50_s21/best_checkpoint.pt",
+        "sha256": "f49070675ef8223cda797ba5dad6df7cca21f68c3a6c52af823047ab3876e8bc",
+        "training_device": null
+      },
+      {
+        "fraction": 75,
+        "seed": 42,
+        "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f75_s42/best_checkpoint.pt",
+        "sha256": "b68d0d694fc8b590cc9a06b7c0eed898e0bf514080272c6233cbdd55632ca9ca",
+        "training_device": null
+      },
+      {
+        "fraction": 75,
+        "seed": 13,
+        "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f75_s13/best_checkpoint.pt",
+        "sha256": "b83b7a51a70d10fc3378261de1cf9ce4032ad2664fad8226fa2a78730be866cd",
+        "training_device": null
+      },
+      {
+        "fraction": 75,
+        "seed": 21,
+        "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f75_s21/best_checkpoint.pt",
+        "sha256": "d180e2e1df1d7609e8841599a5705916be8e5de5eac7550ebbc5e9df590c5978",
+        "training_device": null
+      },
+      {
+        "fraction": 100,
+        "seed": 42,
+        "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f100_s42/best_checkpoint.pt",
+        "sha256": "ebc411127139613838180fc8dad6e81e9dfc1cd107d341a7cb0c02478f9081be",
+        "training_device": null
+      },
+      {
+        "fraction": 100,
+        "seed": 13,
+        "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f100_s13/best_checkpoint.pt",
+        "sha256": "e0ba6967394b2488ea798ef7a7f6746ae9138b31cd96ddf803bb753b924fa9d0",
+        "training_device": null
+      },
+      {
+        "fraction": 100,
+        "seed": 21,
+        "path": "results/publication_phase1_fixedval/checkpoints/trials_baseline_f100_s21/best_checkpoint.pt",
+        "sha256": "bfa32901701db4d446f19774de304161a8a2de414b466e5283aea7043ab52c1f",
+        "training_device": null
+      }
+    ],
+    "new_runs": [
+      {
+        "fraction": 10,
+        "seed": 42,
+        "device": "cuda",
+        "output_dir": "results/trials_fusion_confirm/cohort2022/checkpoints/trials_baseline_f10_s42"
+      },
+      {
+        "fraction": 10,
+        "seed": 13,
+        "device": "cuda",
+        "output_dir": "results/trials_fusion_confirm/cohort2022/checkpoints/trials_baseline_f10_s13"
+      },
+      {
+        "fraction": 10,
+        "seed": 21,
+        "device": "cuda",
+        "output_dir": "results/trials_fusion_confirm/cohort2022/checkpoints/trials_baseline_f10_s21"
+      },
+      {
+        "fraction": 25,
+        "seed": 42,
+        "device": "cuda",
+        "output_dir": "results/trials_fusion_confirm/cohort2022/checkpoints/trials_baseline_f25_s42"
+      },
+      {
+        "fraction": 25,
+        "seed": 13,
+        "device": "cuda",
+        "output_dir": "results/trials_fusion_confirm/cohort2022/checkpoints/trials_baseline_f25_s13"
+      },
+      {
+        "fraction": 25,
+        "seed": 21,
+        "device": "cuda",
+        "output_dir": "results/trials_fusion_confirm/cohort2022/checkpoints/trials_baseline_f25_s21"
+      },
+      {
+        "fraction": 25,
+        "seed": 87,
+        "device": "cuda",
+        "output_dir": "results/trials_fusion_confirm/cohort2022/checkpoints/trials_baseline_f25_s87"
+      },
+      {
+        "fraction": 25,
+        "seed": 123,
+        "device": "cuda",
+        "output_dir": "results/trials_fusion_confirm/cohort2022/checkpoints/trials_baseline_f25_s123"
+      },
+      {
+        "fraction": 50,
+        "seed": 42,
+        "device": "cuda",
+        "output_dir": "results/trials_fusion_confirm/cohort2022/checkpoints/trials_baseline_f50_s42"
+      },
+      {
+        "fraction": 50,
+        "seed": 13,
+        "device": "cuda",
+        "output_dir": "results/trials_fusion_confirm/cohort2022/checkpoints/trials_baseline_f50_s13"
+      },
+      {
+        "fraction": 50,
+        "seed": 21,
+        "device": "cuda",
+        "output_dir": "results/trials_fusion_confirm/cohort2022/checkpoints/trials_baseline_f50_s21"
+      },
+      {
+        "fraction": 75,
+        "seed": 42,
+        "device": "cuda",
+        "output_dir": "results/trials_fusion_confirm/cohort2022/checkpoints/trials_baseline_f75_s42"
+      },
+      {
+        "fraction": 75,
+        "seed": 13,
+        "device": "cuda",
+        "output_dir": "results/trials_fusion_confirm/cohort2022/checkpoints/trials_baseline_f75_s13"
+      },
+      {
+        "fraction": 75,
+        "seed": 21,
+        "device": "cuda",
+        "output_dir": "results/trials_fusion_confirm/cohort2022/checkpoints/trials_baseline_f75_s21"
+      },
+      {
+        "fraction": 100,
+        "seed": 42,
+        "device": "cuda",
+        "output_dir": "results/trials_fusion_confirm/cohort2022/checkpoints/trials_baseline_f100_s42"
+      },
+      {
+        "fraction": 100,
+        "seed": 13,
+        "device": "cuda",
+        "output_dir": "results/trials_fusion_confirm/cohort2022/checkpoints/trials_baseline_f100_s13"
+      },
+      {
+        "fraction": 100,
+        "seed": 21,
+        "device": "cuda",
+        "output_dir": "results/trials_fusion_confirm/cohort2022/checkpoints/trials_baseline_f100_s21"
+      },
+      {
+        "fraction": 100,
+        "seed": 87,
+        "device": "cuda",
+        "output_dir": "results/trials_fusion_confirm/cohort2022/checkpoints/trials_baseline_f100_s87"
+      },
+      {
+        "fraction": 100,
+        "seed": 123,
+        "device": "cuda",
+        "output_dir": "results/trials_fusion_confirm/cohort2022/checkpoints/trials_baseline_f100_s123"
+      }
+    ],
+    "validation": "preprocess/trec_ct_splits/validation.jsonl",
+    "test": "preprocess/trec_ct_splits/test.jsonl"
+  },
+  "cohort2021": {
+    "fold_seed": 2021,
+    "n_folds": 5,
+    "cosine_threshold": 0.8,
+    "max_component": 6,
+    "fold_dir": "preprocess/trials_fusion_confirm/cv2021",
+    "exposed_topics": [
+      "2021_6",
+      "2021_16",
+      "2021_17",
+      "2021_23",
+      "2021_26",
+      "2021_37",
+      "2021_42",
+      "2021_45",
+      "2021_49",
+      "2021_51",
+      "2021_61",
+      "2021_63",
+      "2021_64",
+      "2021_69",
+      "2021_74"
+    ],
+    "exposed_topics_source": "preprocess/trec_ct_splits/validation.jsonl (metadata.resume_id)",
+    "exposed_topics_closed": [
+      "2021_6",
+      "2021_15",
+      "2021_16",
+      "2021_17",
+      "2021_21",
+      "2021_23",
+      "2021_25",
+      "2021_26",
+      "2021_27",
+      "2021_33",
+      "2021_37",
+      "2021_40",
+      "2021_42",
+      "2021_45",
+      "2021_49",
+      "2021_51",
+      "2021_57",
+      "2021_59",
+      "2021_61",
+      "2021_63",
+      "2021_64",
+      "2021_69",
+      "2021_74"
+    ],
+    "exposed_topics_closed_rule": "union of paraphrase components containing an exposed_topics member",
+    "cosine_source": "frozen cache, _ontology_slot(topic,'topic_id',id), L2 float64",
+    "freshly_encoded_topics": [],
+    "paraphrase_edges_fixed": [
+      [
+        "2021_40",
+        "2021_74"
+      ],
+      [
+        "2021_27",
+        "2021_64"
+      ],
+      [
+        "2021_25",
+        "2021_61"
+      ],
+      [
+        "2021_33",
+        "2021_69"
+      ],
+      [
+        "2021_57",
+        "2021_63"
+      ],
+      [
+        "2021_23",
+        "2021_59"
+      ],
+      [
+        "2021_39",
+        "2021_73"
+      ],
+      [
+        "2021_41",
+        "2021_75"
+      ],
+      [
+        "2021_36",
+        "2021_71"
+      ],
+      [
+        "2021_34",
+        "2021_70"
+      ],
+      [
+        "2021_38",
+        "2021_72"
+      ],
+      [
+        "2021_21",
+        "2021_57"
+      ],
+      [
+        "2021_24",
+        "2021_60"
+      ],
+      [
+        "2021_30",
+        "2021_66"
+      ],
+      [
+        "2021_31",
+        "2021_67"
+      ],
+      [
+        "2021_22",
+        "2021_58"
+      ]
+    ],
+    "paraphrase_edges_cosine": [
+      [
+        "2021_15",
+        "2021_21",
+        0.81019
+      ],
+      [
+        "2021_21",
+        "2021_57",
+        0.90127
+      ],
+      [
+        "2021_23",
+        "2021_59",
+        0.850006
+      ],
+      [
+        "2021_24",
+        "2021_60",
+        0.892814
+      ],
+      [
+        "2021_25",
+        "2021_61",
+        0.849554
+      ],
+      [
+        "2021_26",
+        "2021_57",
+        0.826074
+      ],
+      [
+        "2021_26",
+        "2021_63",
+        0.895116
+      ],
+      [
+        "2021_27",
+        "2021_64",
+        0.945446
+      ],
+      [
+        "2021_31",
+        "2021_67",
+        0.828053
+      ],
+      [
+        "2021_33",
+        "2021_69",
+        0.937011
+      ],
+      [
+        "2021_36",
+        "2021_71",
+        0.901617
+      ],
+      [
+        "2021_38",
+        "2021_72",
+        0.923867
+      ],
+      [
+        "2021_39",
+        "2021_73",
+        0.946994
+      ],
+      [
+        "2021_40",
+        "2021_74",
+        0.987797
+      ],
+      [
+        "2021_41",
+        "2021_75",
+        0.864203
+      ],
+      [
+        "2021_57",
+        "2021_63",
+        0.871174
+      ]
+    ],
+    "expected_added_edges": [
+      [
+        "2021_26",
+        "2021_57"
+      ],
+      [
+        "2021_26",
+        "2021_63"
+      ],
+      [
+        "2021_15",
+        "2021_21"
+      ]
+    ],
+    "added_edges": [
+      [
+        "2021_15",
+        "2021_21",
+        0.81019
+      ],
+      [
+        "2021_26",
+        "2021_57",
+        0.826074
+      ],
+      [
+        "2021_26",
+        "2021_63",
+        0.895116
+      ]
+    ],
+    "pairs_cosine_0_70_to_0_80": [
+      [
+        "2021_5",
+        "2021_62",
+        0.730173
+      ],
+      [
+        "2021_7",
+        "2021_21",
+        0.700478
+      ],
+      [
+        "2021_7",
+        "2021_64",
+        0.715252
+      ],
+      [
+        "2021_13",
+        "2021_24",
+        0.731007
+      ],
+      [
+        "2021_13",
+        "2021_60",
+        0.758149
+      ],
+      [
+        "2021_14",
+        "2021_34",
+        0.703903
+      ],
+      [
+        "2021_15",
+        "2021_57",
+        0.789342
+      ],
+      [
+        "2021_15",
+        "2021_63",
+        0.705734
+      ],
+      [
+        "2021_18",
+        "2021_60",
+        0.736251
+      ],
+      [
+        "2021_21",
+        "2021_26",
+        0.757133
+      ],
+      [
+        "2021_21",
+        "2021_63",
+        0.77827
+      ],
+      [
+        "2021_22",
+        "2021_58",
+        0.79267
+      ],
+      [
+        "2021_30",
+        "2021_66",
+        0.789614
+      ],
+      [
+        "2021_34",
+        "2021_70",
+        0.793527
+      ],
+      [
+        "2021_45",
+        "2021_53",
+        0.778492
+      ]
+    ],
+    "components": [
+      [
+        "2021_15",
+        "2021_21",
+        "2021_26",
+        "2021_57",
+        "2021_63"
+      ],
+      [
+        "2021_22",
+        "2021_58"
+      ],
+      [
+        "2021_23",
+        "2021_59"
+      ],
+      [
+        "2021_24",
+        "2021_60"
+      ],
+      [
+        "2021_25",
+        "2021_61"
+      ],
+      [
+        "2021_27",
+        "2021_64"
+      ],
+      [
+        "2021_30",
+        "2021_66"
+      ],
+      [
+        "2021_31",
+        "2021_67"
+      ],
+      [
+        "2021_33",
+        "2021_69"
+      ],
+      [
+        "2021_34",
+        "2021_70"
+      ],
+      [
+        "2021_36",
+        "2021_71"
+      ],
+      [
+        "2021_38",
+        "2021_72"
+      ],
+      [
+        "2021_39",
+        "2021_73"
+      ],
+      [
+        "2021_40",
+        "2021_74"
+      ],
+      [
+        "2021_41",
+        "2021_75"
+      ]
+    ],
+    "folds": {
+      "0": [
+        "2021_15",
+        "2021_17",
+        "2021_21",
+        "2021_26",
+        "2021_33",
+        "2021_34",
+        "2021_37",
+        "2021_45",
+        "2021_51",
+        "2021_52",
+        "2021_53",
+        "2021_57",
+        "2021_63",
+        "2021_69",
+        "2021_70"
+      ],
+      "1": [
+        "2021_7",
+        "2021_9",
+        "2021_12",
+        "2021_14",
+        "2021_27",
+        "2021_29",
+        "2021_31",
+        "2021_32",
+        "2021_35",
+        "2021_43",
+        "2021_46",
+        "2021_47",
+        "2021_54",
+        "2021_64",
+        "2021_67"
+      ],
+      "2": [
+        "2021_4",
+        "2021_6",
+        "2021_20",
+        "2021_22",
+        "2021_23",
+        "2021_30",
+        "2021_42",
+        "2021_48",
+        "2021_49",
+        "2021_58",
+        "2021_59",
+        "2021_62",
+        "2021_65",
+        "2021_66",
+        "2021_68"
+      ],
+      "3": [
+        "2021_3",
+        "2021_5",
+        "2021_16",
+        "2021_24",
+        "2021_25",
+        "2021_28",
+        "2021_36",
+        "2021_38",
+        "2021_41",
+        "2021_50",
+        "2021_60",
+        "2021_61",
+        "2021_71",
+        "2021_72",
+        "2021_75"
+      ],
+      "4": [
+        "2021_1",
+        "2021_2",
+        "2021_8",
+        "2021_10",
+        "2021_11",
+        "2021_13",
+        "2021_18",
+        "2021_19",
+        "2021_39",
+        "2021_40",
+        "2021_44",
+        "2021_55",
+        "2021_56",
+        "2021_73",
+        "2021_74"
+      ]
+    },
+    "outer": [
+      {
+        "k": 0,
+        "test": 0,
+        "validation": 1,
+        "train": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "k": 1,
+        "test": 1,
+        "validation": 2,
+        "train": [
+          0,
+          3,
+          4
+        ]
+      },
+      {
+        "k": 2,
+        "test": 2,
+        "validation": 3,
+        "train": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "k": 3,
+        "test": 3,
+        "validation": 4,
+        "train": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "k": 4,
+        "test": 4,
+        "validation": 0,
+        "train": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "fold_files": {
+      "fold_0/train.jsonl": "34092b918be333bb930d21ddb82f7fbd9e2dab715cd25e6ebcf0f7babbdaf29c",
+      "fold_0/validation.jsonl": "cdabc732bf8931b4a99d356041fc269cb60e10362d28df0536d658d439684018",
+      "fold_0/validation_positive.jsonl": "092880a65bd90dc1834a9a5452de7439e02da459f77e911134db6aece66f82c5",
+      "fold_0/test.jsonl": "b2ce3f6f8f3e2099fa18dcb965150739a1f4e92a3198f368ec601a73e2758f03",
+      "fold_0/negative_pools.jsonl": "8a35b796e20070f94576a75169e68731569ab7b5530e4e6d6b92c7635c465dd5",
+      "fold_1/train.jsonl": "6962e537eedeecb6ba18f32dad9eaf92ea69155a62e8c2e1e9c28fbcc2c00bd5",
+      "fold_1/validation.jsonl": "6c13213bc08c2d1396a00138d27b1a896a9e5fd285f1357762d0264f8ee9b583",
+      "fold_1/validation_positive.jsonl": "bd7de677a1467922e51a94347acd4a0d3ae52749160839b872e5a93787c31eda",
+      "fold_1/test.jsonl": "17948e520291d03be7741c8edbc84d13fb2d9b207370f0c0395064e500eecad8",
+      "fold_1/negative_pools.jsonl": "bbaf30e960158a915319a89cfb8b32b1daa470987f3d078ba6f93c47a0e6b13f",
+      "fold_2/train.jsonl": "e52301bc11b2d3af6b9f363243ccf7753bae46978b9b8f1e5c55c28a9838941a",
+      "fold_2/validation.jsonl": "8fc4e20ae886261710a24431ac3076ecb7fcc66ea4818bff4a0207afc23b6ec9",
+      "fold_2/validation_positive.jsonl": "2894465eed4d524615f2d99e3fc1c0c8b72e70d01ad86dffc7a0aefdd0471d5a",
+      "fold_2/test.jsonl": "d0f391945721e4aa9e19b56344b4b2a1328745c037dba89a7b2cbeb086ec3da2",
+      "fold_2/negative_pools.jsonl": "6ab7c197738d580336f1bbb20f0c07b2d742920d904f22099d0b5992cab5d411",
+      "fold_3/train.jsonl": "bb557d5a3379f9e46f0144bb881d824960304c5ab53e53426a71c705ff2f24ac",
+      "fold_3/validation.jsonl": "bb1f22be3c28ee3febeb5d6f5a0fea6f476b4f71d386bd5d7b9fb1c754241c61",
+      "fold_3/validation_positive.jsonl": "20035a8629a2f0449e3b9f77a08d09c366ee504f9e31bc703b5f29d3fc760de9",
+      "fold_3/test.jsonl": "11b0dad2696036e146e6c2c3bc0a482b0f3c73171372349e6b0e0156a13960f6",
+      "fold_3/negative_pools.jsonl": "19a58a65d815fe846f5b8ddeca6eb509f8c9023c4346a35a44c022717f642509",
+      "fold_4/train.jsonl": "16a8ec96b7c1a312f6ceb85c22c07d54047f9eaa357b5acddfe4bd6c70726ffd",
+      "fold_4/validation.jsonl": "d7567e55b8afbf9fbc99520df810f0af6ddf987dfd6f3bba3758ba67720069b0",
+      "fold_4/validation_positive.jsonl": "14efaecd43a5314a15ff957dc65f02f4cdb078971ad0c709ce4b07e7c912d0af",
+      "fold_4/test.jsonl": "4c896462c2a1adfa5fb19d98f7ab929f08fef5132212ee2cc3b0dfd56162a948",
+      "fold_4/negative_pools.jsonl": "ebd2d876cb991acd94f4ea723e3d52d4a7291ddb7bcec07f69124167fcb0aab3",
+      "fold_0/fold_manifest.json": "c760234e699eb7ff02500d0c424c2a8e7b646b8df2edef0eba32dba431680b06",
+      "fold_1/fold_manifest.json": "c9baf03f0bd8c5d12c10681971180dcdf9b1cf2c18bd3fca782cd058dd44647c",
+      "fold_2/fold_manifest.json": "8312d59931cb720e96568db5f83a10cbedb52b39efe5b5fd1698b275a86aab51",
+      "fold_3/fold_manifest.json": "a0aac33875f679818c402d7300b8c4cee7e58f2abb03419a0a018db3ff81ca89",
+      "fold_4/fold_manifest.json": "5712c2a134e50cbbc800dfb745433088157cf7258d81fe876e46204214aaefa3"
+    },
+    "records": {
+      "fold_0": {
+        "train": 3126,
+        "validation": 3575,
+        "validation_positive": 1048,
+        "test": 7806,
+        "negative_pools": 60
+      },
+      "fold_1": {
+        "train": 3559,
+        "validation": 3130,
+        "validation_positive": 963,
+        "test": 6920,
+        "negative_pools": 60
+      },
+      "fold_2": {
+        "train": 3124,
+        "validation": 3633,
+        "validation_positive": 1483,
+        "test": 6936,
+        "negative_pools": 60
+      },
+      "fold_3": {
+        "train": 3407,
+        "validation": 2633,
+        "validation_positive": 680,
+        "test": 7646,
+        "negative_pools": 60
+      },
+      "fold_4": {
+        "train": 3494,
+        "validation": 3118,
+        "validation_positive": 1396,
+        "test": 6524,
+        "negative_pools": 60
+      }
+    },
+    "skipped_missing_trials": {
+      "fold_0": {
+        "train": 0,
+        "validation": 0,
+        "test": 0
+      },
+      "fold_1": {
+        "train": 0,
+        "validation": 0,
+        "test": 0
+      },
+      "fold_2": {
+        "train": 0,
+        "validation": 0,
+        "test": 0
+      },
+      "fold_3": {
+        "train": 0,
+        "validation": 0,
+        "test": 0
+      },
+      "fold_4": {
+        "train": 0,
+        "validation": 0,
+        "test": 0
+      }
+    },
+    "seeds": [
+      13,
+      21,
+      42
+    ],
+    "run_dirs": {
+      "fold_0": "results/trials_fusion_confirm/cohort2021/fold_0",
+      "fold_1": "results/trials_fusion_confirm/cohort2021/fold_1",
+      "fold_2": "results/trials_fusion_confirm/cohort2021/fold_2",
+      "fold_3": "results/trials_fusion_confirm/cohort2021/fold_3",
+      "fold_4": "results/trials_fusion_confirm/cohort2021/fold_4"
+    },
+    "dev_smoke_exposed_topics": [
+      "2021_7",
+      "2021_9",
+      "2021_12",
+      "2021_14",
+      "2021_29",
+      "2021_31",
+      "2021_32",
+      "2021_35",
+      "2021_43",
+      "2021_46",
+      "2021_47",
+      "2021_54",
+      "2021_67"
+    ],
+    "dev_smoke_exposed_source": "protocol \u00a79 A0"
+  },
+  "analysis": {
+    "weight_grid": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5
+    ],
+    "gate_weight_grid": "[i/10 for i in range(11)]",
+    "select_on": "ndcg@10",
+    "tie_break": "smaller_w",
+    "normalisation": "validation_file_global_z",
+    "sensitivity_normalisation": "within_patient_z_sd0_to_0",
+    "phi_variants": [
+      "hierarchy",
+      "exact",
+      "shuffled"
+    ],
+    "per_variant_w_selection": true,
+    "c3_fixed_w": 0.2,
+    "B": 2000,
+    "rng": {
+      "2022": [
+        31415,
+        2022
+      ],
+      "2021": [
+        31415,
+        2021
+      ]
+    },
+    "rng_fraction_stratified_2022": [
+      31415,
+      2022,
+      1
+    ],
+    "shuffle_seed": 11,
+    "shuffle": "group_aware_cyclic_shift_rejection_per_file",
+    "shuffle_max_draws": 10000,
+    "embedding_dim": 768,
+    "manifest_digest_rule": "sha256 of sorted '<sha256>  <basename>\\n' lines",
+    "training_order": [
+      "2022:f10_s42",
+      "2022:f10_s13",
+      "2022:f10_s21",
+      "2022:f25_s42",
+      "2022:f25_s13",
+      "2022:f25_s21",
+      "2022:f25_s87",
+      "2022:f25_s123",
+      "2022:f50_s42",
+      "2022:f50_s13",
+      "2022:f50_s21",
+      "2022:f75_s42",
+      "2022:f75_s13",
+      "2022:f75_s21",
+      "2022:f100_s42",
+      "2022:f100_s13",
+      "2022:f100_s21",
+      "2022:f100_s87",
+      "2022:f100_s123",
+      "2021:k0_s13",
+      "2021:k0_s21",
+      "2021:k0_s42",
+      "2021:k1_s13",
+      "2021:k1_s21",
+      "2021:k1_s42",
+      "2021:k2_s13",
+      "2021:k2_s21",
+      "2021:k2_s42",
+      "2021:k3_s13",
+      "2021:k3_s21",
+      "2021:k3_s42",
+      "2021:k4_s13",
+      "2021:k4_s21",
+      "2021:k4_s42"
+    ],
+    "cohort2022_population": "retrained_19_single_device_v1 (\u00a79 A1)",
+    "sensitivity_unexposed_closed": true,
+    "descriptive_unexposed60": true,
+    "descriptive_unexposed_closed_minus_dev_smoke": true,
+    "equivalence_bound": 0.01,
+    "equivalence_ci": 0.9,
+    "alpha": 0.05,
+    "holm_family": [
+      "H1",
+      "H2"
+    ],
+    "decision": "holm_p_and_positive_point",
+    "c2_pass_ub": 0.005,
+    "min_checkpoints_2022": 17,
+    "min_complete_folds_2021": 4,
+    "holm_tie_order": [
+      "H1",
+      "H2"
+    ],
+    "final_label_rule": "ordered_5_label_v1",
+    "gate2_tolerance_abs": {
+      "continuous": 1e-05,
+      "rank": 0.0001,
+      "rank_per_query": 0.001
+    },
+    "gate2_selected_weight": "exact",
+    "gate2_leaf_classes": {
+      "path_semantics": "leaf paths are key tuples (never dot-joined), relative to one runs[i]; per_query rows are paired by their 'query' field",
+      "order": [
+        "skipped",
+        "exact",
+        "rank_per_query",
+        "rank",
+        "continuous"
+      ],
+      "skipped": "binary_classification or ordinal_classification in P",
+      "exact": "P[-1] in {selected_weight, n_queries} or queries_with_both_classes in P or confusion_matrix in P or (P[-1] == n and tier_stats in P)",
+      "rank_per_query": "per_query in P (one patient's rank metric; \u00a79 A2)",
+      "rank": "any of {validation_selection_curve, ranking, ranking_macro, per_query, global_auc, macro_query_auc} in P, or P[-1] in {kendall_tau_b, spearman_rho}",
+      "continuous": "everything else (validation_stats, tier_stats mean/sd/median, cohens_d)",
+      "identifier": "fraction, seed, checkpoint (row identity, compared exactly)"
+    },
+    "gate3_gpu_name": "pins.environment.gpu_name (exact match)"
+  }
+}

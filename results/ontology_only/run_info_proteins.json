@@ -1,0 +1,44 @@
+{
+  "post_hoc": true,
+  "label": "POST HOC: ontology-only ranking (score = \u03c6 alone, the w = 1 end of the fusion, no text); not preregistered; descriptive, uncorrected",
+  "command": "PYTHONHASHSEED=0 .venv/bin/python scripts/ontology_only/proteins.py --rerun-reason score redefined as the fusion's own normalised phi (w = 1 end) so floating-point near-ties of raw phi (|dphi| ~ 2e-18, trials hierarchy) count as ties; first run ranked raw phi (level change <= 1.5e-5); no other change",
+  "rerun_reason": "score redefined as the fusion's own normalised phi (w = 1 end) so floating-point near-ties of raw phi (|dphi| ~ 2e-18, trials hierarchy) count as ties; first run ranked raw phi (level change <= 1.5e-5); no other change",
+  "libs": {
+    "python": "3.13.5",
+    "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+    "numpy": "2.3.2",
+    "scipy": "1.16.1"
+  },
+  "seconds": 16.1,
+  "inputs": {
+    "pins_r3_sha256": "965e56f4bb062eba0346c6b9b2809248023ea34adc7a855d732235aeee7c2630",
+    "confirmed_analysis_sha256": "6bb189937a83b9b34647c67aff6b85ecc4ad31a93bc8a005258ee2b528a48ead",
+    "phis_sha256": {
+      "A/all/test": "93336fb1a238fbdd9b7bb8cba3c6ded9f5a6d44b9739d3be5f6b356f3bbe7d92",
+      "huri/all/test": "21801ba094153f04ef298ea1333223bea69490e3297d207fdc4d5e367041c24a",
+      "B/fold_0/test": "75a3e8e963e3be6d76845b8a832ab21c70f58afc21d96f694ffd9a2209ae9ec5",
+      "B/fold_1/test": "7489c930334a557f296e51a6f05f420413685a13806e289a2eac7c2f48aa5953",
+      "B/fold_2/test": "fd371d3c8f91b0d7203461261dcbd33b3b6ec53462af9f31fb40ead25b56ef15",
+      "B/fold_3/test": "202485ae6cc8e940f6375d91c953f4714c2b8646310eed5d6d27861a5f6c27b7",
+      "B/fold_4/test": "c1a8043207ed9e881afe94c9e04be96468b24f3ce02591fb734c6aa2c735d704"
+    }
+  },
+  "checks": {
+    "A": {
+      "fused_w1_minus_phi_only_max_abs_per_anchor": 0.0,
+      "raw_phi_minus_phi_only_max_abs_per_anchor": 0.0,
+      "raw_phi_minus_phi_only_max_abs_level": 0.0
+    },
+    "huri": {
+      "fused_w1_minus_phi_only_max_abs_per_anchor": 0.0,
+      "raw_phi_minus_phi_only_max_abs_per_anchor": 0.0,
+      "raw_phi_minus_phi_only_max_abs_level": 0.0
+    },
+    "Bclean": {
+      "fused_w1_minus_phi_only_max_abs_per_anchor": 0.0,
+      "raw_phi_minus_phi_only_max_abs_per_anchor": 0.0,
+      "raw_phi_minus_phi_only_max_abs_level": 0.0
+    }
+  },
+  "finished_utc": "2026-10-30T18:01:53Z"
+}

@@ -1,0 +1,1582 @@
+{
+  "post_hoc": true,
+  "label": "POST HOC: complementarity of inference-time fusion with ontology-guided training negatives; not preregistered; descriptive, uncorrected",
+  "started_utc": "2026-10-29T10:50:19Z",
+  "download_seconds": 59.5,
+  "hf_revisions": {
+    "ANONYMIZED/encoder-archive": "6c2789e297d4785daa95a7caf507af90108eb04d",
+    "ANONYMIZED/score-archive": "39a9a65521933f374c84541d045092414e29501e"
+  },
+  "files": [
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_randwin_f100_s13/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_randwin_f100_s13/best_checkpoint.pt",
+      "bytes": 2770723,
+      "sha256": "73a1726ac61effdf9187bb0a8245bd95df7b099c14e4c7e116600d2a7e93f892"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_randwin_f100_s21/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_randwin_f100_s21/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "80dc257ca6e1134b8de601fab39c73c4697784f18b3e2dd471c4815b59d9b156"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_randwin_f100_s42/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_randwin_f100_s42/best_checkpoint.pt",
+      "bytes": 2770723,
+      "sha256": "f7181567072ba333256ba353b39f8e6d4422d6dc8fbb6ac894eaf0bf63a9c317"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_randwin_f100_s87/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_randwin_f100_s87/best_checkpoint.pt",
+      "bytes": 2770723,
+      "sha256": "28c1076134156a081814af0c2d4567f17a724d2d05fe61aec8876965651d424c"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_randwin_f100_s123/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_randwin_f100_s123/best_checkpoint.pt",
+      "bytes": 2770723,
+      "sha256": "2ea7831850c76cd15e195edf71257fa311e1009d617aadcad8d3755c7d924201"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_exact_both_f100_s13/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_exact_both_f100_s13/best_checkpoint.pt",
+      "bytes": 2770723,
+      "sha256": "3659eb9adb3ddbc47fdc7e1b4a434634ac7fdffef73b9d40339846f9fad57dcb"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_exact_both_f100_s21/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_exact_both_f100_s21/best_checkpoint.pt",
+      "bytes": 2770723,
+      "sha256": "7d82ab04fd57d549a2dd3997c18f843fc356030557bec4d5764ab4413d365f5d"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_exact_both_f100_s42/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_exact_both_f100_s42/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "7fe243dd4fc914cc784fe4aaa0740056b497a4cec764d045bfa0c082c9c0c700"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_exact_both_f100_s87/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_exact_both_f100_s87/best_checkpoint.pt",
+      "bytes": 2770723,
+      "sha256": "fbc6a447dc4430ecbbd768f8e613ef700fd3fba619b5d7dc30332eb52f4b3759"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_exact_both_f100_s123/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_exact_both_f100_s123/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "5c6670e92672012e45729ee3a2d628d8a15b27d21597c1bca1f068c7596def0f"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_exact_ineligible_f100_s13/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_exact_ineligible_f100_s13/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "85a9a53f5a7e14d120c8a3e4b12a0d1a8115116a1c79c1a669936758bf2ba2c7"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_exact_ineligible_f100_s21/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_exact_ineligible_f100_s21/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "7c9cd02cf02ebb3274202b3da58514c3a89ec6fad4ef5fe2d86136364763743d"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_exact_ineligible_f100_s42/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_exact_ineligible_f100_s42/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "6e6214f689f3598fc0d010fce9ca0d4ed4e35fd3e8af94bad7bd565cc8c71fec"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_exact_ineligible_f100_s87/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_exact_ineligible_f100_s87/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "9216e9edffd0972d07dfc63113fe11799086bf0aa97c9c190c5e748f86e4ad36"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_exact_ineligible_f100_s123/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_exact_ineligible_f100_s123/best_checkpoint.pt",
+      "bytes": 2770723,
+      "sha256": "d49d1cc509874013532776ee0f4005edcdec88ddc468129b0c414f9d3728b46a"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_exact_not_relevant_f100_s13/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_exact_not_relevant_f100_s13/best_checkpoint.pt",
+      "bytes": 2770723,
+      "sha256": "ca00eef6c2ce29a2320064ea8f74073662addc7a2f48260048415b0768c6171f"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_exact_not_relevant_f100_s21/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_exact_not_relevant_f100_s21/best_checkpoint.pt",
+      "bytes": 2770723,
+      "sha256": "6b911beeca7f3505e5dfe0552ae81893ebe20a3168b48a8e722c6aa35842f323"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_exact_not_relevant_f100_s42/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_exact_not_relevant_f100_s42/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "ceb4f69b7e8d58ea513f133b2c534f21c82ccd9b4c09bb6451cb3507573d21c4"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_exact_not_relevant_f100_s87/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_exact_not_relevant_f100_s87/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "2f3bcdf8a24dba48149c6a20be4af5651455f5b51dafc66d6435e1c4727b1c43"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_exact_not_relevant_f100_s123/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_exact_not_relevant_f100_s123/best_checkpoint.pt",
+      "bytes": 2770723,
+      "sha256": "b1cd53ca941c363ca45e34b0aae3ca5c21125aa0f3eee2941704de4c1ddd0fb9"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_both_f100_s13/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_both_f100_s13/best_checkpoint.pt",
+      "bytes": 2770723,
+      "sha256": "baa6fa7f92361c604b047f195b064188a9b3654824c4d16e08fde8acb30f1389"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_both_f100_s21/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_both_f100_s21/best_checkpoint.pt",
+      "bytes": 2770723,
+      "sha256": "99061a41e1ca2b2f3866cb362efa5aa27c4cd940bc31be80e0d99943ce9af0f0"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_both_f100_s42/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_both_f100_s42/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "0668d4d07cc808775d36842916224027921774a5ce77abcf3feaf8a34e07ae37"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_both_f100_s87/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_both_f100_s87/best_checkpoint.pt",
+      "bytes": 2770851,
+      "sha256": "184eaab0e347690c7782663def3a1ef0b8cb01a4cbe4e6c7e91189cb2bc7df5b"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_both_f100_s123/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_both_f100_s123/best_checkpoint.pt",
+      "bytes": 2770723,
+      "sha256": "1f263f98a8bdf7e97166ea29f7f9bc7457988bae7245f58ae9996b3537a2f242"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_ineligible_f100_s13/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_ineligible_f100_s13/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "593b68c47244df49e2f7033306d5a74adf9d790e0a21a9c868812068c94c072f"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_ineligible_f100_s21/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_ineligible_f100_s21/best_checkpoint.pt",
+      "bytes": 2770851,
+      "sha256": "cce32a44cbd70c756abd07459ee04cb597483dacbac0d236fa1272e5878e8a98"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_ineligible_f100_s42/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_ineligible_f100_s42/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "398066a1991ea5723f1128c692043b4c22e668693b7262f203454ad1e0b09732"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_ineligible_f100_s87/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_ineligible_f100_s87/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "70eb12f739f9803a9755cd33d89e43206a65d18602166f93661c39e98ef47fab"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_ineligible_f100_s123/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_ineligible_f100_s123/best_checkpoint.pt",
+      "bytes": 2770851,
+      "sha256": "ea73ffe41e6c13f9a68b52a7008e959be7591b77c77d4bfddd1919ebcb3e45c7"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_not_relevant_f100_s13/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_not_relevant_f100_s13/best_checkpoint.pt",
+      "bytes": 2770723,
+      "sha256": "3e737df2be9c98adc3f03a58a2f17f8441995e18338de5925c27f466e8faa9fd"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_not_relevant_f100_s21/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_not_relevant_f100_s21/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "3320017a872e42f277c271769004ede94589515220c31c6ee0da799ae289a6a2"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_not_relevant_f100_s42/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_not_relevant_f100_s42/best_checkpoint.pt",
+      "bytes": 2770723,
+      "sha256": "c15444bcb9a86a318064e087c401b85bc248b861f3a4bc2fc59675cdbc9416b4"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_not_relevant_f100_s87/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_not_relevant_f100_s87/best_checkpoint.pt",
+      "bytes": 2770851,
+      "sha256": "9d6f615f6abb18bdf0c2927152d0b48850519c7f51fba4a4592aa9bc24203036"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_not_relevant_f100_s123/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/clinical-trial/mesh_disease_decomposition/trials_disease_hierarchy_not_relevant_f100_s123/best_checkpoint.pt",
+      "bytes": 2770723,
+      "sha256": "5724d771b56d88d73deaf34f7eef9a4cc4015c6ec43f52c42bbf76a8e316c96b"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_randwin_f100_s13/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_randwin_f100_s13/best_checkpoint.pt",
+      "bytes": 2770851,
+      "sha256": "09e42fb384d3eaa3ec9e8667c0e76a09bd50172b310ba8b41e9dccb18f0762b8"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_randwin_f100_s21/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_randwin_f100_s21/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "6fdd15717b00b0544ea8a0ca06bf65895550af4172d876ba925a9e33a7811edd"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_randwin_f100_s42/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_randwin_f100_s42/best_checkpoint.pt",
+      "bytes": 2770723,
+      "sha256": "892a1d19006e76bd3c86f0d5fe47a140502db68a89ead915b7e0d02e9366e3e0"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_randwin_f100_s87/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_randwin_f100_s87/best_checkpoint.pt",
+      "bytes": 2770851,
+      "sha256": "945ef99f6100d435a37f720cc7c379153ff1c397c7349ffb7d1e2d2439ef68eb"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_randwin_f100_s123/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_randwin_f100_s123/best_checkpoint.pt",
+      "bytes": 2771107,
+      "sha256": "d9438164f32bd7c066033df654951687038097862c30d119780fa26f3702cfbe"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_P_exact_f100_s13/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_P_exact_f100_s13/best_checkpoint.pt",
+      "bytes": 2770851,
+      "sha256": "e4d1272939ebf0fb6edfaee09dda572acd510a429185a80fb6ba94c71ba6605a"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_P_exact_f100_s21/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_P_exact_f100_s21/best_checkpoint.pt",
+      "bytes": 2770851,
+      "sha256": "e218c7963267d952509f36ee440ed5285527ec0fbbd6ee63be5747d714d6746e"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_P_exact_f100_s42/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_P_exact_f100_s42/best_checkpoint.pt",
+      "bytes": 2770723,
+      "sha256": "610f79f847247a74d5f6895bbafe947c0e7269575ca8c6dce53e8c07a991e085"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_P_exact_f100_s87/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_P_exact_f100_s87/best_checkpoint.pt",
+      "bytes": 2770851,
+      "sha256": "6f654f57b7b02e0da43f4baa1c0fe3488e34c5c1a709f1ba66d8c2f36cafdb78"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_P_exact_f100_s123/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_P_exact_f100_s123/best_checkpoint.pt",
+      "bytes": 2771171,
+      "sha256": "ffc59836509eb63e69e9f2a2dce9cc5fd7439e761c488d40818f81b032b37a11"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_P_ancestor_f100_s13/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_P_ancestor_f100_s13/best_checkpoint.pt",
+      "bytes": 2770851,
+      "sha256": "86d41b478b3bffd1f0c8c8b89485a28ad00eff1990430551c9a35ccd7366863a"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_P_ancestor_f100_s21/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_P_ancestor_f100_s21/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "4840ef01b0ae0fd0d084cd755e2ba70534cdd3afca1fcc111889dd69aa4d201c"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_P_ancestor_f100_s42/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_P_ancestor_f100_s42/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "94dc9107a5cf712b4e4eaab8a6d16a565f64a45715f0d1c74097c4ce7f027822"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_P_ancestor_f100_s87/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_P_ancestor_f100_s87/best_checkpoint.pt",
+      "bytes": 2771043,
+      "sha256": "f3e8b0ccd0e6859bf9afaa633db1beeaf274f2c142415e09061e5920f3dac681"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_P_ancestor_f100_s123/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_P_ancestor_f100_s123/best_checkpoint.pt",
+      "bytes": 2771043,
+      "sha256": "6b406cf12a1ec95c7089f16b2ef8cdc5592b84bc4887a0c2bf4731e60fc5a5f0"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_P_simgic_f100_s13/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_P_simgic_f100_s13/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "6ecc006ad9b4998a93c44197db97d0c1eebef711aa9834baac5197caf5c32f49"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_P_simgic_f100_s21/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_P_simgic_f100_s21/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "394060d556ce0ecfa1f582adb63a9bd559f1fa91f3934a6dd9aeb79a77dab89f"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_P_simgic_f100_s42/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_P_simgic_f100_s42/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "68dacad59372655d27e2a16c4c459ff2317a4dca5d0be682370c827146946659"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_P_simgic_f100_s87/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_P_simgic_f100_s87/best_checkpoint.pt",
+      "bytes": 2771043,
+      "sha256": "38b6ebce74b7c532e045d3c97df028da69f32916ef1c5b85061a7e117eb70a97"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_P_simgic_f100_s123/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_P_simgic_f100_s123/best_checkpoint.pt",
+      "bytes": 2771107,
+      "sha256": "0534b258b36f318fdb989dff222c186e51a6c8fd3963df2f98af31261768a28c"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_F_exact_f100_s13/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_F_exact_f100_s13/best_checkpoint.pt",
+      "bytes": 2770915,
+      "sha256": "1ffbfc304845c3ffe9226d4ec15338345323154cb279c0073fd8f2071083b0ef"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_F_exact_f100_s21/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_F_exact_f100_s21/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "d37499730f6bc35ee436044ddfbba74c1bd226200555259a20f7d8302ba5e0e2"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_F_exact_f100_s42/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_F_exact_f100_s42/best_checkpoint.pt",
+      "bytes": 2770851,
+      "sha256": "e744a0d3674f150ef52fac028a2498b82f05b83139f3729f02983d10c495b3a1"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_F_exact_f100_s87/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_F_exact_f100_s87/best_checkpoint.pt",
+      "bytes": 2771107,
+      "sha256": "27bf011a328e72a2c66466c0e9b6e0fdc5a71d35bb45fed3a5eaa7eb0164900a"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_F_exact_f100_s123/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_F_exact_f100_s123/best_checkpoint.pt",
+      "bytes": 2771171,
+      "sha256": "757ae6b5d64d1d24604c231081a43b7da167b79f83f10058c195595c2850cb18"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_F_ancestor_f100_s13/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_F_ancestor_f100_s13/best_checkpoint.pt",
+      "bytes": 2770851,
+      "sha256": "51428fe39ea65f7ec876128d5cf9903e89fefddd91c8ae124526062a2a8edb55"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_F_ancestor_f100_s21/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_F_ancestor_f100_s21/best_checkpoint.pt",
+      "bytes": 2770723,
+      "sha256": "1aa8beb74557788d3511b497d81b93cd81d626aaa2d9723d2a92c6b6040ed2fe"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_F_ancestor_f100_s42/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_F_ancestor_f100_s42/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "09ec459ff41558212b8d9cdbafdcc4b4fdcc0866aa0632a4a507e5139b265607"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_F_ancestor_f100_s87/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_F_ancestor_f100_s87/best_checkpoint.pt",
+      "bytes": 2771107,
+      "sha256": "9bda164656ff2efa605370b1e8cbfd710d1eed07c909850d9022d1c5a4fc97be"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_F_ancestor_f100_s123/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_F_ancestor_f100_s123/best_checkpoint.pt",
+      "bytes": 2771171,
+      "sha256": "27c7d9383edcefa2da71be4399fc787abf422fd9d48ddb9e3f894fb4227aa07e"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_F_simgic_f100_s13/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_F_simgic_f100_s13/best_checkpoint.pt",
+      "bytes": 2770851,
+      "sha256": "d09cc39b5813b0cb47977ea2d363a1d6c16a67f6378565bbdb1950fbd23e4656"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_F_simgic_f100_s21/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_F_simgic_f100_s21/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "145ef4d84db67f022cc5f5d145c42daaa980836cdd634d7254ab93d1d63c99f9"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_F_simgic_f100_s42/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_F_simgic_f100_s42/best_checkpoint.pt",
+      "bytes": 2770723,
+      "sha256": "56c4495fe7dc48e8de920ca00ffe74a7bd28da1c994aa83129e1cebefde0e67a"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_F_simgic_f100_s87/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_F_simgic_f100_s87/best_checkpoint.pt",
+      "bytes": 2771043,
+      "sha256": "1b7098067065a765db2110b1d758c37dcf3fe2bb01b8b09f6753d85d8b1b6eda"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_F_simgic_f100_s123/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_F_simgic_f100_s123/best_checkpoint.pt",
+      "bytes": 2771043,
+      "sha256": "62ffdcd7da961041ba55f8ab088caeb913ce45b323a1a08533ffe9684a6f83bd"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_C_exact_f100_s13/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_C_exact_f100_s13/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "b5f522571925f5194658176f72ee4b8e14cbc5c0fd5b2be048fc1250ec88f67e"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_C_exact_f100_s21/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_C_exact_f100_s21/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "c3c17fcef4997afa6e6e4fe0b80fa25fb2fa01eff84caeefcf3823b09485ee47"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_C_exact_f100_s42/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_C_exact_f100_s42/best_checkpoint.pt",
+      "bytes": 2770723,
+      "sha256": "b3697200efa1578b1ec049933b01d25db431955a4d175740f67f6e5239f9ef4b"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_C_exact_f100_s87/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_C_exact_f100_s87/best_checkpoint.pt",
+      "bytes": 2771171,
+      "sha256": "e1600f2301eb99b20941cb7e24257f23d413e8edcabaf03b06b5642c12fe7fe0"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_C_exact_f100_s123/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_C_exact_f100_s123/best_checkpoint.pt",
+      "bytes": 2771171,
+      "sha256": "907b110be7e636b43bd473fc441fa15912f33b3b02a7d0d0a6ede87428a32388"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_C_ancestor_f100_s13/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_C_ancestor_f100_s13/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "c843eaa5e13937e2fcdd9eb0db03ae8484a49d1fe970bedeb9f0280097c05d47"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_C_ancestor_f100_s21/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_C_ancestor_f100_s21/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "bb6bf49fe50f812541f5628159039e8c530effb3a2445a2bb82e5b79c03d71f1"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_C_ancestor_f100_s42/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_C_ancestor_f100_s42/best_checkpoint.pt",
+      "bytes": 2770851,
+      "sha256": "86fec0f6719b2dbbcef4aa3cb919fa491fdae191cc2c9c785f02d932e3076d51"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_C_ancestor_f100_s87/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_C_ancestor_f100_s87/best_checkpoint.pt",
+      "bytes": 2771107,
+      "sha256": "f33d7a92ea9e1cbc8c00bfa12e15af45b1b9c6bd104b8418289c006c0de3b520"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_C_ancestor_f100_s123/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_C_ancestor_f100_s123/best_checkpoint.pt",
+      "bytes": 2771171,
+      "sha256": "373478d322f59fd16b8146c8f251a1c02f4900e7261151e6622f92b946ca859d"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_C_simgic_f100_s13/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_C_simgic_f100_s13/best_checkpoint.pt",
+      "bytes": 2770851,
+      "sha256": "b0f77d07825e90a97c233676e71cbcb990b769341a3a4a5e19c8ab38518c557d"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_C_simgic_f100_s21/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_C_simgic_f100_s21/best_checkpoint.pt",
+      "bytes": 2770851,
+      "sha256": "95dc08cad383cc2ff2094eddd0684b40ad4eafa7baabaebad54c5c886627c79c"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_C_simgic_f100_s42/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_C_simgic_f100_s42/best_checkpoint.pt",
+      "bytes": 2770851,
+      "sha256": "01e2e2bf7c59e459fbd320c22d123056e7d16aaf3696233370d128b3b42535f5"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_C_simgic_f100_s87/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_C_simgic_f100_s87/best_checkpoint.pt",
+      "bytes": 2771043,
+      "sha256": "dc1f43cbace8c13c85209613cef784e0d0e96844f11707216485c84f57ac075d"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_C_simgic_f100_s123/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_C_simgic_f100_s123/best_checkpoint.pt",
+      "bytes": 2771171,
+      "sha256": "01d101d2d8ce0f890037d7fee5e0cc2f57d25955f6a04015e56d49d72ff7ebd5"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_A_exact_f100_s13/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_A_exact_f100_s13/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "e89fc84c60126387467afd9531a0009a1346a9021873a66631a270d665dee963"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_A_exact_f100_s21/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_A_exact_f100_s21/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "36275e3d691be1ef516e9465fedbd656c8560d5dc2f583a8dfbe76e6ce973161"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_A_exact_f100_s42/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_A_exact_f100_s42/best_checkpoint.pt",
+      "bytes": 2770851,
+      "sha256": "2b69fe491a539ec074247a93765d22aa07e6ed5c30369eb5210fb9c611ffce8b"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_A_exact_f100_s87/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_A_exact_f100_s87/best_checkpoint.pt",
+      "bytes": 2771043,
+      "sha256": "d4395a77a4bcce6dcfb942e3f28f89b8a998e8e7a364d37c0284cc4c88b87d9d"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_A_exact_f100_s123/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_A_exact_f100_s123/best_checkpoint.pt",
+      "bytes": 2771171,
+      "sha256": "30db5d4689c9f7905c9153fb901f834ec9d4e8ccd665e0b75f8e4d01933564b1"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_A_ancestor_f100_s13/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_A_ancestor_f100_s13/best_checkpoint.pt",
+      "bytes": 2770915,
+      "sha256": "f58df8c711628971b545608a3b5d84e8b615a5d8444dce3939e49f0e3db9400d"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_A_ancestor_f100_s21/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_A_ancestor_f100_s21/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "4877d988a2bbf3f7d77386406e386827abcf7c0c2e498cf39a6f3b0d175620f6"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_A_ancestor_f100_s42/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_A_ancestor_f100_s42/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "bd048ecbdb3fce7526f573cc2d3f100216e96535e4f183edf5aa434489c8ecc1"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_A_ancestor_f100_s87/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_A_ancestor_f100_s87/best_checkpoint.pt",
+      "bytes": 2771171,
+      "sha256": "18868ab91bcb3bb83642cb74e76782511d13e3ba0b277c363d632a9e3167b64c"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_A_ancestor_f100_s123/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_A_ancestor_f100_s123/best_checkpoint.pt",
+      "bytes": 2771043,
+      "sha256": "2252d7391edfd8792b934417f2f9e60a692d7dd1f907e5e98926b3e413d4e350"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_A_simgic_f100_s13/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_A_simgic_f100_s13/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "7a76a0a07a5bda49083575eda6b3ad72991974863c437725dbeb229c32c3e0ba"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_A_simgic_f100_s21/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_A_simgic_f100_s21/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "5eab7de52505569a1c261c2f025a58099760e574fea3335062f4e06aca22e0fc"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_A_simgic_f100_s42/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_A_simgic_f100_s42/best_checkpoint.pt",
+      "bytes": 2770787,
+      "sha256": "97971c647b30cf80a63327a562f2459f51a03ad6b8102e0defce2389bbc8e80e"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_A_simgic_f100_s87/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_A_simgic_f100_s87/best_checkpoint.pt",
+      "bytes": 2771043,
+      "sha256": "4ae83f4a794394c1aeddfd8b7ece8c9ccd2acbd4587ef82ca3ebd6070ca2610b"
+    },
+    {
+      "repo": "ANONYMIZED/encoder-archive",
+      "path": "GO/go_decomposition_go_ordinal/go_ppi_go_A_simgic_f100_s123/best_checkpoint.pt",
+      "local": "results/cdclres_fusion/_inputs/checkpoints/GO/go_decomposition_go_ordinal/go_ppi_go_A_simgic_f100_s123/best_checkpoint.pt",
+      "bytes": 2771043,
+      "sha256": "8454d67a72ecb76613cbfc482e2af1f3baca850ef88c8b2e9013650f4fda52fb"
+    },
+    {
+      "repo": "ANONYMIZED/score-archive",
+      "path": "results/go_ppi_fusion_confirm/scores/apub/all/f10_s42.npz",
+      "local": "results/cdclres_fusion/_inputs/apub/all/f10_s42.npz",
+      "bytes": 223958,
+      "sha256": "030fa1403576438dea59942f14f3c2c4fb0ddf155633b6b68aee0d1dbeeeff24"
+    },
+    {
+      "repo": "ANONYMIZED/score-archive",
+      "path": "results/go_ppi_fusion_confirm/scores/apub/all/f10_s13.npz",
+      "local": "results/cdclres_fusion/_inputs/apub/all/f10_s13.npz",
+      "bytes": 223958,
+      "sha256": "9db2d36809438cba354bcaadcd6c2924f691bf719a3df63f93db5db37895da3d"
+    },
+    {
+      "repo": "ANONYMIZED/score-archive",
+      "path": "results/go_ppi_fusion_confirm/scores/apub/all/f10_s21.npz",
+      "local": "results/cdclres_fusion/_inputs/apub/all/f10_s21.npz",
+      "bytes": 223958,
+      "sha256": "764d69ef8bb5f4d37be5497ef70d27edc6b6cb261558780bb084419c313684e3"
+    },
+    {
+      "repo": "ANONYMIZED/score-archive",
+      "path": "results/go_ppi_fusion_confirm/scores/apub/all/f25_s42.npz",
+      "local": "results/cdclres_fusion/_inputs/apub/all/f25_s42.npz",
+      "bytes": 223958,
+      "sha256": "cf03ca960c601deb9df4e90a0b9df8ffc770f87681157f055297bd8981fa0fc1"
+    },
+    {
+      "repo": "ANONYMIZED/score-archive",
+      "path": "results/go_ppi_fusion_confirm/scores/apub/all/f25_s13.npz",
+      "local": "results/cdclres_fusion/_inputs/apub/all/f25_s13.npz",
+      "bytes": 223958,
+      "sha256": "3f41ca3688c9c69084b181087f85e395dc4aba481f4be8c83c13d3b47ed4d235"
+    },
+    {
+      "repo": "ANONYMIZED/score-archive",
+      "path": "results/go_ppi_fusion_confirm/scores/apub/all/f25_s21.npz",
+      "local": "results/cdclres_fusion/_inputs/apub/all/f25_s21.npz",
+      "bytes": 223958,
+      "sha256": "bd6f514ceb40dfb5aac9c99b0d8f18421c1caba9d042df5b63e107a44692eba4"
+    },
+    {
+      "repo": "ANONYMIZED/score-archive",
+      "path": "results/go_ppi_fusion_confirm/scores/apub/all/f50_s42.npz",
+      "local": "results/cdclres_fusion/_inputs/apub/all/f50_s42.npz",
+      "bytes": 223958,
+      "sha256": "6ae2873386011336a419d69524458260ab6cbb0142c4692ca7b8aa094ee914c6"
+    },
+    {
+      "repo": "ANONYMIZED/score-archive",
+      "path": "results/go_ppi_fusion_confirm/scores/apub/all/f50_s13.npz",
+      "local": "results/cdclres_fusion/_inputs/apub/all/f50_s13.npz",
+      "bytes": 223958,
+      "sha256": "b8671c993b19d22ed622eee2c4ee9bbbe23d881172a2d5e77066b8d9fc2531e4"
+    },
+    {
+      "repo": "ANONYMIZED/score-archive",
+      "path": "results/go_ppi_fusion_confirm/scores/apub/all/f50_s21.npz",
+      "local": "results/cdclres_fusion/_inputs/apub/all/f50_s21.npz",
+      "bytes": 223958,
+      "sha256": "8b36daa720567320591fa739989532c1f08c52b2ee4851f8b3c6706b8d7b3f00"
+    },
+    {
+      "repo": "ANONYMIZED/score-archive",
+      "path": "results/go_ppi_fusion_confirm/scores/apub/all/f75_s42.npz",
+      "local": "results/cdclres_fusion/_inputs/apub/all/f75_s42.npz",
+      "bytes": 223958,
+      "sha256": "81c727dd1f8e1c168e8be7c565be5117442961275e4c9f8606f7f6e3a776b1b2"
+    },
+    {
+      "repo": "ANONYMIZED/score-archive",
+      "path": "results/go_ppi_fusion_confirm/scores/apub/all/f75_s13.npz",
+      "local": "results/cdclres_fusion/_inputs/apub/all/f75_s13.npz",
+      "bytes": 223958,
+      "sha256": "90fed06d527b84d785733322b5b1be806e8093d17a656e8d14fc4abb2e1da577"
+    },
+    {
+      "repo": "ANONYMIZED/score-archive",
+      "path": "results/go_ppi_fusion_confirm/scores/apub/all/f75_s21.npz",
+      "local": "results/cdclres_fusion/_inputs/apub/all/f75_s21.npz",
+      "bytes": 223958,
+      "sha256": "445ea8ea97181f1e68243c2aabfafec5915690dd04535f4707765488796457c6"
+    },
+    {
+      "repo": "ANONYMIZED/score-archive",
+      "path": "results/go_ppi_fusion_confirm/scores/apub/all/f100_s42.npz",
+      "local": "results/cdclres_fusion/_inputs/apub/all/f100_s42.npz",
+      "bytes": 223958,
+      "sha256": "08c578b6918f65b2e1acea617a179e3c43cfc2216567fd73442173aeb5bdf6e5"
+    },
+    {
+      "repo": "ANONYMIZED/score-archive",
+      "path": "results/go_ppi_fusion_confirm/scores/apub/all/f100_s13.npz",
+      "local": "results/cdclres_fusion/_inputs/apub/all/f100_s13.npz",
+      "bytes": 223958,
+      "sha256": "dddce1c58014531a2df4ff5956b22fbfeda2d7d332c9cc1f7de50b17b95df3e0"
+    },
+    {
+      "repo": "ANONYMIZED/score-archive",
+      "path": "results/go_ppi_fusion_confirm/scores/apub/all/f100_s21.npz",
+      "local": "results/cdclres_fusion/_inputs/apub/all/f100_s21.npz",
+      "bytes": 223958,
+      "sha256": "069134d1a55878507bea3b23242c7a4ed9ba2aa617d850812f3d82c9db2f5110"
+    },
+    {
+      "repo": "ANONYMIZED/score-archive",
+      "path": "results/go_ppi_fusion_confirm/scores/apub/all/phis_test.npz",
+      "local": "results/cdclres_fusion/_inputs/apub/all/phis_test.npz",
+      "bytes": 3175406,
+      "sha256": "5aa6328daa67f936547abbfdb2146f78c982e1617986da33cb91abf4446ed44f"
+    },
+    {
+      "repo": "ANONYMIZED/score-archive",
+      "path": "results/go_ppi_fusion_confirm/scores/apub/all/phis_validation.npz",
+      "local": "results/cdclres_fusion/_inputs/apub/all/phis_validation.npz",
+      "bytes": 863382,
+      "sha256": "a5a4d88daf693c4aa35b42c6e6842dec05f3caf009917e7ea1425ee3ee2a55e2"
+    },
+    {
+      "repo": "ANONYMIZED/score-archive",
+      "path": "results/go_ppi_fusion_confirm/scores/apub/all/selected_w.json",
+      "local": "results/cdclres_fusion/_inputs/apub/all/selected_w.json",
+      "bytes": 64635,
+      "sha256": "0d4d3aa226c5c7b13e1ab09c6d84f4ef6340b9ace00baa206ae681419bede021"
+    }
+  ],
+  "n_checkpoints": 100,
+  "checkpoint_bytes": 277086316,
+  "best_checkpoint": {
+    "trials_randwin_f100_s13": {
+      "epoch": 2,
+      "val_loss": 2.1898994320317318,
+      "min_validation_loss": 2.1898994320317318,
+      "n_epochs": 15
+    },
+    "trials_randwin_f100_s21": {
+      "epoch": 4,
+      "val_loss": 2.240842530601903,
+      "min_validation_loss": 2.240842530601903,
+      "n_epochs": 15
+    },
+    "trials_randwin_f100_s42": {
+      "epoch": 3,
+      "val_loss": 2.1598403391085172,
+      "min_validation_loss": 2.1598403391085172,
+      "n_epochs": 15
+    },
+    "trials_randwin_f100_s87": {
+      "epoch": 3,
+      "val_loss": 2.2087923727537455,
+      "min_validation_loss": 2.2087923727537455,
+      "n_epochs": 15
+    },
+    "trials_randwin_f100_s123": {
+      "epoch": 2,
+      "val_loss": 2.1973777319255627,
+      "min_validation_loss": 2.1973777319255627,
+      "n_epochs": 15
+    },
+    "trials_disease_exact_both_f100_s13": {
+      "epoch": 1,
+      "val_loss": 2.2434127707230416,
+      "min_validation_loss": 2.2434127707230416,
+      "n_epochs": 15
+    },
+    "trials_disease_exact_both_f100_s21": {
+      "epoch": 1,
+      "val_loss": 2.2259861544558874,
+      "min_validation_loss": 2.2259861544558874,
+      "n_epochs": 15
+    },
+    "trials_disease_exact_both_f100_s42": {
+      "epoch": 5,
+      "val_loss": 2.1258774493869983,
+      "min_validation_loss": 2.1258774493869983,
+      "n_epochs": 15
+    },
+    "trials_disease_exact_both_f100_s87": {
+      "epoch": 4,
+      "val_loss": 2.141421581569471,
+      "min_validation_loss": 2.141421581569471,
+      "n_epochs": 15
+    },
+    "trials_disease_exact_both_f100_s123": {
+      "epoch": 6,
+      "val_loss": 2.1423422725577104,
+      "min_validation_loss": 2.1423422725577104,
+      "n_epochs": 15
+    },
+    "trials_disease_exact_ineligible_f100_s13": {
+      "epoch": 5,
+      "val_loss": 2.2388879374453894,
+      "min_validation_loss": 2.2388879374453894,
+      "n_epochs": 15
+    },
+    "trials_disease_exact_ineligible_f100_s21": {
+      "epoch": 6,
+      "val_loss": 2.262151994203266,
+      "min_validation_loss": 2.262151994203266,
+      "n_epochs": 15
+    },
+    "trials_disease_exact_ineligible_f100_s42": {
+      "epoch": 6,
+      "val_loss": 2.2027626539531506,
+      "min_validation_loss": 2.2027626539531506,
+      "n_epochs": 15
+    },
+    "trials_disease_exact_ineligible_f100_s87": {
+      "epoch": 4,
+      "val_loss": 2.1840601406599345,
+      "min_validation_loss": 2.1840601406599345,
+      "n_epochs": 15
+    },
+    "trials_disease_exact_ineligible_f100_s123": {
+      "epoch": 2,
+      "val_loss": 2.2250460950951827,
+      "min_validation_loss": 2.2250460950951827,
+      "n_epochs": 15
+    },
+    "trials_disease_exact_not_relevant_f100_s13": {
+      "epoch": 3,
+      "val_loss": 2.259543205562391,
+      "min_validation_loss": 2.259543205562391,
+      "n_epochs": 15
+    },
+    "trials_disease_exact_not_relevant_f100_s21": {
+      "epoch": 2,
+      "val_loss": 2.1443388085616264,
+      "min_validation_loss": 2.1443388085616264,
+      "n_epochs": 15
+    },
+    "trials_disease_exact_not_relevant_f100_s42": {
+      "epoch": 6,
+      "val_loss": 2.062733919996964,
+      "min_validation_loss": 2.062733919996964,
+      "n_epochs": 15
+    },
+    "trials_disease_exact_not_relevant_f100_s87": {
+      "epoch": 4,
+      "val_loss": 2.1888309466211417,
+      "min_validation_loss": 2.1888309466211417,
+      "n_epochs": 15
+    },
+    "trials_disease_exact_not_relevant_f100_s123": {
+      "epoch": 3,
+      "val_loss": 2.2212455398158024,
+      "min_validation_loss": 2.2212455398158024,
+      "n_epochs": 15
+    },
+    "trials_disease_hierarchy_both_f100_s13": {
+      "epoch": 2,
+      "val_loss": 2.2461073775040474,
+      "min_validation_loss": 2.2461073775040474,
+      "n_epochs": 15
+    },
+    "trials_disease_hierarchy_both_f100_s21": {
+      "epoch": 1,
+      "val_loss": 2.2857438639590613,
+      "min_validation_loss": 2.2857438639590613,
+      "n_epochs": 15
+    },
+    "trials_disease_hierarchy_both_f100_s42": {
+      "epoch": 5,
+      "val_loss": 2.2136523786344027,
+      "min_validation_loss": 2.2136523786344027,
+      "n_epochs": 15
+    },
+    "trials_disease_hierarchy_both_f100_s87": {
+      "epoch": 9,
+      "val_loss": 2.1637770125740454,
+      "min_validation_loss": 2.1637770125740454,
+      "n_epochs": 15
+    },
+    "trials_disease_hierarchy_both_f100_s123": {
+      "epoch": 2,
+      "val_loss": 2.1088319828635766,
+      "min_validation_loss": 2.1088319828635766,
+      "n_epochs": 15
+    },
+    "trials_disease_hierarchy_ineligible_f100_s13": {
+      "epoch": 4,
+      "val_loss": 2.231912525076615,
+      "min_validation_loss": 2.231912525076615,
+      "n_epochs": 15
+    },
+    "trials_disease_hierarchy_ineligible_f100_s21": {
+      "epoch": 10,
+      "val_loss": 2.323875853889867,
+      "min_validation_loss": 2.323875853889867,
+      "n_epochs": 15
+    },
+    "trials_disease_hierarchy_ineligible_f100_s42": {
+      "epoch": 5,
+      "val_loss": 2.180027359410336,
+      "min_validation_loss": 2.180027359410336,
+      "n_epochs": 15
+    },
+    "trials_disease_hierarchy_ineligible_f100_s87": {
+      "epoch": 4,
+      "val_loss": 2.1566214185012016,
+      "min_validation_loss": 2.1566214185012016,
+      "n_epochs": 15
+    },
+    "trials_disease_hierarchy_ineligible_f100_s123": {
+      "epoch": 8,
+      "val_loss": 2.1499188322769966,
+      "min_validation_loss": 2.1499188322769966,
+      "n_epochs": 15
+    },
+    "trials_disease_hierarchy_not_relevant_f100_s13": {
+      "epoch": 3,
+      "val_loss": 2.257063250792654,
+      "min_validation_loss": 2.257063250792654,
+      "n_epochs": 15
+    },
+    "trials_disease_hierarchy_not_relevant_f100_s21": {
+      "epoch": 6,
+      "val_loss": 2.20326955067484,
+      "min_validation_loss": 2.20326955067484,
+      "n_epochs": 15
+    },
+    "trials_disease_hierarchy_not_relevant_f100_s42": {
+      "epoch": 3,
+      "val_loss": 2.163028930362902,
+      "min_validation_loss": 2.163028930362902,
+      "n_epochs": 15
+    },
+    "trials_disease_hierarchy_not_relevant_f100_s87": {
+      "epoch": 9,
+      "val_loss": 2.1830205038974158,
+      "min_validation_loss": 2.1830205038974158,
+      "n_epochs": 15
+    },
+    "trials_disease_hierarchy_not_relevant_f100_s123": {
+      "epoch": 1,
+      "val_loss": 2.1637330431687203,
+      "min_validation_loss": 2.1637330431687203,
+      "n_epochs": 15
+    },
+    "go_ppi_randwin_f100_s13": {
+      "epoch": 11,
+      "val_loss": 0.4262136484806736,
+      "min_validation_loss": 0.4262136484806736,
+      "n_epochs": 15
+    },
+    "go_ppi_randwin_f100_s21": {
+      "epoch": 7,
+      "val_loss": 0.4431437648211916,
+      "min_validation_loss": 0.4431437648211916,
+      "n_epochs": 15
+    },
+    "go_ppi_randwin_f100_s42": {
+      "epoch": 4,
+      "val_loss": 0.4320298085610072,
+      "min_validation_loss": 0.4320298085610072,
+      "n_epochs": 15
+    },
+    "go_ppi_randwin_f100_s87": {
+      "epoch": 11,
+      "val_loss": 0.438822948684295,
+      "min_validation_loss": 0.438822948684295,
+      "n_epochs": 15
+    },
+    "go_ppi_randwin_f100_s123": {
+      "epoch": 10,
+      "val_loss": 0.4413175079971552,
+      "min_validation_loss": 0.4413175079971552,
+      "n_epochs": 15
+    },
+    "go_ppi_go_P_exact_f100_s13": {
+      "epoch": 11,
+      "val_loss": 0.7717362754046917,
+      "min_validation_loss": 0.7717362754046917,
+      "n_epochs": 15
+    },
+    "go_ppi_go_P_exact_f100_s21": {
+      "epoch": 10,
+      "val_loss": 0.772146879384915,
+      "min_validation_loss": 0.772146879384915,
+      "n_epochs": 15
+    },
+    "go_ppi_go_P_exact_f100_s42": {
+      "epoch": 3,
+      "val_loss": 0.8145535221944252,
+      "min_validation_loss": 0.8145535221944252,
+      "n_epochs": 15
+    },
+    "go_ppi_go_P_exact_f100_s87": {
+      "epoch": 8,
+      "val_loss": 0.7837063983703653,
+      "min_validation_loss": 0.7837063983703653,
+      "n_epochs": 15
+    },
+    "go_ppi_go_P_exact_f100_s123": {
+      "epoch": 13,
+      "val_loss": 0.7951056286692619,
+      "min_validation_loss": 0.7951056286692619,
+      "n_epochs": 15
+    },
+    "go_ppi_go_P_ancestor_f100_s13": {
+      "epoch": 11,
+      "val_loss": 0.7040605433285236,
+      "min_validation_loss": 0.7040605433285236,
+      "n_epochs": 15
+    },
+    "go_ppi_go_P_ancestor_f100_s21": {
+      "epoch": 7,
+      "val_loss": 0.738267643066744,
+      "min_validation_loss": 0.738267643066744,
+      "n_epochs": 15
+    },
+    "go_ppi_go_P_ancestor_f100_s42": {
+      "epoch": 7,
+      "val_loss": 0.763331430653731,
+      "min_validation_loss": 0.763331430653731,
+      "n_epochs": 15
+    },
+    "go_ppi_go_P_ancestor_f100_s87": {
+      "epoch": 7,
+      "val_loss": 0.7542179971933365,
+      "min_validation_loss": 0.7542179971933365,
+      "n_epochs": 15
+    },
+    "go_ppi_go_P_ancestor_f100_s123": {
+      "epoch": 7,
+      "val_loss": 0.8168723111351331,
+      "min_validation_loss": 0.8168723111351331,
+      "n_epochs": 15
+    },
+    "go_ppi_go_P_simgic_f100_s13": {
+      "epoch": 7,
+      "val_loss": 0.7058201705416044,
+      "min_validation_loss": 0.7058201705416044,
+      "n_epochs": 15
+    },
+    "go_ppi_go_P_simgic_f100_s21": {
+      "epoch": 7,
+      "val_loss": 0.7420648957292239,
+      "min_validation_loss": 0.7420648957292239,
+      "n_epochs": 15
+    },
+    "go_ppi_go_P_simgic_f100_s42": {
+      "epoch": 7,
+      "val_loss": 0.7461693771183491,
+      "min_validation_loss": 0.7461693771183491,
+      "n_epochs": 15
+    },
+    "go_ppi_go_P_simgic_f100_s87": {
+      "epoch": 7,
+      "val_loss": 0.7660938402016958,
+      "min_validation_loss": 0.7660938402016958,
+      "n_epochs": 15
+    },
+    "go_ppi_go_P_simgic_f100_s123": {
+      "epoch": 8,
+      "val_loss": 0.7873794933160146,
+      "min_validation_loss": 0.7873794933160146,
+      "n_epochs": 15
+    },
+    "go_ppi_go_F_exact_f100_s13": {
+      "epoch": 14,
+      "val_loss": 0.7737439796328545,
+      "min_validation_loss": 0.7737439796328545,
+      "n_epochs": 15
+    },
+    "go_ppi_go_F_exact_f100_s21": {
+      "epoch": 7,
+      "val_loss": 0.7643542519460121,
+      "min_validation_loss": 0.7643542519460121,
+      "n_epochs": 15
+    },
+    "go_ppi_go_F_exact_f100_s42": {
+      "epoch": 8,
+      "val_loss": 0.7894478663802147,
+      "min_validation_loss": 0.7894478663802147,
+      "n_epochs": 15
+    },
+    "go_ppi_go_F_exact_f100_s87": {
+      "epoch": 8,
+      "val_loss": 0.7758568096905947,
+      "min_validation_loss": 0.7758568096905947,
+      "n_epochs": 15
+    },
+    "go_ppi_go_F_exact_f100_s123": {
+      "epoch": 13,
+      "val_loss": 0.7996831014752388,
+      "min_validation_loss": 0.7996831014752388,
+      "n_epochs": 15
+    },
+    "go_ppi_go_F_ancestor_f100_s13": {
+      "epoch": 11,
+      "val_loss": 0.7539695315063,
+      "min_validation_loss": 0.7539695315063,
+      "n_epochs": 15
+    },
+    "go_ppi_go_F_ancestor_f100_s21": {
+      "epoch": 3,
+      "val_loss": 0.7790527443091074,
+      "min_validation_loss": 0.7790527443091074,
+      "n_epochs": 15
+    },
+    "go_ppi_go_F_ancestor_f100_s42": {
+      "epoch": 5,
+      "val_loss": 0.7574072138716778,
+      "min_validation_loss": 0.7574072138716778,
+      "n_epochs": 15
+    },
+    "go_ppi_go_F_ancestor_f100_s87": {
+      "epoch": 8,
+      "val_loss": 0.7642013964553674,
+      "min_validation_loss": 0.7642013964553674,
+      "n_epochs": 15
+    },
+    "go_ppi_go_F_ancestor_f100_s123": {
+      "epoch": 13,
+      "val_loss": 0.7925511629631122,
+      "min_validation_loss": 0.7925511629631122,
+      "n_epochs": 15
+    },
+    "go_ppi_go_F_simgic_f100_s13": {
+      "epoch": 11,
+      "val_loss": 0.7262885582943758,
+      "min_validation_loss": 0.7262885582943758,
+      "n_epochs": 15
+    },
+    "go_ppi_go_F_simgic_f100_s21": {
+      "epoch": 7,
+      "val_loss": 0.7587063685059547,
+      "min_validation_loss": 0.7587063685059547,
+      "n_epochs": 15
+    },
+    "go_ppi_go_F_simgic_f100_s42": {
+      "epoch": 3,
+      "val_loss": 0.7691255336006483,
+      "min_validation_loss": 0.7691255336006483,
+      "n_epochs": 15
+    },
+    "go_ppi_go_F_simgic_f100_s87": {
+      "epoch": 7,
+      "val_loss": 0.7730023910601934,
+      "min_validation_loss": 0.7730023910601934,
+      "n_epochs": 15
+    },
+    "go_ppi_go_F_simgic_f100_s123": {
+      "epoch": 7,
+      "val_loss": 0.8126925826072693,
+      "min_validation_loss": 0.8126925826072693,
+      "n_epochs": 15
+    },
+    "go_ppi_go_C_exact_f100_s13": {
+      "epoch": 7,
+      "val_loss": 0.7215612704555193,
+      "min_validation_loss": 0.7215612704555193,
+      "n_epochs": 15
+    },
+    "go_ppi_go_C_exact_f100_s21": {
+      "epoch": 7,
+      "val_loss": 0.777508869767189,
+      "min_validation_loss": 0.777508869767189,
+      "n_epochs": 15
+    },
+    "go_ppi_go_C_exact_f100_s42": {
+      "epoch": 3,
+      "val_loss": 0.7563593400021394,
+      "min_validation_loss": 0.7563593400021394,
+      "n_epochs": 15
+    },
+    "go_ppi_go_C_exact_f100_s87": {
+      "epoch": 12,
+      "val_loss": 0.7763087749481201,
+      "min_validation_loss": 0.7763087749481201,
+      "n_epochs": 15
+    },
+    "go_ppi_go_C_exact_f100_s123": {
+      "epoch": 13,
+      "val_loss": 0.8191056648890177,
+      "min_validation_loss": 0.8191056648890177,
+      "n_epochs": 15
+    },
+    "go_ppi_go_C_ancestor_f100_s13": {
+      "epoch": 7,
+      "val_loss": 0.7506506443023682,
+      "min_validation_loss": 0.7506506443023682,
+      "n_epochs": 15
+    },
+    "go_ppi_go_C_ancestor_f100_s21": {
+      "epoch": 7,
+      "val_loss": 0.7644714837272962,
+      "min_validation_loss": 0.7644714837272962,
+      "n_epochs": 15
+    },
+    "go_ppi_go_C_ancestor_f100_s42": {
+      "epoch": 8,
+      "val_loss": 0.7513445410877466,
+      "min_validation_loss": 0.7513445410877466,
+      "n_epochs": 15
+    },
+    "go_ppi_go_C_ancestor_f100_s87": {
+      "epoch": 8,
+      "val_loss": 0.8112702233095964,
+      "min_validation_loss": 0.8112702233095964,
+      "n_epochs": 15
+    },
+    "go_ppi_go_C_ancestor_f100_s123": {
+      "epoch": 13,
+      "val_loss": 0.7742409699906906,
+      "min_validation_loss": 0.7742409699906906,
+      "n_epochs": 15
+    },
+    "go_ppi_go_C_simgic_f100_s13": {
+      "epoch": 11,
+      "val_loss": 0.7647170548637708,
+      "min_validation_loss": 0.7647170548637708,
+      "n_epochs": 15
+    },
+    "go_ppi_go_C_simgic_f100_s21": {
+      "epoch": 8,
+      "val_loss": 0.7355928725252548,
+      "min_validation_loss": 0.7355928725252548,
+      "n_epochs": 15
+    },
+    "go_ppi_go_C_simgic_f100_s42": {
+      "epoch": 8,
+      "val_loss": 0.7238811490436395,
+      "min_validation_loss": 0.7238811490436395,
+      "n_epochs": 15
+    },
+    "go_ppi_go_C_simgic_f100_s87": {
+      "epoch": 7,
+      "val_loss": 0.7748415420452753,
+      "min_validation_loss": 0.7748415420452753,
+      "n_epochs": 15
+    },
+    "go_ppi_go_C_simgic_f100_s123": {
+      "epoch": 13,
+      "val_loss": 0.7636284604668617,
+      "min_validation_loss": 0.7636284604668617,
+      "n_epochs": 15
+    },
+    "go_ppi_go_A_exact_f100_s13": {
+      "epoch": 5,
+      "val_loss": 0.7407117063800494,
+      "min_validation_loss": 0.7407117063800494,
+      "n_epochs": 15
+    },
+    "go_ppi_go_A_exact_f100_s21": {
+      "epoch": 7,
+      "val_loss": 0.755879087994496,
+      "min_validation_loss": 0.755879087994496,
+      "n_epochs": 15
+    },
+    "go_ppi_go_A_exact_f100_s42": {
+      "epoch": 8,
+      "val_loss": 0.7572171849509081,
+      "min_validation_loss": 0.7572171849509081,
+      "n_epochs": 15
+    },
+    "go_ppi_go_A_exact_f100_s87": {
+      "epoch": 6,
+      "val_loss": 0.7894780325392882,
+      "min_validation_loss": 0.7894780325392882,
+      "n_epochs": 15
+    },
+    "go_ppi_go_A_exact_f100_s123": {
+      "epoch": 13,
+      "val_loss": 0.7685365950067838,
+      "min_validation_loss": 0.7685365950067838,
+      "n_epochs": 15
+    },
+    "go_ppi_go_A_ancestor_f100_s13": {
+      "epoch": 11,
+      "val_loss": 0.7697323821485043,
+      "min_validation_loss": 0.7697323821485043,
+      "n_epochs": 15
+    },
+    "go_ppi_go_A_ancestor_f100_s21": {
+      "epoch": 7,
+      "val_loss": 0.7534439191222191,
+      "min_validation_loss": 0.7534439191222191,
+      "n_epochs": 15
+    },
+    "go_ppi_go_A_ancestor_f100_s42": {
+      "epoch": 4,
+      "val_loss": 0.7705867836872736,
+      "min_validation_loss": 0.7705867836872736,
+      "n_epochs": 15
+    },
+    "go_ppi_go_A_ancestor_f100_s87": {
+      "epoch": 12,
+      "val_loss": 0.7559504850457112,
+      "min_validation_loss": 0.7559504850457112,
+      "n_epochs": 15
+    },
+    "go_ppi_go_A_ancestor_f100_s123": {
+      "epoch": 7,
+      "val_loss": 0.8339356432358423,
+      "min_validation_loss": 0.8339356432358423,
+      "n_epochs": 15
+    },
+    "go_ppi_go_A_simgic_f100_s13": {
+      "epoch": 7,
+      "val_loss": 0.7418256253004074,
+      "min_validation_loss": 0.7418256253004074,
+      "n_epochs": 15
+    },
+    "go_ppi_go_A_simgic_f100_s21": {
+      "epoch": 7,
+      "val_loss": 0.7602039451400439,
+      "min_validation_loss": 0.7602039451400439,
+      "n_epochs": 15
+    },
+    "go_ppi_go_A_simgic_f100_s42": {
+      "epoch": 4,
+      "val_loss": 0.7662994489073753,
+      "min_validation_loss": 0.7662994489073753,
+      "n_epochs": 15
+    },
+    "go_ppi_go_A_simgic_f100_s87": {
+      "epoch": 6,
+      "val_loss": 0.7566687477131685,
+      "min_validation_loss": 0.7566687477131685,
+      "n_epochs": 15
+    },
+    "go_ppi_go_A_simgic_f100_s123": {
+      "epoch": 7,
+      "val_loss": 0.798764298359553,
+      "min_validation_loss": 0.798764298359553,
+      "n_epochs": 15
+    }
+  },
+  "pinned_inputs_checked": {
+    "embedding_cache/mesh2021_index.pkl": {
+      "pinned": "780cfce2b1d0ed97bd3086b0aa96b5cf9e0a4d16d6c54a66df3543faa4467610",
+      "local": "780cfce2b1d0ed97bd3086b0aa96b5cf9e0a4d16d6c54a66df3543faa4467610"
+    },
+    "embedding_cache/trials_text_embeddings.pt": {
+      "pinned": "fa83e10a95a37a378c3d54e110678a64f702a850aef2442b06148d2589e31d4e",
+      "local": "fa83e10a95a37a378c3d54e110678a64f702a850aef2442b06148d2589e31d4e"
+    },
+    "preprocess/trec_ct/qrels.jsonl": {
+      "pinned": "ae4631741963c5fd14c6d62a86ee1c0aaa15bb61771fc2e16f6c2534501ac18a",
+      "local": "ae4631741963c5fd14c6d62a86ee1c0aaa15bb61771fc2e16f6c2534501ac18a"
+    },
+    "preprocess/trec_ct/topics.jsonl": {
+      "pinned": "ab79d0ef3767fb7a1639a431ba90fa5dd2a04a02c918e5f7b42881f0adf70588",
+      "local": "ab79d0ef3767fb7a1639a431ba90fa5dd2a04a02c918e5f7b42881f0adf70588"
+    },
+    "preprocess/trec_ct/trials.jsonl": {
+      "pinned": "c393a4608cc65c756475d3b856d7fbdb249d04abefb4c327bfaac23fd4ebde72",
+      "local": "c393a4608cc65c756475d3b856d7fbdb249d04abefb4c327bfaac23fd4ebde72"
+    },
+    "preprocess/trec_ct_lc/frac_10/train.jsonl": {
+      "pinned": "e62cdc23f24d33ea4bcc1f0ae47d7c4fbcddcdb558b39fb54162ee971b956b9b",
+      "local": "e62cdc23f24d33ea4bcc1f0ae47d7c4fbcddcdb558b39fb54162ee971b956b9b"
+    },
+    "preprocess/trec_ct_lc/frac_100/train.jsonl": {
+      "pinned": "e4620c65c0a2ac8229ae35dd47440accfd7442e25a5d931182012cc519a7bfa8",
+      "local": "e4620c65c0a2ac8229ae35dd47440accfd7442e25a5d931182012cc519a7bfa8"
+    },
+    "preprocess/trec_ct_lc/frac_25/train.jsonl": {
+      "pinned": "9fb56dbec881a09c17d714cfd1e03714a7384f40ede9aa41f17f26cdb28a893c",
+      "local": "9fb56dbec881a09c17d714cfd1e03714a7384f40ede9aa41f17f26cdb28a893c"
+    },
+    "preprocess/trec_ct_lc/frac_50/train.jsonl": {
+      "pinned": "85be44a38742ad4bce65225c759a44673b043acda3877f5b401674de7891f685",
+      "local": "85be44a38742ad4bce65225c759a44673b043acda3877f5b401674de7891f685"
+    },
+    "preprocess/trec_ct_lc/frac_75/train.jsonl": {
+      "pinned": "6361db769b4d01c6df6a9d79ed7aa8806ab5a0486303b17962d4e4e21aced115",
+      "local": "6361db769b4d01c6df6a9d79ed7aa8806ab5a0486303b17962d4e4e21aced115"
+    },
+    "preprocess/trec_ct_lc/validation_positive.jsonl": {
+      "pinned": "197b9c910dc1b443dd9114740b6ff1ddbc53c82e83f26ad4568aeb1ad80960e7",
+      "local": "197b9c910dc1b443dd9114740b6ff1ddbc53c82e83f26ad4568aeb1ad80960e7"
+    },
+    "preprocess/trec_ct_splits/negative_pools.jsonl": {
+      "pinned": "f190ab7ca6a0c154c2381d44dfeb25c884565aa0957252c16eda2c39269c6af3",
+      "local": "f190ab7ca6a0c154c2381d44dfeb25c884565aa0957252c16eda2c39269c6af3"
+    },
+    "preprocess/trec_ct_splits/split_manifest.json": {
+      "pinned": "32160deaa0f149f902e4379644adb93028ace195c0f1f171a9e367460e9d2d66",
+      "local": "32160deaa0f149f902e4379644adb93028ace195c0f1f171a9e367460e9d2d66"
+    },
+    "preprocess/trec_ct_splits/test.jsonl": {
+      "pinned": "4030cc85ff1b4ef389896fa2ce7f3bed827b9640028446dfa96548f00ae24348",
+      "local": "4030cc85ff1b4ef389896fa2ce7f3bed827b9640028446dfa96548f00ae24348"
+    },
+    "preprocess/trec_ct_splits/train.jsonl": {
+      "pinned": "e4620c65c0a2ac8229ae35dd47440accfd7442e25a5d931182012cc519a7bfa8",
+      "local": "e4620c65c0a2ac8229ae35dd47440accfd7442e25a5d931182012cc519a7bfa8"
+    },
+    "preprocess/trec_ct_splits/validation.jsonl": {
+      "pinned": "5defb59b858bdeeed2c04ad737e20def86bc53196dd27ac3828a41d4375cdfe1",
+      "local": "5defb59b858bdeeed2c04ad737e20def86bc53196dd27ac3828a41d4375cdfe1"
+    },
+    "embedding_cache/go_ppi_text_embeddings.pt": {
+      "pinned": "923412dfa0b8fd7ab60d2011f8fbdbee7fdad7b11d6b77f415f2485fe20f41ba",
+      "local": "923412dfa0b8fd7ab60d2011f8fbdbee7fdad7b11d6b77f415f2485fe20f41ba"
+    },
+    "embedding_cache/go_withholding_text_embeddings.pt": {
+      "pinned": "3aed51487550ec02216b49617310927f48c0e29195dd4e3d1698f6adaa88a150",
+      "local": "3aed51487550ec02216b49617310927f48c0e29195dd4e3d1698f6adaa88a150"
+    },
+    "preprocess/go_ppi/convert_manifest.json": {
+      "pinned": "3da00a6fb9bd74a91e2544f9b13ba371ed6c0002ddcb085219dc779f0a575f2c",
+      "local": "3da00a6fb9bd74a91e2544f9b13ba371ed6c0002ddcb085219dc779f0a575f2c"
+    },
+    "preprocess/go_ppi/go_index_P.pkl": {
+      "pinned": "56892eaaf1363d24e22b8bf697dc16c4b68de6672afb019f7263bcdb2968d042",
+      "local": "56892eaaf1363d24e22b8bf697dc16c4b68de6672afb019f7263bcdb2968d042"
+    },
+    "preprocess/go_ppi/pairs.jsonl": {
+      "pinned": "f789f237eeee1ecb56f77c30a8a4c5cfd635ede95a70cfecf60c26fee0f47116",
+      "local": "f789f237eeee1ecb56f77c30a8a4c5cfd635ede95a70cfecf60c26fee0f47116"
+    },
+    "preprocess/go_ppi/proteins.jsonl": {
+      "pinned": "a9b51c66fdb9005ada99e6712ab88567bc6691d4a153112441404210fd7fccfa",
+      "local": "a9b51c66fdb9005ada99e6712ab88567bc6691d4a153112441404210fd7fccfa"
+    },
+    "preprocess/go_ppi_lc/frac_10/train.jsonl": {
+      "pinned": "9b353aba70291de284f1652282bec652e84624c1992395c310cb84e19b667176",
+      "local": "9b353aba70291de284f1652282bec652e84624c1992395c310cb84e19b667176"
+    },
+    "preprocess/go_ppi_lc/frac_100/train.jsonl": {
+      "pinned": "c2013f8a134d24dbb688a96515dc41c118d8932e211feefde395fe96f9a02efe",
+      "local": "c2013f8a134d24dbb688a96515dc41c118d8932e211feefde395fe96f9a02efe"
+    },
+    "preprocess/go_ppi_lc/frac_25/train.jsonl": {
+      "pinned": "0751771d38a9b8f5ecb58e6d71c3b33f15a91cb932c2b69e040d07aaf6a97445",
+      "local": "0751771d38a9b8f5ecb58e6d71c3b33f15a91cb932c2b69e040d07aaf6a97445"
+    },
+    "preprocess/go_ppi_lc/frac_50/train.jsonl": {
+      "pinned": "1ae69c628988a0ad62b3f109775ad124c3f7293eaa0731aa3256802eb94e442a",
+      "local": "1ae69c628988a0ad62b3f109775ad124c3f7293eaa0731aa3256802eb94e442a"
+    },
+    "preprocess/go_ppi_lc/frac_75/train.jsonl": {
+      "pinned": "043e385f8a0656f26832f8684dd56b83d9c40bdd95bcc7e75686b2c21e389efe",
+      "local": "043e385f8a0656f26832f8684dd56b83d9c40bdd95bcc7e75686b2c21e389efe"
+    },
+    "preprocess/go_ppi_lc/fraction_manifest.json": {
+      "pinned": "502a024de18e1b9fab5686b5c6429ce63524503ef5693976b40fb54a00f9411f",
+      "local": "502a024de18e1b9fab5686b5c6429ce63524503ef5693976b40fb54a00f9411f"
+    },
+    "preprocess/go_ppi_lc/validation_positive.jsonl": {
+      "pinned": "c610cd6e4552f4cfa128d9d63e7c99e41efa62afc2b888c4165fa3c6ea28ebd7",
+      "local": "c610cd6e4552f4cfa128d9d63e7c99e41efa62afc2b888c4165fa3c6ea28ebd7"
+    },
+    "preprocess/go_ppi_splits/negative_pools.jsonl": {
+      "pinned": "2e4fc52b2c98174ef26c04f4ff008771868881c9d1789520bcc15ea398c3a315",
+      "local": "2e4fc52b2c98174ef26c04f4ff008771868881c9d1789520bcc15ea398c3a315"
+    },
+    "preprocess/go_ppi_splits/split_manifest.json": {
+      "pinned": "8b2ae41bec6bc331f531cecfd5b00b76b125329e7692d721c8a8dc24ede4da0d",
+      "local": "8b2ae41bec6bc331f531cecfd5b00b76b125329e7692d721c8a8dc24ede4da0d"
+    },
+    "preprocess/go_ppi_splits/test.jsonl": {
+      "pinned": "c65a1d2ca0e5c16a1c69ecd70d921e670531d325c52625aa15dba88c2e2481e4",
+      "local": "c65a1d2ca0e5c16a1c69ecd70d921e670531d325c52625aa15dba88c2e2481e4"
+    },
+    "preprocess/go_ppi_splits/train.jsonl": {
+      "pinned": "c2013f8a134d24dbb688a96515dc41c118d8932e211feefde395fe96f9a02efe",
+      "local": "c2013f8a134d24dbb688a96515dc41c118d8932e211feefde395fe96f9a02efe"
+    },
+    "preprocess/go_ppi_splits/validation.jsonl": {
+      "pinned": "07e432fb64f3e2716d74019806b0926aa26b2926a12b541a2fda1b8bf8ac91c6",
+      "local": "07e432fb64f3e2716d74019806b0926aa26b2926a12b541a2fda1b8bf8ac91c6"
+    }
+  },
+  "seconds": 66.2,
+  "finished_utc": "2026-10-29T10:51:25Z"
+}

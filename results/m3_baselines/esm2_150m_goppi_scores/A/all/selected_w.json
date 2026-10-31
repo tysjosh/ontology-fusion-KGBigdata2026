@@ -1,0 +1,84 @@
+{
+  "files": {
+    "validation": {
+      "path": "preprocess/go_withholding/splits/validation.jsonl",
+      "sha256": "90c0b7df9851cae23866e3101201981f7339727582276ae459d3d34cbfe31fd7",
+      "records": 5587,
+      "embedding_sources": {
+        "frozen_cache": 0,
+        "chunks": 1457
+      },
+      "shuffle": {
+        "id": "A_validation",
+        "draws": [
+          7,
+          2,
+          9,
+          4,
+          1,
+          4,
+          4,
+          1,
+          1,
+          5
+        ],
+        "n_units": 680
+      },
+      "phi_variants": [
+        "Bz",
+        "N",
+        "P",
+        "S",
+        "S_P",
+        "T",
+        "U",
+        "UX",
+        "X"
+      ]
+    },
+    "test": {
+      "path": "preprocess/go_withholding/splits/test.jsonl",
+      "sha256": "4027e9a0a3cc6ec173fe468e90ff48e013efb8f61dc8eb2ce61d5b7a346bbb2a",
+      "records": 22341,
+      "embedding_sources": {
+        "frozen_cache": 0,
+        "chunks": 3014
+      },
+      "shuffle": {
+        "id": "A_test",
+        "draws": [
+          69,
+          1,
+          2,
+          9,
+          1,
+          4,
+          3,
+          1,
+          1,
+          1
+        ],
+        "n_units": 1354
+      },
+      "phi_variants": [
+        "Bz",
+        "N",
+        "P",
+        "S",
+        "S_P",
+        "T",
+        "U",
+        "UX",
+        "X"
+      ]
+    }
+  },
+  "models": {
+    "zeroshot": {
+      "kind": "zeroshot",
+      "arms": {}
+    }
+  },
+  "post_hoc": true,
+  "label": "POST HOC: reviewer-requested baseline comparison, not preregistered; descriptive, uncorrected"
+}

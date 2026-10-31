@@ -1,0 +1,168 @@
+{
+  "post_hoc": true,
+  "label": "POST HOC: complementarity of inference-time fusion with ontology-guided training negatives; not preregistered; descriptive, uncorrected",
+  "started_utc": "2026-10-29T11:15:57Z",
+  "weight_grid": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "embedding_sources": {
+    "validation": {
+      "frozen_cache": 3055,
+      "chunks": 0,
+      "fresh_encoded": 0
+    },
+    "test": {
+      "frozen_cache": 4033,
+      "chunks": 22594,
+      "fresh_encoded": 0
+    }
+  },
+  "files": {
+    "validation": {
+      "path": "preprocess/trec_ct_splits/validation.jsonl",
+      "sha256": "5defb59b858bdeeed2c04ad737e20def86bc53196dd27ac3828a41d4375cdfe1"
+    },
+    "test": {
+      "path": "preprocess/trec_ct_splits/test.jsonl",
+      "sha256": "4030cc85ff1b4ef389896fa2ce7f3bed827b9640028446dfa96548f00ae24348"
+    }
+  },
+  "arms": {
+    "randwin": {
+      "f100_s13": {
+        "w_hierarchy_global_z": 0.1
+      },
+      "f100_s21": {
+        "w_hierarchy_global_z": 0.3
+      },
+      "f100_s42": {
+        "w_hierarchy_global_z": 0.3
+      },
+      "f100_s87": {
+        "w_hierarchy_global_z": 0.0
+      },
+      "f100_s123": {
+        "w_hierarchy_global_z": 0.2
+      }
+    },
+    "disease_exact_both": {
+      "f100_s13": {
+        "w_hierarchy_global_z": 0.1
+      },
+      "f100_s21": {
+        "w_hierarchy_global_z": 0.4
+      },
+      "f100_s42": {
+        "w_hierarchy_global_z": 0.4
+      },
+      "f100_s87": {
+        "w_hierarchy_global_z": 0.2
+      },
+      "f100_s123": {
+        "w_hierarchy_global_z": 0.2
+      }
+    },
+    "disease_exact_ineligible": {
+      "f100_s13": {
+        "w_hierarchy_global_z": 0.1
+      },
+      "f100_s21": {
+        "w_hierarchy_global_z": 0.4
+      },
+      "f100_s42": {
+        "w_hierarchy_global_z": 0.3
+      },
+      "f100_s87": {
+        "w_hierarchy_global_z": 0.0
+      },
+      "f100_s123": {
+        "w_hierarchy_global_z": 0.1
+      }
+    },
+    "disease_exact_not_relevant": {
+      "f100_s13": {
+        "w_hierarchy_global_z": 0.2
+      },
+      "f100_s21": {
+        "w_hierarchy_global_z": 0.3
+      },
+      "f100_s42": {
+        "w_hierarchy_global_z": 0.1
+      },
+      "f100_s87": {
+        "w_hierarchy_global_z": 0.2
+      },
+      "f100_s123": {
+        "w_hierarchy_global_z": 0.2
+      }
+    },
+    "disease_hierarchy_both": {
+      "f100_s13": {
+        "w_hierarchy_global_z": 0.1
+      },
+      "f100_s21": {
+        "w_hierarchy_global_z": 0.4
+      },
+      "f100_s42": {
+        "w_hierarchy_global_z": 0.1
+      },
+      "f100_s87": {
+        "w_hierarchy_global_z": 0.3
+      },
+      "f100_s123": {
+        "w_hierarchy_global_z": 0.1
+      }
+    },
+    "disease_hierarchy_ineligible": {
+      "f100_s13": {
+        "w_hierarchy_global_z": 0.0
+      },
+      "f100_s21": {
+        "w_hierarchy_global_z": 0.1
+      },
+      "f100_s42": {
+        "w_hierarchy_global_z": 0.0
+      },
+      "f100_s87": {
+        "w_hierarchy_global_z": 0.0
+      },
+      "f100_s123": {
+        "w_hierarchy_global_z": 0.2
+      }
+    },
+    "disease_hierarchy_not_relevant": {
+      "f100_s13": {
+        "w_hierarchy_global_z": 0.1
+      },
+      "f100_s21": {
+        "w_hierarchy_global_z": 0.3
+      },
+      "f100_s42": {
+        "w_hierarchy_global_z": 0.1
+      },
+      "f100_s87": {
+        "w_hierarchy_global_z": 0.2
+      },
+      "f100_s123": {
+        "w_hierarchy_global_z": 0.3
+      }
+    }
+  },
+  "reference_tree": {
+    "source": "/tmp/trials_tar/x/results/trials_fusion_confirm/scores/2022/all",
+    "npz_sha256": {
+      "f100_s13": "5015885e76e8ea9cfd9ebf22542ffab48e0875be78a8a6be3127cc48c86edf53",
+      "f100_s21": "215d70ed9772fef4e87da298fe44608245a7ef92c6c2e4ddf2447cff23baea0c",
+      "f100_s42": "986cd9b8ef62fea4fe9c37377e2c766a438ba4a3acd3ba9ffc8cca8baccda036",
+      "f100_s87": "f549dea1be0fa2be17ec94e9b30d1de21c0171197b03b593b31298246c66a4b5",
+      "f100_s123": "814c533814969cef8b53855070b6f3a4096507d1f1de59c725bc3a3d4ddbd6da"
+    }
+  },
+  "seconds": 11.3,
+  "finished_utc": "2026-10-29T11:16:02Z"
+}

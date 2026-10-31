@@ -1,0 +1,56 @@
+{
+  "disease_exact_both": {
+    "n_patients": 60,
+    "n_without_descriptors": 2,
+    "patients_without_descriptors": [
+      "2021_53",
+      "2021_67"
+    ],
+    "rule_for_them": "control rule (random 34% window for both tiers)"
+  },
+  "disease_exact_ineligible": {
+    "n_patients": 60,
+    "n_without_descriptors": 2,
+    "patients_without_descriptors": [
+      "2021_53",
+      "2021_67"
+    ],
+    "rule_for_them": "control rule (random 34% window for both tiers)"
+  },
+  "disease_exact_not_relevant": {
+    "n_patients": 60,
+    "n_without_descriptors": 2,
+    "patients_without_descriptors": [
+      "2021_53",
+      "2021_67"
+    ],
+    "rule_for_them": "control rule (random 34% window for both tiers)"
+  },
+  "disease_hierarchy_both": {
+    "n_patients": 60,
+    "n_without_descriptors": 2,
+    "patients_without_descriptors": [
+      "2021_53",
+      "2021_67"
+    ],
+    "rule_for_them": "control rule (random 34% window for both tiers)"
+  },
+  "disease_hierarchy_ineligible": {
+    "n_patients": 60,
+    "n_without_descriptors": 2,
+    "patients_without_descriptors": [
+      "2021_53",
+      "2021_67"
+    ],
+    "rule_for_them": "control rule (random 34% window for both tiers)"
+  },
+  "disease_hierarchy_not_relevant": {
+    "n_patients": 60,
+    "n_without_descriptors": 2,
+    "patients_without_descriptors": [
+      "2021_53",
+      "2021_67"
+    ],
+    "rule_for_them": "control rule (random 34% window for both tiers)"
+  }
+}
