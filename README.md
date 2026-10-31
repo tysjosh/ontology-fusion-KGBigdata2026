@@ -10,7 +10,7 @@ The fused score of a pair is `(1 − w)·z(text) + w·z(φ)`, where `z` standard
 What is confirmatory and what is not:
 
 - **Confirmatory**: the analyses pre-specified in `protocols/protocol_go_ppi_fusion.md` and `protocols/protocol_trials_fusion.md`, pinned by sha256 before any confirmatory test scoring. They were not registered on a public registry (`docs/PROTOCOL_MAPPING.md` (c)).
-- **Post hoc**: trial MRR and Recall@10, other zero-shot scorers (BM25, MedCPT, S-PubMedBERT, ESM-2), ontology-only ranking, and fusion over encoders trained with ontology-guided negatives. Every post hoc output file carries `"post_hoc": true`.
+- **Post hoc**: trial MRR and Recall@10, other zero-shot scorers (BM25, MedCPT bi-encoder and cross-encoder, S-PubMedBERT, ESM-2), ontology-only ranking, and fusion over encoders trained with ontology-guided negatives. Every post hoc output file carries `"post_hoc": true`.
 - **Exploratory, before the protocols**: the 208-variant validation-only search that chose the protein fusion form (`docs/SPLITS_AND_SELECTION.md` C).
 
 Documentation:
@@ -89,6 +89,7 @@ Extract the archive so that its `m3_baselines/` and `cdclres_fusion/` trees sit 
   It writes `results/trials_rank_extra/trials_rank_extra.json` (byte-identical to the shipped file).
 - Proteins, confirmed MPNet rows: `.venv/bin/python scripts/go_ppi_fusion_confirm/analyze.py --pins protocols/pins/go_ppi/pins_r3.json --scores <go_ppi scores> --out /tmp/analysis.json --report /tmp/report.md`, where `<go_ppi scores>` holds the confirmed protein score export (zero-shot and φ arrays are in the archive under `m3_baselines/_inputs/go_ppi/scores/`; the trained-model arrays are part of the confirmed protein archive available on the same terms).
 - Other scorers (Tables II–III, §-rows): `scripts/m3_baselines/trials_run.py --baseline {bm25,medcpt,spubmedbert}` and `scripts/m3_baselines/goppi_run.py --baseline {bm25,medcpt,spubmedbert,esm2_150m}`; to re-encode from scratch, `scripts/m3_baselines/setup_inputs.py`, `bm25.py`, `encode.py --model <m> --domain {trials,goppi}` (downloads the models listed below).
+- MedCPT cross-encoder (Table III, §-rows): `zsh scripts/m3_baselines/medcpt_ce_queue.sh` (runs with `HF_HUB_OFFLINE=1`, so download the model first) scores every judged validation and test pool pair with the cross-encoder in resumable blocks (`scripts/m3_baselines/medcpt_ce_score.py`, cache under `results/m3_baselines/cache/medcpt_ce_trials/`), then runs `scripts/m3_baselines/medcpt_ce_run.py`, which writes `results/m3_baselines/medcpt_ce_trec2022/` and `results/m3_baselines/medcpt_ce_trec2021cv/` through the unchanged `trials_run.py` design. Needs the inputs from `setup_inputs.py` and the model below.
 - Ontology-only rows: `scripts/ontology_only/trials.py` and `scripts/ontology_only/proteins.py`, then the summary commands above.
 - Ontology-guided-negative encoders (§-rows, last row of Table IV): `scripts/cdclres_fusion/gate.py`, `score_trials.py`, `score_proteins.py`, `analyze_trials.py`, `analyze_proteins.py` (the scoring steps need the encoder checkpoints, available on the same terms as the archive).
 
@@ -126,6 +127,7 @@ Models are downloaded from the Hugging Face Hub under their own licences, at the
 
 - `sentence-transformers/all-mpnet-base-v2` @ `e8c3b32edf5434bc2275fc9bab85f82640a19130` (text model of the confirmatory runs)
 - `ncbi/MedCPT-Query-Encoder` @ `d83a36cc6b8e3a5c5e9d9d6ba156808c1643dcbc`, `ncbi/MedCPT-Article-Encoder` @ `d05a736da4bb84ee4057b7f7999485be6ed85465`
+- `ncbi/MedCPT-Cross-Encoder` @ `71caf65d4927987813984f54c284405a13fcca49` (trial re-ranker; registered in `MODELS` by `scripts/m3_baselines/medcpt_ce_score.py`)
 - `pritamdeka/S-PubMedBert-MS-MARCO` @ `96786c7024f95c5aac7f2b9a18086c7b97b23036`
 - `facebook/esm2_t30_150M_UR50D` @ `a695f6045e2e32885fa60af20c13cb35398ce30c`
 

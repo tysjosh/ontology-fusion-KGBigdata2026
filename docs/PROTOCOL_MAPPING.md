@@ -56,7 +56,7 @@ Paper labels are the LaTeX labels of the submitted source. Result keys are JSON 
 | `tab:trials` "Ontology only" | MeSH φ alone (w = 1) | none | post hoc | `results/ontology_only/<trec2022|trec2021cv>/analysis.json` → `levels` |
 | `tab:trials` random-window and MeSH-negative rows, last row of `tab:controls`, `sec:ontoneg` | fusion over encoders trained with ontology-guided negatives (TREC-CT 2022 only) | none | post hoc | `results/cdclres_fusion/summary.json` → `domains.trials`; `results/cdclres_fusion/_analysis/trials_trec2022.json` → `coprimary`, `contrasts_vs_randwin` |
 | `tab:cohorts` (trial rows) | patients / pairs per cohort | trials protocol §3 | design | `docs/SPLITS_AND_SELECTION.md` B |
-| <!-- MEDCPT_CE_ROW: filled by the release finalization step --> | | | | |
+| `tab:trials` §-rows "MedCPT cross-encoder" | MedCPT cross-encoder (zero-shot re-ranker) with and without MeSH fusion | none | post hoc (P5) | `results/m3_baselines/medcpt_ce_<trec2022|trec2021cv>/analysis.json` → `metrics.<m>`; selected weights in `scores/<2022/all|2021/fold_k>/selected_w.json` |
 
 ### Figures and method
 
@@ -104,7 +104,7 @@ Other §10 deviation rows (replication population Bclean as primary, C2 and C5 s
 | P2 | 2026-10-29 (runs 03:56–07:04 UTC) | Other zero-shot scorers: BM25, MedCPT bi-encoder, S-PubMedBERT (both domains), ESM-2 150M (proteins), each with and without fusion, with the confirmed fusion, weight-selection and bootstrap code | Reviewer request for stronger text baselines | `results/m3_baselines/` |
 | P3 | 2026-10-29 (summary 12:07 UTC) | Fusion over encoders trained with ontology-guided negatives (random-window, MeSH-negative and GO-negative encoders from a separate training study) | Whether fusion still adds when the ontology already chose the training negatives | `results/cdclres_fusion/` |
 | P4 | 2026-10-30 (18:01 UTC) | Ontology-only ranking (φ alone, w = 1) | Whether the ontology alone can rank candidates | `results/ontology_only/` |
-| P5 | (filled by the release finalization step) | MedCPT cross-encoder | Stronger trial text baseline | (added by the finalization step) |
+| P5 | 2026-10-31 (scoring 01:50–02:53 UTC, analysis 02:53 UTC) | MedCPT cross-encoder (`ncbi/MedCPT-Cross-Encoder`, input [patient, trial title and text], 512 tokens) scoring every judged TREC-CT validation and test pool pair, with and without MeSH fusion, through the unchanged other-scorer trials design (weight grid, validation nDCG@10 selection, query bootstrap, single test evaluation) | Reviewer request for a stronger trial text baseline than the bi-encoders | `results/m3_baselines/medcpt_ce_trec2022/`, `results/m3_baselines/medcpt_ce_trec2021cv/` |
 
 Every post hoc result file carries `"post_hoc": true` and a label. The paper marks post hoc metrics with † and post hoc scorers and encoders with §.
 
