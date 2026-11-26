@@ -1,0 +1,682 @@
+{
+  "label": "POST HOC: reviewer-requested negation-aware patient MeSH extraction; not preregistered; descriptive",
+  "post_hoc": true,
+  "plan": "results/camera_ready/plan_exp17_negation.md",
+  "created_utc": "2026-11-15T17:06:55Z",
+  "seconds": 44.9,
+  "gates": {
+    "1_extractor_reproduces_stored_patient_sets": true,
+    "2_span_extractor_equals_study_extractor": true,
+    "3_phi_recomputed_equals_stored": true,
+    "4_analysis_reproduces_confirmatory": true
+  },
+  "extraction": {
+    "n_topics": 125,
+    "n_descriptors_stored": 1036,
+    "n_descriptors_dropped": 81,
+    "n_topics_affected": 52,
+    "dropped_by_topic": {
+      "2021_2": [
+        "Coronary Artery Disease"
+      ],
+      "2021_4": [
+        "Biopsy",
+        "Spinal Puncture"
+      ],
+      "2021_5": [
+        "Chest Pain"
+      ],
+      "2021_8": [
+        "Splenomegaly"
+      ],
+      "2021_13": [
+        "Urethral Stricture"
+      ],
+      "2021_16": [
+        "Hypotension",
+        "Mitral Valve Insufficiency"
+      ],
+      "2021_18": [
+        "Residual Volume"
+      ],
+      "2021_19": [
+        "Chest Pain"
+      ],
+      "2021_21": [
+        "Hypersensitivity",
+        "Pancreatitis"
+      ],
+      "2021_23": [
+        "Nebulizers and Vaporizers"
+      ],
+      "2021_24": [
+        "Esterases"
+      ],
+      "2021_27": [
+        "Ascites",
+        "Edema",
+        "Carcinoma, Hepatocellular",
+        "Liver Diseases, Alcoholic",
+        "Biopsy"
+      ],
+      "2021_29": [
+        "Nausea"
+      ],
+      "2021_30": [
+        "Hirsutism"
+      ],
+      "2021_33": [
+        "Hypersensitivity",
+        "Smoke"
+      ],
+      "2021_34": [
+        "Smoke"
+      ],
+      "2021_38": [
+        "Smoke",
+        "Illicit Drugs"
+      ],
+      "2021_42": [
+        "Back Pain",
+        "Dyspnea",
+        "Abdominal Pain",
+        "Arthralgia",
+        "Chills",
+        "Physical Examination"
+      ],
+      "2021_45": [
+        "Drug Hypersensitivity",
+        "Splenomegaly"
+      ],
+      "2021_46": [
+        "Vaccination"
+      ],
+      "2021_47": [
+        "Dyspnea"
+      ],
+      "2021_49": [
+        "Estrogens"
+      ],
+      "2021_51": [
+        "Blood Culture"
+      ],
+      "2021_52": [
+        "Occult Blood"
+      ],
+      "2021_57": [
+        "Hypersensitivity",
+        "Pregnancy Tests",
+        "Smoke"
+      ],
+      "2021_60": [
+        "Esterases"
+      ],
+      "2021_61": [
+        "Smoke"
+      ],
+      "2021_62": [
+        "Heart Disease Risk Factors"
+      ],
+      "2021_63": [
+        "Smoke"
+      ],
+      "2021_64": [
+        "Ascites",
+        "Edema",
+        "Carcinoma, Hepatocellular",
+        "Liver Diseases, Alcoholic",
+        "Biopsy"
+      ],
+      "2021_66": [
+        "Smoke"
+      ],
+      "2021_67": [
+        "Contraception"
+      ],
+      "2021_69": [
+        "Hypersensitivity"
+      ],
+      "2021_70": [
+        "Smoke"
+      ],
+      "2021_71": [
+        "Smoke"
+      ],
+      "2021_72": [
+        "Smoke",
+        "Illicit Drugs"
+      ],
+      "2021_75": [
+        "Dementia",
+        "Smoke",
+        "Illicit Drugs"
+      ],
+      "2022_5": [
+        "Edema",
+        "Craniocerebral Trauma"
+      ],
+      "2022_9": [
+        "Smoke"
+      ],
+      "2022_10": [
+        "Smoke",
+        "Illicit Drugs"
+      ],
+      "2022_12": [
+        "Illicit Drugs"
+      ],
+      "2022_14": [
+        "Wounds and Injuries"
+      ],
+      "2022_15": [
+        "Proteins",
+        "Dystrophin"
+      ],
+      "2022_20": [
+        "Smoke"
+      ],
+      "2022_22": [
+        "Vital Signs"
+      ],
+      "2022_23": [
+        "Heartburn"
+      ],
+      "2022_29": [
+        "Wounds and Injuries"
+      ],
+      "2022_32": [
+        "Hypersensitivity",
+        "Contraception",
+        "Smoke"
+      ],
+      "2022_34": [
+        "Smoke"
+      ],
+      "2022_38": [
+        "Smoke"
+      ],
+      "2022_46": [
+        "Lymphadenopathy"
+      ],
+      "2022_47": [
+        "Smoke"
+      ]
+    }
+  },
+  "pairs_with_changed_phi": {
+    "2022/all": {
+      "validation_phi_hierarchy": {
+        "changed_pairs": 1831
+      },
+      "validation_phi_exact": {
+        "changed_pairs": 1117
+      },
+      "validation_phi_shuffled": {
+        "changed_pairs": 1993
+      },
+      "test_phi_hierarchy": {
+        "changed_pairs": 8274
+      },
+      "test_phi_exact": {
+        "changed_pairs": 2060
+      },
+      "test_phi_shuffled": {
+        "changed_pairs": 8939
+      }
+    },
+    "2021/fold_0": {
+      "validation_phi_hierarchy": {
+        "changed_pairs": 1342
+      },
+      "validation_phi_exact": {
+        "changed_pairs": 1047
+      },
+      "validation_phi_shuffled": {
+        "changed_pairs": 1101
+      },
+      "test_phi_hierarchy": {
+        "changed_pairs": 4431
+      },
+      "test_phi_exact": {
+        "changed_pairs": 1039
+      },
+      "test_phi_shuffled": {
+        "changed_pairs": 4459
+      }
+    },
+    "2021/fold_1": {
+      "validation_phi_hierarchy": {
+        "changed_pairs": 1324
+      },
+      "validation_phi_exact": {
+        "changed_pairs": 561
+      },
+      "validation_phi_shuffled": {
+        "changed_pairs": 1502
+      },
+      "test_phi_hierarchy": {
+        "changed_pairs": 2450
+      },
+      "test_phi_exact": {
+        "changed_pairs": 1503
+      },
+      "test_phi_shuffled": {
+        "changed_pairs": 2239
+      }
+    },
+    "2021/fold_2": {
+      "validation_phi_hierarchy": {
+        "changed_pairs": 2009
+      },
+      "validation_phi_exact": {
+        "changed_pairs": 1076
+      },
+      "validation_phi_shuffled": {
+        "changed_pairs": 2106
+      },
+      "test_phi_hierarchy": {
+        "changed_pairs": 3037
+      },
+      "test_phi_exact": {
+        "changed_pairs": 890
+      },
+      "test_phi_shuffled": {
+        "changed_pairs": 3006
+      }
+    },
+    "2021/fold_3": {
+      "validation_phi_hierarchy": {
+        "changed_pairs": 1139
+      },
+      "validation_phi_exact": {
+        "changed_pairs": 403
+      },
+      "validation_phi_shuffled": {
+        "changed_pairs": 624
+      },
+      "test_phi_hierarchy": {
+        "changed_pairs": 4106
+      },
+      "test_phi_exact": {
+        "changed_pairs": 1572
+      },
+      "test_phi_shuffled": {
+        "changed_pairs": 4278
+      }
+    },
+    "2021/fold_4": {
+      "validation_phi_hierarchy": {
+        "changed_pairs": 1521
+      },
+      "validation_phi_exact": {
+        "changed_pairs": 530
+      },
+      "validation_phi_shuffled": {
+        "changed_pairs": 1689
+      },
+      "test_phi_hierarchy": {
+        "changed_pairs": 2056
+      },
+      "test_phi_exact": {
+        "changed_pairs": 559
+      },
+      "test_phi_shuffled": {
+        "changed_pairs": 1965
+      }
+    }
+  },
+  "selected_w_hierarchy_global_z": {
+    "2022/all": {
+      "f10_s42": 0.3,
+      "f10_s13": 0.0,
+      "f10_s21": 0.4,
+      "f25_s42": 0.3,
+      "f25_s13": 0.2,
+      "f25_s21": 0.0,
+      "f25_s87": 0.2,
+      "f25_s123": 0.0,
+      "f50_s42": 0.3,
+      "f50_s13": 0.0,
+      "f50_s21": 0.4,
+      "f75_s42": 0.4,
+      "f75_s13": 0.0,
+      "f75_s21": 0.3,
+      "f100_s42": 0.3,
+      "f100_s13": 0.5,
+      "f100_s21": 0.4,
+      "f100_s87": 0.3,
+      "f100_s123": 0.3,
+      "zeroshot": 0.2
+    },
+    "2021/fold_0": {
+      "s13": 0.1,
+      "s21": 0.1,
+      "s42": 0.3,
+      "zeroshot": 0.0
+    },
+    "2021/fold_1": {
+      "s13": 0.1,
+      "s21": 0.1,
+      "s42": 0.0,
+      "zeroshot": 0.2
+    },
+    "2021/fold_2": {
+      "s13": 0.4,
+      "s21": 0.3,
+      "s42": 0.3,
+      "zeroshot": 0.0
+    },
+    "2021/fold_3": {
+      "s13": 0.0,
+      "s21": 0.0,
+      "s42": 0.4,
+      "zeroshot": 0.1
+    },
+    "2021/fold_4": {
+      "s13": 0.1,
+      "s21": 0.1,
+      "s42": 0.1,
+      "zeroshot": 0.2
+    }
+  },
+  "confirmatory": {
+    "2022/trained": {
+      "pooled": {
+        "point": 0.008130328340083865,
+        "ci95": [
+          0.0038075551940810626,
+          0.01353139312587327
+        ]
+      },
+      "hard": {
+        "point": 0.0014160483597986133,
+        "ci95": [
+          -0.004722786446150263,
+          0.0068691542314476
+        ]
+      },
+      "g1g0": {
+        "point": 0.008914254886719559,
+        "ci95": [
+          0.004452300993300514,
+          0.014645986929184732
+        ]
+      },
+      "ap": {
+        "point": 0.011675039035469879,
+        "ci95": [
+          0.0046902608279675755,
+          0.020037333149295067
+        ]
+      },
+      "ndcg10": {
+        "point": 0.016017840068386004,
+        "ci95": [
+          0.002590303199218841,
+          0.031689403477053575
+        ]
+      }
+    },
+    "2022/zeroshot": {
+      "pooled": {
+        "point": 0.01188220529262365,
+        "ci95": [
+          0.005674551890669736,
+          0.018791301459451105
+        ]
+      },
+      "hard": {
+        "point": 0.002281112775049361,
+        "ci95": [
+          -0.011059731330549336,
+          0.013977120005670798
+        ]
+      },
+      "g1g0": {
+        "point": 0.007310673696426121,
+        "ci95": [
+          -0.0009417670989625918,
+          0.014716759606035898
+        ]
+      },
+      "ap": {
+        "point": 0.011132608814929754,
+        "ci95": [
+          0.0019646778291907588,
+          0.02022245649595865
+        ]
+      },
+      "ndcg10": {
+        "point": -0.007637582895988672,
+        "ci95": [
+          -0.03383678079057793,
+          0.017789064456337055
+        ]
+      }
+    },
+    "2021/trained": {
+      "pooled": {
+        "point": 0.011979894477719223,
+        "ci95": [
+          0.006713617911015339,
+          0.018115901298153058
+        ]
+      },
+      "hard": {
+        "point": 0.007169389373091981,
+        "ci95": [
+          0.0017632710853325657,
+          0.013219542972870741
+        ]
+      },
+      "g1g0": {
+        "point": 0.011668262573515878,
+        "ci95": [
+          0.006107860761918375,
+          0.018375798774729026
+        ]
+      },
+      "ap": {
+        "point": 0.012492111292121149,
+        "ci95": [
+          0.005308025930905967,
+          0.020615501545997863
+        ]
+      },
+      "ndcg10": {
+        "point": 0.010102399438715486,
+        "ci95": [
+          -0.009308054829107189,
+          0.027973014703506462
+        ]
+      }
+    },
+    "2021/zeroshot": {
+      "pooled": {
+        "point": 0.003504362733884784,
+        "ci95": [
+          0.001609881490124723,
+          0.005709473011312379
+        ]
+      },
+      "hard": {
+        "point": 0.004217381324757976,
+        "ci95": [
+          0.0014529318553354648,
+          0.007365769544877488
+        ]
+      },
+      "g1g0": {
+        "point": 0.001752727558682651,
+        "ci95": [
+          0.000755747260076927,
+          0.002805008120853789
+        ]
+      },
+      "ap": {
+        "point": 0.002149020843901643,
+        "ci95": [
+          -0.0007006882361938482,
+          0.004974067305035792
+        ]
+      },
+      "ndcg10": {
+        "point": -0.004860501097366906,
+        "ci95": [
+          -0.014281280355628676,
+          0.0038147308923454897
+        ]
+      }
+    }
+  },
+  "negation": {
+    "2022/trained": {
+      "pooled": {
+        "point": 0.013810793879160595,
+        "ci95": [
+          0.005683336664059543,
+          0.023444076579231407
+        ]
+      },
+      "hard": {
+        "point": -0.002288427575772713,
+        "ci95": [
+          -0.01517813503941275,
+          0.008270885368900308
+        ]
+      },
+      "g1g0": {
+        "point": 0.01677918016093494,
+        "ci95": [
+          0.008854664226310411,
+          0.026251322370136453
+        ]
+      },
+      "ap": {
+        "point": 0.01756727858492556,
+        "ci95": [
+          0.0046629810850913975,
+          0.03125905167929005
+        ]
+      },
+      "ndcg10": {
+        "point": 0.015070089176676824,
+        "ci95": [
+          -0.01133591821575931,
+          0.04105066967958407
+        ]
+      }
+    },
+    "2022/zeroshot": {
+      "pooled": {
+        "point": 0.011408412575810973,
+        "ci95": [
+          0.0054536512748261535,
+          0.01807575201489776
+        ]
+      },
+      "hard": {
+        "point": 0.002348121316750442,
+        "ci95": [
+          -0.01074148912721487,
+          0.013649260828961396
+        ]
+      },
+      "g1g0": {
+        "point": 0.007234574980883278,
+        "ci95": [
+          -0.0011510403544521377,
+          0.014661735930605603
+        ]
+      },
+      "ap": {
+        "point": 0.011068731298700537,
+        "ci95": [
+          0.0017927863614578094,
+          0.020184204666775885
+        ]
+      },
+      "ndcg10": {
+        "point": -0.0049714911905482575,
+        "ci95": [
+          -0.03120184963254756,
+          0.020265164721978212
+        ]
+      }
+    },
+    "2021/trained": {
+      "pooled": {
+        "point": 0.012751126100370555,
+        "ci95": [
+          0.007522621501647683,
+          0.018438542725339367
+        ]
+      },
+      "hard": {
+        "point": 0.006643681033335341,
+        "ci95": [
+          0.0010233905263971642,
+          0.012073731654326963
+        ]
+      },
+      "g1g0": {
+        "point": 0.013028591563814921,
+        "ci95": [
+          0.007436047132508227,
+          0.019588317890709986
+        ]
+      },
+      "ap": {
+        "point": 0.012811945314189567,
+        "ci95": [
+          0.005100472514023002,
+          0.02172735998272196
+        ]
+      },
+      "ndcg10": {
+        "point": 0.010110459125068954,
+        "ci95": [
+          -0.01234571229382784,
+          0.03187513369903365
+        ]
+      }
+    },
+    "2021/zeroshot": {
+      "pooled": {
+        "point": 0.00664543901753585,
+        "ci95": [
+          0.003979598667971786,
+          0.009589710350912552
+        ]
+      },
+      "hard": {
+        "point": 0.004809976076545142,
+        "ci95": [
+          -0.0011180097617467626,
+          0.010580022784328486
+        ]
+      },
+      "g1g0": {
+        "point": 0.004069282877429109,
+        "ci95": [
+          0.0015359994804788712,
+          0.006787593338944045
+        ]
+      },
+      "ap": {
+        "point": 0.0035098516755773033,
+        "ci95": [
+          -0.0007277167771555652,
+          0.007668295923756693
+        ]
+      },
+      "ndcg10": {
+        "point": -0.007168879307028693,
+        "ci95": [
+          -0.024511733742314905,
+          0.007444057888077889
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "label": "POST HOC: reviewer-requested computing-cost measurement; descriptive",
+  "post_hoc": true,
+  "created_utc": "2026-11-15T16:51:52Z",
+  "machine": {
+    "platform": "macOS-15.3.2-arm64-arm-64bit-Mach-O",
+    "processor": "arm",
+    "cpus": 8,
+    "python": "3.13.5"
+  },
+  "reps": 3,
+  "domains": {
+    "proteins": {
+      "file": "proteins, published split, test (masked text, as in the paper)",
+      "n_pairs": 22341,
+      "n_queries": 1396,
+      "trained_checkpoint": "cohort A f100_s42",
+      "offline_seconds": {
+        "load_go_indexes_pruned_and_unpruned_with_closures_and_ic": 5.077125833951868
+      },
+      "online_seconds": {
+        "text_zero_shot_cosine": 0.027156125055626035,
+        "text_trained_head": 0.01273745798971504,
+        "phi_exact_overlap": 0.02362029196228832,
+        "phi_simgic": 0.02372575004119426,
+        "standardize_and_fuse": 0.0010335419792681932
+      },
+      "n_distinct_proteins": 3014,
+      "online_seconds_encode_mpnet": {
+        "sample_texts": 256,
+        "seconds_per_text": 0.03697929313284476,
+        "distinct_texts_in_file": 3014,
+        "est_seconds_all_texts": 111.4555895023941,
+        "est_ms_per_pair_amortized": 4.988836198128737
+      },
+      "cold_first_pass_seconds": {
+        "phi_exact_overlap": 0.35031745804008096,
+        "phi_simgic": 0.28328629105817527
+      },
+      "per_pair_microseconds": {
+        "text_zero_shot_cosine": 1.2155286269919,
+        "text_trained_head": 0.5701382207472826,
+        "phi_exact_overlap": 1.0572620725253266,
+        "phi_simgic": 1.0619824556284079,
+        "standardize_and_fuse": 0.04626211804611222
+      },
+      "fusion_overhead_vs_text_scoring": {
+        "phi_exact_overlap": 1.9355379983559864,
+        "phi_simgic": 1.943817364536514
+      },
+      "fusion_overhead_vs_text_scoring_cold_phi": {
+        "phi_exact_overlap": 27.58407527648376,
+        "phi_simgic": 22.321552170536677
+      },
+      "fusion_overhead_vs_encode_plus_text_cold_phi": {
+        "phi_exact_overlap": 0.003152025419240574,
+        "phi_simgic": 0.00255067821317971
+      }
+    },
+    "trials": {
+      "file": "TREC-CT 2022, test",
+      "trained_checkpoint": "cohort 2022 f100_s21",
+      "n_pairs": 35394,
+      "n_queries": 50,
+      "offline_seconds": {
+        "build_or_load_mesh_index_and_matchers": 0.10919008299242705
+      },
+      "online_seconds": {
+        "text_zero_shot_cosine": 0.06355762504972517,
+        "text_trained_head": 0.035815667011775076,
+        "phi_hierarchy_credited": 0.02596795791760087,
+        "phi_exact": 0.026075499947182834,
+        "standardize_and_fuse": 6.608304101973772e-05
+      },
+      "n_distinct_texts": 26627,
+      "online_seconds_encode_mpnet": {
+        "sample_texts": 256,
+        "seconds_per_text": 0.12065526530113857,
+        "distinct_texts_in_file": 26627,
+        "est_seconds_all_texts": 3212.6877491734167,
+        "est_ms_per_pair_amortized": 90.76927584261222
+      },
+      "cold_first_pass_seconds": {
+        "phi_hierarchy_credited": 0.7975252909818664,
+        "phi_exact": 0.03978274995461106
+      },
+      "per_pair_microseconds": {
+        "text_zero_shot_cosine": 1.7957174958954958,
+        "text_trained_head": 1.0119135167478972,
+        "phi_hierarchy_credited": 0.733682486229329,
+        "phi_exact": 0.736720911656858,
+        "standardize_and_fuse": 0.0018670690235559056
+      },
+      "fusion_overhead_vs_text_scoring": {
+        "phi_hierarchy_credited": 0.726889742136072,
+        "phi_exact": 0.7298923954036102
+      },
+      "fusion_overhead_vs_text_scoring_cold_phi": {
+        "phi_hierarchy_credited": 22.269343015744003,
+        "phi_exact": 1.1126089870818194
+      },
+      "fusion_overhead_vs_encode_plus_text_cold_phi": {
+        "phi_hierarchy_credited": 0.00024826019354780727,
+        "phi_exact": 1.2403442808379324e-05
+      }
+    }
+  },
+  "gates": {
+    "proteins/pair_order": true,
+    "proteins/checkpoint_sha": true,
+    "proteins/zero_shot_equals_stored": true,
+    "proteins/trained_equals_stored": true,
+    "proteins/phi_exact_equals_stored": true,
+    "proteins/phi_simgic_equals_stored": true,
+    "trials/checkpoint_sha": true,
+    "trials/pair_order": true,
+    "trials/zero_shot_equals_stored": true,
+    "trials/trained_equals_stored": true,
+    "trials/phi_hierarchy_equals_stored": true,
+    "trials/phi_exact_equals_stored": true
+  }
+}

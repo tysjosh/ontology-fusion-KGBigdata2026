@@ -31,6 +31,7 @@ Documentation:
 | `scripts/m3_baselines/` | post hoc zero-shot scorers |
 | `scripts/ontology_only/` | post hoc ontology-only ranking |
 | `scripts/cdclres_fusion/` | post hoc fusion over encoders trained with ontology-guided negatives |
+| `scripts/camera_ready/` | reviewer-requested post hoc sensitivity and cost analyses (Experiments 15–19) |
 | `scripts/evaluate_publication_fusion.py`, `scripts/run_learning_curve_point.py` | shared text scoring and the training runner |
 | `config/` | the two pinned training configurations |
 | `protocols/` | both protocols with their §9 amendments, the pinned trials text (`pinned/`), all pins revisions (`pins/`), and the study reports cited by the protocols (`supporting/`) |
@@ -92,6 +93,7 @@ Extract the archive so that its `m3_baselines/` and `cdclres_fusion/` trees sit 
 - MedCPT cross-encoder (Table III, §-rows): `zsh scripts/m3_baselines/medcpt_ce_queue.sh` (runs with `HF_HUB_OFFLINE=1`, so download the model first) scores every judged validation and test pool pair with the cross-encoder in resumable blocks (`scripts/m3_baselines/medcpt_ce_score.py`, cache under `results/m3_baselines/cache/medcpt_ce_trials/`), then runs `scripts/m3_baselines/medcpt_ce_run.py`, which writes `results/m3_baselines/medcpt_ce_trec2022/` and `results/m3_baselines/medcpt_ce_trec2021cv/` through the unchanged `trials_run.py` design. Needs the inputs from `setup_inputs.py` and the model below.
 - Ontology-only rows: `scripts/ontology_only/trials.py` and `scripts/ontology_only/proteins.py`, then the summary commands above.
 - Ontology-guided-negative encoders (§-rows, last row of Table IV): `scripts/cdclres_fusion/gate.py`, `score_trials.py`, `score_proteins.py`, `analyze_trials.py`, `analyze_proteins.py` (the scoring steps need the encoder checkpoints, available on the same terms as the archive).
+- Reviewer-requested post hoc analyses (Experiments 15–19): scripts are in `scripts/camera_ready/`; plans and compact outputs are in `results/camera_ready/`. The full-grid and negation analyses need the confirmed TREC per-pair scores; the timing and protein analyses need their documented input files and cached embeddings. Each script documents its inputs and command line.
 
 ### Confirmatory pipeline from raw data
 
