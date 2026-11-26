@@ -12,8 +12,8 @@ TREC-CT 2022 (35,394 pairs), with the study's own scoring functions:
 Each online step is repeated 3 times and the median is reported.
 
 Usage:
-    PYTHONHASHSEED=0 HF_HUB_OFFLINE=1 .venv/bin/python scripts/camera_ready/timing.py \
-        --out results/camera_ready/timing
+    PYTHONHASHSEED=0 HF_HUB_OFFLINE=1 .venv/bin/python scripts/additional_experiments/timing.py \
+        --out results/additional_experiments/timing
 """
 from __future__ import annotations
 
@@ -98,8 +98,8 @@ def encode_cost(texts, n_pairs, n_distinct):
             "est_ms_per_pair_amortized": 1000 * per * n_distinct / n_pairs}
 
 
-GO_STORED = ROOT / "results/camera_ready/_inputs/goppi_confirm/results/go_ppi_fusion_confirm"
-TR_STORED = ROOT / "results/camera_ready/_inputs/trials_confirm/results/trials_fusion_confirm"
+GO_STORED = ROOT / "results/additional_experiments/_inputs/goppi_confirm/results/go_ppi_fusion_confirm"
+TR_STORED = ROOT / "results/additional_experiments/_inputs/trials_confirm/results/trials_fusion_confirm"
 
 
 def gate(name, ok, detail=""):

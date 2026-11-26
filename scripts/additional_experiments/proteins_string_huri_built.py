@@ -1,14 +1,14 @@
 """Camera-ready reviewer request (R1): a STRING-labelled cohort built like the HuRI cohort.
 
 POST HOC, reviewer-requested; descriptive. The plan, fixed before running, is
-results/camera_ready/plan_exp19_string_huri_built.md.
+results/additional_experiments/plan_exp19_string_huri_built.md.
 
 The study's HuRI cohort builder is run with one change: grade 2 is an established STRING
 interaction instead of a HuRI interaction. Scored exactly as the HuRI cohort.
 
 Usage:
-    PYTHONHASHSEED=0 .venv/bin/python scripts/camera_ready/proteins_string_huri_built.py \
-        --out results/camera_ready/proteins_string_huri_built
+    PYTHONHASHSEED=0 .venv/bin/python scripts/additional_experiments/proteins_string_huri_built.py \
+        --out results/additional_experiments/proteins_string_huri_built
 """
 from __future__ import annotations
 
@@ -29,8 +29,8 @@ sys.path.insert(0, str(ROOT))
 from go_ppi_domain import fusion_confirm as fc  # noqa: E402
 
 LABEL = "POST HOC: reviewer-requested STRING-labelled cohort built like the HuRI cohort; descriptive"
-GO = ROOT / "results/camera_ready/_inputs/goppi_confirm/results/go_ppi_fusion_confirm"
-HURI_STORED = ROOT / "results/camera_ready/_inputs/goppi_confirm/preprocess/go_ppi_fusion_confirm/huri/test.jsonl"
+GO = ROOT / "results/additional_experiments/_inputs/goppi_confirm/results/go_ppi_fusion_confirm"
+HURI_STORED = ROOT / "results/additional_experiments/_inputs/goppi_confirm/preprocess/go_ppi_fusion_confirm/huri/test.jsonl"
 PINS = ROOT / "results/go_ppi_fusion_confirm/pins_r3.json"
 CONF = ROOT / "results/go_ppi_fusion_confirm/analysis.json"
 CHUNKS = ROOT / "results/go_ppi_fusion_confirm/prepared_embeddings/go_ppi_masked"
@@ -216,7 +216,7 @@ def main() -> int:
     pub = {k: {mm: {x: conf["A"][k]["estimates"][ARM][mm][x] for x in ("point", "ci95")} for mm in OUT_METRICS}
            for k in ("trained", "zeroshot")}
     shutil.rmtree(work)
-    out = {"label": LABEL, "post_hoc": True, "plan": "results/camera_ready/plan_exp19_string_huri_built.md",
+    out = {"label": LABEL, "post_hoc": True, "plan": "results/additional_experiments/plan_exp19_string_huri_built.md",
            "created_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "seconds": round(time.time() - t0, 1),
            "gates": gates, "counts": counts,
            "string_huri_built": {"estimates": en, "text_level_trained_mean": mean(lev), "text_level_zeroshot": lev["zeroshot"]},

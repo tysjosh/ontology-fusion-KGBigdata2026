@@ -1,7 +1,7 @@
 {
   "label": "POST HOC: reviewer-requested STRING-labelled cohort built like the HuRI cohort; descriptive",
   "post_hoc": true,
-  "plan": "results/camera_ready/plan_exp19_string_huri_built.md",
+  "plan": "results/additional_experiments/plan_exp19_string_huri_built.md",
   "created_utc": "2026-11-15T17:29:48Z",
   "seconds": 33.1,
   "gates": {

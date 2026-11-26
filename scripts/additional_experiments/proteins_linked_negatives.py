@@ -1,7 +1,7 @@
 """Camera-ready reviewer request (R1): protein negatives linked only by non-experimental STRING evidence.
 
 POST HOC, reviewer-requested; descriptive. The plan, fixed before running, is
-results/camera_ready/plan_exp18_textmining_negatives.md.
+results/additional_experiments/plan_exp18_textmining_negatives.md.
 
 Published-split test file (masked text, pruned GO-BP), grade-2 and grade-1 candidates
 unchanged, grade-0 candidates replaced per anchor by the same number of proteins STRING
@@ -10,8 +10,8 @@ The 19 trained published-split encoders and zero-shot MPNet score the new pairs;
 fusion uses each model's stored validation-selected weight; cohort-A bootstrap draws.
 
 Usage:
-    PYTHONHASHSEED=0 .venv/bin/python scripts/camera_ready/proteins_linked_negatives.py \
-        --out results/camera_ready/proteins_linked_negatives
+    PYTHONHASHSEED=0 .venv/bin/python scripts/additional_experiments/proteins_linked_negatives.py \
+        --out results/additional_experiments/proteins_linked_negatives
 """
 from __future__ import annotations
 
@@ -34,7 +34,7 @@ from go_ppi_domain import fusion_confirm as fc  # noqa: E402
 from go_ppi_domain.data_converter import load_protein_info  # noqa: E402
 
 LABEL = "POST HOC: reviewer-requested negatives linked only by non-experimental STRING evidence; descriptive"
-GO = ROOT / "results/camera_ready/_inputs/goppi_confirm/results/go_ppi_fusion_confirm"
+GO = ROOT / "results/additional_experiments/_inputs/goppi_confirm/results/go_ppi_fusion_confirm"
 SCORES = GO / "scores"
 PINS = ROOT / "results/go_ppi_fusion_confirm/pins_r3.json"
 CONF = ROOT / "results/go_ppi_fusion_confirm/analysis.json"
@@ -222,7 +222,7 @@ def main() -> int:
     tot = {k: sum(c[k] for c in chan.values()) for k in ("textmining_only", "database_only", "both")}
     import shutil
     shutil.rmtree(work)
-    out = {"label": LABEL, "post_hoc": True, "plan": "results/camera_ready/plan_exp18_textmining_negatives.md",
+    out = {"label": LABEL, "post_hoc": True, "plan": "results/additional_experiments/plan_exp18_textmining_negatives.md",
            "created_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "seconds": round(time.time() - t0, 1),
            "gates": gates, "n_anchors": int(len(ai.anchors)), "n_pairs": int(len(q)), "n_replaced": len(g0),
            "pool": {"median_per_anchor": int(np.median([len(pool[x]) for x in need])),

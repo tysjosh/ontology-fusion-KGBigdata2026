@@ -9,11 +9,11 @@ Only the weight grid differs. The pinned grid {0, ..., 0.5} is run first on the 
 and must reproduce the confirmatory analysis exactly; otherwise the run aborts.
 
 Usage:
-    PYTHONHASHSEED=0 .venv/bin/python scripts/camera_ready/trials_full_grid.py \
-        --scores results/camera_ready/_inputs/trials_confirm/results/trials_fusion_confirm/scores \
+    PYTHONHASHSEED=0 .venv/bin/python scripts/additional_experiments/trials_full_grid.py \
+        --scores results/additional_experiments/_inputs/trials_confirm/results/trials_fusion_confirm/scores \
         --pins results/m3_baselines/_inputs/trials/pins_r2.json \
-        --confirmatory results/camera_ready/_inputs/trials_confirm/results/trials_fusion_confirm/analysis.json \
-        --out results/camera_ready/trials_full_grid
+        --confirmatory results/additional_experiments/_inputs/trials_confirm/results/trials_fusion_confirm/analysis.json \
+        --out results/additional_experiments/trials_full_grid
 """
 from __future__ import annotations
 

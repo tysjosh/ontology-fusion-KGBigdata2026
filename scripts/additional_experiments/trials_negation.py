@@ -1,7 +1,7 @@
 """Camera-ready reviewer request (R1): patient MeSH extraction with negation handling.
 
 POST HOC, reviewer-requested; descriptive. The plan, fixed before running, is
-results/camera_ready/plan_exp17_negation.md.
+results/additional_experiments/plan_exp17_negation.md.
 
 Only the patient MeSH descriptor sets change: a descriptor is dropped when every mention
 lies in a NegEx-style negation scope. Text scores, trial descriptors, models, splits,
@@ -9,11 +9,11 @@ fusion, weight grid, selection rule, shuffle mappings and bootstrap are the conf
 ones, run through the confirmatory code unchanged.
 
 Usage:
-    PYTHONHASHSEED=0 .venv/bin/python scripts/camera_ready/trials_negation.py \
-        --scores results/camera_ready/_inputs/trials_confirm/results/trials_fusion_confirm/scores \
+    PYTHONHASHSEED=0 .venv/bin/python scripts/additional_experiments/trials_negation.py \
+        --scores results/additional_experiments/_inputs/trials_confirm/results/trials_fusion_confirm/scores \
         --pins results/m3_baselines/_inputs/trials/pins_r2.json \
-        --confirmatory results/camera_ready/_inputs/trials_confirm/results/trials_fusion_confirm/analysis.json \
-        --out results/camera_ready/trials_negation
+        --confirmatory results/additional_experiments/_inputs/trials_confirm/results/trials_fusion_confirm/analysis.json \
+        --out results/additional_experiments/trials_negation
 """
 from __future__ import annotations
 
@@ -287,7 +287,7 @@ def main() -> int:
     for p, uis in dropped.items():
         names[p] = [index.ui_to_name.get(u, u) for u in uis]
     n_drop = sum(len(v) for v in dropped.values())
-    out = {"label": LABEL, "post_hoc": True, "plan": "results/camera_ready/plan_exp17_negation.md",
+    out = {"label": LABEL, "post_hoc": True, "plan": "results/additional_experiments/plan_exp17_negation.md",
            "created_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "seconds": round(time.time() - t0, 1),
            "gates": gates,
            "extraction": {"n_topics": len(topics), "n_descriptors_stored": sum(len(v) for v in stored.values()),

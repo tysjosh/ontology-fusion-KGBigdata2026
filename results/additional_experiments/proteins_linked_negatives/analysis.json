@@ -1,7 +1,7 @@
 {
   "label": "POST HOC: reviewer-requested negatives linked only by non-experimental STRING evidence; descriptive",
   "post_hoc": true,
-  "plan": "results/camera_ready/plan_exp18_textmining_negatives.md",
+  "plan": "results/additional_experiments/plan_exp18_textmining_negatives.md",
   "created_utc": "2026-11-15T17:17:12Z",
   "seconds": 27.5,
   "gates": {

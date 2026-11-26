@@ -161,28 +161,28 @@ Use a fresh output directory for each run. The scripts need the study inputs and
 
 ```bash
 # 15: full TREC fusion weight grid
-.venv/bin/python scripts/camera_ready/trials_full_grid.py \
-  --scores results/camera_ready/_inputs/trials_confirm/results/trials_fusion_confirm/scores \
+.venv/bin/python scripts/additional_experiments/trials_full_grid.py \
+  --scores results/additional_experiments/_inputs/trials_confirm/results/trials_fusion_confirm/scores \
   --pins results/m3_baselines/_inputs/trials/pins_r2.json \
-  --confirmatory results/camera_ready/_inputs/trials_confirm/results/trials_fusion_confirm/analysis.json \
+  --confirmatory results/additional_experiments/_inputs/trials_confirm/results/trials_fusion_confirm/analysis.json \
   --out /tmp/ontology-fusion-exp15
 
 # 16: scoring and encoding time
-HF_HUB_OFFLINE=1 .venv/bin/python scripts/camera_ready/timing.py \
+HF_HUB_OFFLINE=1 .venv/bin/python scripts/additional_experiments/timing.py \
   --out /tmp/ontology-fusion-exp16
 
 # 17: trial MeSH negation handling
-.venv/bin/python scripts/camera_ready/trials_negation.py \
-  --scores results/camera_ready/_inputs/trials_confirm/results/trials_fusion_confirm/scores \
+.venv/bin/python scripts/additional_experiments/trials_negation.py \
+  --scores results/additional_experiments/_inputs/trials_confirm/results/trials_fusion_confirm/scores \
   --pins results/m3_baselines/_inputs/trials/pins_r2.json \
-  --confirmatory results/camera_ready/_inputs/trials_confirm/results/trials_fusion_confirm/analysis.json \
+  --confirmatory results/additional_experiments/_inputs/trials_confirm/results/trials_fusion_confirm/analysis.json \
   --out /tmp/ontology-fusion-exp17
 
 # 18: literature-linked protein negatives
-.venv/bin/python scripts/camera_ready/proteins_linked_negatives.py \
+.venv/bin/python scripts/additional_experiments/proteins_linked_negatives.py \
   --out /tmp/ontology-fusion-exp18
 
 # 19: STRING cohort built like HuRI
-.venv/bin/python scripts/camera_ready/proteins_string_huri_built.py \
+.venv/bin/python scripts/additional_experiments/proteins_string_huri_built.py \
   --out /tmp/ontology-fusion-exp19
 ```

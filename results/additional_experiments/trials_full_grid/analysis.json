@@ -4,9 +4,9 @@
   "created_utc": "2026-11-15T16:13:00Z",
   "seconds": 33.8,
   "inputs": {
-    "scores": "results/camera_ready/_inputs/trials_confirm/results/trials_fusion_confirm/scores",
+    "scores": "results/additional_experiments/_inputs/trials_confirm/results/trials_fusion_confirm/scores",
     "pins": "results/m3_baselines/_inputs/trials/pins_r2.json",
-    "confirmatory_analysis": "results/camera_ready/_inputs/trials_confirm/results/trials_fusion_confirm/analysis.json"
+    "confirmatory_analysis": "results/additional_experiments/_inputs/trials_confirm/results/trials_fusion_confirm/analysis.json"
   },
   "reproduction_check": {
     "all_equal": true,
